@@ -1,0 +1,20 @@
+[
+  {
+    "filename": "airlines.dat",
+    "url": "https://raw.githubusercontent.com/jpatokal/openflights/929eed408feb89ee96af3145d75af729dbc33317/data/airlines.dat",
+    "bytes": 396896,
+    "sha256": "39be1a432e8b04ebc12860c29281c974a9cb52169c82b2456a835d66ab1548a1"
+  },
+  {
+    "filename": "airports.dat",
+    "url": "https://raw.githubusercontent.com/jpatokal/openflights/929eed408feb89ee96af3145d75af729dbc33317/data/airports.dat",
+    "bytes": 1127225,
+    "sha256": "9387cdb38df5bd664da823f8ccb69fdd9b33a1888f5b7cca09c34a3cd9ff59f9"
+  },
+  {
+    "filename": "routes.dat",
+    "url": "https://raw.githubusercontent.com/jpatokal/openflights/929eed408feb89ee96af3145d75af729dbc33317/data/routes.dat",
+    "bytes": 2377148,
+    "sha256": "bd373706238134f619c624c606dccc74c05c2582a977c489c81de501735f2390"
+  }
+]

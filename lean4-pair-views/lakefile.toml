@@ -1,0 +1,7 @@
+name = "join_audit"
+version = "1.0.0"
+moreLeanArgs = ["-DwarningAsError=true"]
+defaultTargets = ["JoinAudit"]
+
+[[lean_lib]]
+name = "JoinAudit"

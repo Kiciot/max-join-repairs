@@ -1,0 +1,45 @@
+{
+  "attribution": "Contains information from OpenFlights and Airline Route Mapper, made available under the Open Database License (ODbL).",
+  "official_documentation": "https://openflights.org/data.php",
+  "snapshot_readme": "https://github.com/jpatokal/openflights/blob/929eed408feb89ee96af3145d75af729dbc33317/data/README.md",
+  "horizon": "OpenFlights reports that its route feed stopped in June 2014. Airport and airline dictionaries are later static revision snapshots. Use current snapshot IDs and country labels for joins. No flight dates or live schedule observations.",
+  "license": "https://github.com/jpatokal/openflights/blob/929eed408feb89ee96af3145d75af729dbc33317/data/LICENSE",
+  "database_license": "https://opendatacommons.org/licenses/odbl/1-0/",
+  "contents_license": "https://opendatacommons.org/licenses/dbcl/1-0/",
+  "derived_license": "The redistributed air-routes input histograms and route-derived witness databases are available under ODbL 1.0; individual database contents under DbCL 1.0. The Python transformation and pinned official sources suffice to regenerate them.",
+  "repository_revision": "https://github.com/jpatokal/openflights/commit/929eed408feb89ee96af3145d75af729dbc33317",
+  "repository_date_utc": "2026-11-25T10:57:48Z",
+  "retrieved": "2026-11-26",
+  "repository_signature": "GitHub labels this pinned current master commit unsigned.",
+  "signed_same_bytes_revision": "https://github.com/jpatokal/openflights/commit/bde20dbd47adf365224e4bd3c92f53de9fb1c60d",
+  "signed_revision_check": "GitHub API verification.verified=true, reason=valid; fetched all three raw files at both revisions and compared SHA-256.",
+  "files": [
+    {
+      "name": "airlines.dat",
+      "bytes": 396896,
+      "sha256": "39be1a432e8b04ebc12860c29281c974a9cb52169c82b2456a835d66ab1548a1",
+      "source": "https://raw.githubusercontent.com/jpatokal/openflights/929eed408feb89ee96af3145d75af729dbc33317/data/airlines.dat",
+      "signed_snapshot_source": "https://raw.githubusercontent.com/jpatokal/openflights/bde20dbd47adf365224e4bd3c92f53de9fb1c60d/data/airlines.dat",
+      "last_file_revision": "https://github.com/jpatokal/openflights/commit/5d623a6969a1adee7961cf1c9a8a212c4a784713",
+      "last_file_revision_utc": "2017-02-02T11:32:12Z"
+    },
+    {
+      "name": "airports.dat",
+      "bytes": 1127225,
+      "sha256": "9387cdb38df5bd664da823f8ccb69fdd9b33a1888f5b7cca09c34a3cd9ff59f9",
+      "source": "https://raw.githubusercontent.com/jpatokal/openflights/929eed408feb89ee96af3145d75af729dbc33317/data/airports.dat",
+      "signed_snapshot_source": "https://raw.githubusercontent.com/jpatokal/openflights/bde20dbd47adf365224e4bd3c92f53de9fb1c60d/data/airports.dat",
+      "last_file_revision": "https://github.com/jpatokal/openflights/commit/e3bc6dedbcceb8b7b74248a00dcd6207254da6bd",
+      "last_file_revision_utc": "2019-05-13T11:54:02Z"
+    },
+    {
+      "name": "routes.dat",
+      "bytes": 2377148,
+      "sha256": "bd373706238134f619c624c606dccc74c05c2582a977c489c81de501735f2390",
+      "source": "https://raw.githubusercontent.com/jpatokal/openflights/929eed408feb89ee96af3145d75af729dbc33317/data/routes.dat",
+      "signed_snapshot_source": "https://raw.githubusercontent.com/jpatokal/openflights/bde20dbd47adf365224e4bd3c92f53de9fb1c60d/data/routes.dat",
+      "last_file_revision": "https://github.com/jpatokal/openflights/commit/5d623a6969a1adee7961cf1c9a8a212c4a784713",
+      "last_file_revision_utc": "2017-02-02T11:32:12Z"
+    }
+  ]
+}

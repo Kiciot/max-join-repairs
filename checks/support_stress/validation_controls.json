@@ -1,0 +1,63 @@
+{
+  "sqlite_version": "3.53.1",
+  "query": "SELECT E.x AS x, E.y AS y, E.u AS u, F.v AS v, G.w AS w\nFROM E JOIN F ON E.y=F.y AND E.u=F.u\nJOIN G ON F.y=G.y AND F.v=G.v\nJOIN H ON G.y=H.y AND G.w=H.w",
+  "purpose": "Independent local-join semantic checks; no performance measurements",
+  "controls": [
+    {
+      "control": "unpruned",
+      "drop_probabilities": {},
+      "sqlite_supports": 48,
+      "sqlite_bindings": 384,
+      "both_support_sets_match_sqlite": true,
+      "all_saved_preimages_valid": true,
+      "streaming_binding_count_matches_sqlite": true
+    },
+    {
+      "control": "prune_H",
+      "drop_probabilities": {
+        "H": 0.35
+      },
+      "sqlite_supports": 39,
+      "sqlite_bindings": 228,
+      "both_support_sets_match_sqlite": true,
+      "all_saved_preimages_valid": true,
+      "streaming_binding_count_matches_sqlite": true
+    },
+    {
+      "control": "prune_F",
+      "drop_probabilities": {
+        "F": 0.45
+      },
+      "sqlite_supports": 48,
+      "sqlite_bindings": 226,
+      "both_support_sets_match_sqlite": true,
+      "all_saved_preimages_valid": true,
+      "streaming_binding_count_matches_sqlite": true
+    },
+    {
+      "control": "prune_G",
+      "drop_probabilities": {
+        "G": 0.45
+      },
+      "sqlite_supports": 46,
+      "sqlite_bindings": 204,
+      "both_support_sets_match_sqlite": true,
+      "all_saved_preimages_valid": true,
+      "streaming_binding_count_matches_sqlite": true
+    },
+    {
+      "control": "prune_all",
+      "drop_probabilities": {
+        "E": 0.2,
+        "F": 0.35,
+        "G": 0.35,
+        "H": 0.35
+      },
+      "sqlite_supports": 37,
+      "sqlite_bindings": 98,
+      "both_support_sets_match_sqlite": true,
+      "all_saved_preimages_valid": true,
+      "streaming_binding_count_matches_sqlite": true
+    }
+  ]
+}

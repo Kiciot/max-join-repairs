@@ -1,0 +1,52 @@
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+✔ [2/24] Built JoinAudit.Model (23s)
+ℹ [4/24] Built JoinAudit.RingChoice (23s)
+info: JoinAudit/RingChoice.lean:82:0: JoinAudit.RingChoice.ring_uniform_from_injective {n : Nat} (shift : Fin n → Bool)
+  (hinj : Function.Injective (JoinAudit.RingChoice.chosenY shift)) :
+  (∀ (i : Fin n), shift i = false) ∨ ∀ (i : Fin n), shift i = true
+info: JoinAudit/RingChoice.lean:83:0: 'JoinAudit.RingChoice.ring_uniform_from_injective' depends on axioms: [propext]
+✔ [6/24] Built JoinAudit.Joint (940ms)
+✔ [8/24] Built JoinAudit.Interval (1.0s)
+✔ [10/24] Built JoinAudit.Split (1.0s)
+✔ [12/24] Built JoinAudit.Spectrum (912ms)
+✔ [14/24] Built JoinAudit.ThreeEdges (894ms)
+✔ [16/24] Built JoinAudit.PlaneRelease (1.1s)
+✔ [18/24] Built JoinAudit.StarCover (1.1s)
+✔ [20/24] Built JoinAudit.ProjectionSwitch (26s)
+✔ [22/24] Built JoinAudit (356ms)
+Build completed successfully (24 jobs).
+'JoinAudit.joint_sharp_guarantee' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JoinAudit.exact_joint_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JoinAudit.split_feasible_iff_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JoinAudit.split_small_cut_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JoinAudit.split_threshold_from_duality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JoinAudit.incompatible_lifts' depends on axioms: [Classical.choice]
+'JoinAudit.packing_le_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JoinAudit.split_endpoints_from_certificates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JoinAudit.joint_two_of_three_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JoinAudit.DirectPacking.rank_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JoinAudit.PlaneRelease.footprint_semantics' does not depend on any axioms
+'JoinAudit.PlaneRelease.direct_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JoinAudit.PlaneRelease.full_matching' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JoinAudit.RingChoice.ring_uniform_from_injective' depends on axioms: [propext]
+'JoinAudit.ProjectionSwitch.naturalJoin_eq_listed' depends on axioms: [propext]
+'JoinAudit.ProjectionSwitch.compatible_exactly_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JoinAudit.ProjectionSwitch.max_pair_width_two' depends on axioms: [propext]
+'JoinAudit.ProjectionSwitch.switch_join_external' depends on axioms: [propext, Quot.sound]
+'JoinAudit.ProjectionSwitch.sameSupports_glue_iff' depends on axioms: [propext, Quot.sound]
+Export contains all 19 target theorems and exactly the three configured axioms.
+Lean default kernel accepts the solution
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+
+axiom propext {a b : Prop} : Iff a b → Eq a b
+
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)
+
+Checked 2455 declarations with no errors
+Both checkers rejected the replacement of the joint-guarantee proof by the numeral zero.
+Four original compressed inputs matched their SHA-256 digests.
+Six corrupted numerical witnesses rejected at the expected checks.
+bib-mapped: edges=4965 labels=2161 observed=2153 split=[2142,2153] joint_min=2 attainable_sizes=12
+bib-prefix3: edges=5672 labels=2200 observed=2168 split=[2109,2169] joint_min=2 attainable_sizes=61
+bib-prefix2: edges=11014 labels=2248 observed=2188 split=[1979,2191] joint_min=2 attainable_sizes=213
+Verification complete.

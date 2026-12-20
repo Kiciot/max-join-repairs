@@ -1,0 +1,7 @@
+name = "join_bounds"
+version = "1.0.0"
+defaultTargets = ["JoinBounds"]
+moreLeanArgs = ["-DwarningAsError=true"]
+
+[[lean_lib]]
+name = "JoinBounds"

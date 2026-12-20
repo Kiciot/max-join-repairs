@@ -1,0 +1,233 @@
+{
+  "system": "Darwin",
+  "arch": "arm64",
+  "python": "3.12.2",
+  "metric": "Three process-CPU medians in milliseconds from decoded records",
+  "rows": [
+    {
+      "case": "chain-4",
+      "facts": 56,
+      "bindings": 256,
+      "indexed": {
+        "support_ms": 0.974,
+        "flow_ms": 0.002,
+        "retained_support": 1,
+        "producer_ms": 1.044,
+        "check_ms": 0.951,
+        "total_ms": 2.033,
+        "cross_check_ms": 0.245,
+        "answer": 1
+      },
+      "tree": {
+        "support_ms": 0.163,
+        "flow_ms": 0.001,
+        "retained_support": 1,
+        "producer_ms": 0.215,
+        "check_ms": 0.211,
+        "total_ms": 0.427,
+        "cross_check_ms": 0.866,
+        "answer": 1
+      }
+    },
+    {
+      "case": "chain-8",
+      "facts": 208,
+      "bindings": 4096,
+      "indexed": {
+        "support_ms": 10.982,
+        "flow_ms": 0.001,
+        "retained_support": 1,
+        "producer_ms": 11.034,
+        "check_ms": 11.187,
+        "total_ms": 22.241,
+        "cross_check_ms": 0.429,
+        "answer": 1
+      },
+      "tree": {
+        "support_ms": 0.343,
+        "flow_ms": 0.001,
+        "retained_support": 1,
+        "producer_ms": 0.401,
+        "check_ms": 0.439,
+        "total_ms": 0.84,
+        "cross_check_ms": 11.037,
+        "answer": 1
+      }
+    },
+    {
+      "case": "chain-12",
+      "facts": 456,
+      "bindings": 20736,
+      "indexed": {
+        "support_ms": 53.791,
+        "flow_ms": 0.003,
+        "retained_support": 1,
+        "producer_ms": 53.897,
+        "check_ms": 53.762,
+        "total_ms": 107.768,
+        "cross_check_ms": 0.822,
+        "answer": 1
+      },
+      "tree": {
+        "support_ms": 0.849,
+        "flow_ms": 0.002,
+        "retained_support": 1,
+        "producer_ms": 0.954,
+        "check_ms": 0.75,
+        "total_ms": 1.711,
+        "cross_check_ms": 55.188,
+        "answer": 1
+      }
+    },
+    {
+      "case": "triangle-4",
+      "facts": 48,
+      "bindings": 64,
+      "indexed": {
+        "support_ms": 0.266,
+        "flow_ms": 0.001,
+        "retained_support": 1,
+        "producer_ms": 0.295,
+        "check_ms": 0.29,
+        "total_ms": 0.585,
+        "cross_check_ms": 0.363,
+        "answer": 1
+      },
+      "tree": {
+        "support_ms": 0.286,
+        "flow_ms": 0.002,
+        "retained_support": 1,
+        "producer_ms": 0.316,
+        "check_ms": 0.319,
+        "total_ms": 0.634,
+        "cross_check_ms": 0.412,
+        "answer": 1
+      }
+    },
+    {
+      "case": "triangle-8",
+      "facts": 192,
+      "bindings": 512,
+      "indexed": {
+        "support_ms": 1.507,
+        "flow_ms": 0.001,
+        "retained_support": 1,
+        "producer_ms": 1.564,
+        "check_ms": 1.536,
+        "total_ms": 3.1,
+        "cross_check_ms": 1.515,
+        "answer": 1
+      },
+      "tree": {
+        "support_ms": 1.534,
+        "flow_ms": 0.001,
+        "retained_support": 1,
+        "producer_ms": 1.586,
+        "check_ms": 1.505,
+        "total_ms": 3.047,
+        "cross_check_ms": 1.623,
+        "answer": 1
+      }
+    },
+    {
+      "case": "triangle-12",
+      "facts": 432,
+      "bindings": 1728,
+      "indexed": {
+        "support_ms": 4.77,
+        "flow_ms": 0.001,
+        "retained_support": 1,
+        "producer_ms": 4.853,
+        "check_ms": 4.642,
+        "total_ms": 9.418,
+        "cross_check_ms": 4.722,
+        "answer": 1
+      },
+      "tree": {
+        "support_ms": 4.736,
+        "flow_ms": 0.001,
+        "retained_support": 1,
+        "producer_ms": 4.834,
+        "check_ms": 4.93,
+        "total_ms": 9.521,
+        "cross_check_ms": 4.991,
+        "answer": 1
+      }
+    },
+    {
+      "case": "Leipzig-256",
+      "facts": 46159,
+      "acm_ids": 256,
+      "indexed": {
+        "support_ms": 300.752,
+        "flow_ms": 6.504,
+        "retained_support": 13886,
+        "producer_ms": 323.268,
+        "check_ms": 406.816,
+        "total_ms": 748.973,
+        "cross_check_ms": 380.294,
+        "answer": 213
+      },
+      "tree": {
+        "support_ms": 279.824,
+        "flow_ms": 25.012,
+        "retained_support": 13886,
+        "producer_ms": 322.776,
+        "check_ms": 384.343,
+        "total_ms": 703.234,
+        "cross_check_ms": 424.33,
+        "answer": 213
+      }
+    },
+    {
+      "case": "Leipzig-1024",
+      "facts": 48463,
+      "acm_ids": 1024,
+      "indexed": {
+        "support_ms": 331.648,
+        "flow_ms": 10.389,
+        "retained_support": 16190,
+        "producer_ms": 365.506,
+        "check_ms": 451.291,
+        "total_ms": 814.512,
+        "cross_check_ms": 416.884,
+        "answer": 831
+      },
+      "tree": {
+        "support_ms": 315.419,
+        "flow_ms": 10.013,
+        "retained_support": 16190,
+        "producer_ms": 346.254,
+        "check_ms": 432.152,
+        "total_ms": 778.406,
+        "cross_check_ms": 435.576,
+        "answer": 831
+      }
+    },
+    {
+      "case": "Leipzig-2224",
+      "facts": 52063,
+      "acm_ids": 2224,
+      "indexed": {
+        "support_ms": 374.002,
+        "flow_ms": 19.05,
+        "retained_support": 19790,
+        "producer_ms": 418.674,
+        "check_ms": 499.571,
+        "total_ms": 918.245,
+        "cross_check_ms": 490.552,
+        "answer": 1884
+      },
+      "tree": {
+        "support_ms": 366.699,
+        "flow_ms": 19.227,
+        "retained_support": 19790,
+        "producer_ms": 412.592,
+        "check_ms": 498.412,
+        "total_ms": 911.206,
+        "cross_check_ms": 495.318,
+        "answer": 1884
+      }
+    }
+  ]
+}

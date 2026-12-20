@@ -1,0 +1,209 @@
+{
+  "time_utc": "2026-12-20T14:29:22.128497+00:00",
+  "solver_sha256": "3e890f995df142e26f98568f2294f6c69a5785be8e717599ced881dd13d48485",
+  "environment": [
+    "CPython",
+    "3.12.2",
+    "macOS-27.3-arm64-arm-64bit",
+    "Apple M5 Pro"
+  ],
+  "repeats": 9,
+  "warmups_per_case": 1,
+  "cases": {
+    "bib-mapped": {
+      "count": 2153,
+      "samples_ns": [
+        {
+          "build": 8080875,
+          "flow": 7032459,
+          "extract_repair": 4600291,
+          "total": 19713625
+        },
+        {
+          "build": 5731792,
+          "flow": 6992750,
+          "extract_repair": 4839958,
+          "total": 17564500
+        },
+        {
+          "build": 7901167,
+          "flow": 6720042,
+          "extract_repair": 4319041,
+          "total": 18940250
+        },
+        {
+          "build": 5776250,
+          "flow": 6752875,
+          "extract_repair": 4431708,
+          "total": 16960833
+        },
+        {
+          "build": 7916416,
+          "flow": 7492917,
+          "extract_repair": 4770667,
+          "total": 20180000
+        },
+        {
+          "build": 6687041,
+          "flow": 7839375,
+          "extract_repair": 4941167,
+          "total": 19467583
+        },
+        {
+          "build": 8413292,
+          "flow": 7057291,
+          "extract_repair": 4773542,
+          "total": 20244125
+        },
+        {
+          "build": 5785917,
+          "flow": 6691750,
+          "extract_repair": 4483958,
+          "total": 16961625
+        },
+        {
+          "build": 7930916,
+          "flow": 6704250,
+          "extract_repair": 4290292,
+          "total": 18925458
+        }
+      ],
+      "median_ms": {
+        "build": 7.901167,
+        "flow": 6.99275,
+        "extract_repair": 4.600291,
+        "total": 18.94025
+      }
+    },
+    "bib-prefix3": {
+      "count": 2168,
+      "samples_ns": [
+        {
+          "build": 6871042,
+          "flow": 7459916,
+          "extract_repair": 5272000,
+          "total": 19602958
+        },
+        {
+          "build": 9056166,
+          "flow": 7476500,
+          "extract_repair": 5171959,
+          "total": 21704625
+        },
+        {
+          "build": 7108916,
+          "flow": 7264459,
+          "extract_repair": 6600333,
+          "total": 20973708
+        },
+        {
+          "build": 8436459,
+          "flow": 7084166,
+          "extract_repair": 4929917,
+          "total": 20450542
+        },
+        {
+          "build": 7043584,
+          "flow": 7208041,
+          "extract_repair": 4746000,
+          "total": 18997625
+        },
+        {
+          "build": 8560875,
+          "flow": 7002917,
+          "extract_repair": 4621375,
+          "total": 20185167
+        },
+        {
+          "build": 7479917,
+          "flow": 8308292,
+          "extract_repair": 5093875,
+          "total": 20882084
+        },
+        {
+          "build": 9189709,
+          "flow": 8151000,
+          "extract_repair": 5586625,
+          "total": 22927334
+        },
+        {
+          "build": 6659958,
+          "flow": 7073125,
+          "extract_repair": 7308917,
+          "total": 21042000
+        }
+      ],
+      "median_ms": {
+        "build": 7.479917,
+        "flow": 7.264459,
+        "extract_repair": 5.171959,
+        "total": 20.882084
+      }
+    },
+    "bib-prefix2": {
+      "count": 2188,
+      "samples_ns": [
+        {
+          "build": 10564667,
+          "flow": 9731458,
+          "extract_repair": 8438459,
+          "total": 28734584
+        },
+        {
+          "build": 13048833,
+          "flow": 9710417,
+          "extract_repair": 7418500,
+          "total": 30177750
+        },
+        {
+          "build": 9807125,
+          "flow": 8804209,
+          "extract_repair": 7244750,
+          "total": 25856084
+        },
+        {
+          "build": 12784459,
+          "flow": 8934166,
+          "extract_repair": 6843334,
+          "total": 28561959
+        },
+        {
+          "build": 10449917,
+          "flow": 9323833,
+          "extract_repair": 6786583,
+          "total": 26560333
+        },
+        {
+          "build": 12758458,
+          "flow": 9246083,
+          "extract_repair": 7425084,
+          "total": 29429625
+        },
+        {
+          "build": 12552625,
+          "flow": 9251500,
+          "extract_repair": 7321250,
+          "total": 29125375
+        },
+        {
+          "build": 13791375,
+          "flow": 9258583,
+          "extract_repair": 7326417,
+          "total": 30376375
+        },
+        {
+          "build": 11718666,
+          "flow": 8577584,
+          "extract_repair": 6783583,
+          "total": 27079833
+        }
+      ],
+      "median_ms": {
+        "build": 12.552625,
+        "flow": 9.2515,
+        "extract_repair": 7.32125,
+        "total": 28.734584
+      }
+    }
+  }
+}

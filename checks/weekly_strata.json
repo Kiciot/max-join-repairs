@@ -1,0 +1,44 @@
+{
+  "definitions": {
+    "actual": "distinct observed triples; sum of one pair-frequency histogram",
+    "join": "natural join of the three positive pair supports",
+    "excess": "number of join candidates minus observed triples",
+    "support_table_forced": "every candidate is uniquely required by a positive pair",
+    "support_table_nonunique": "a nonessential candidate can be deleted from the full support join",
+    "support_max_exact": "archived support-range certificate proves one possible maximum",
+    "frequency_table_unique": "archived residual enumeration proves one histogram completion",
+    "frequency_max_exact": "archived forced-row packing size equals certified upper bound"
+  },
+  "bins": {
+    "0": {
+      "weeks": 205,
+      "support_table_forced": 183,
+      "support_table_nonunique": 22,
+      "support_max_exact": 205,
+      "support_max_varies": 0,
+      "frequency_table_unique": 205,
+      "frequency_table_nonunique": 0,
+      "frequency_max_exact": 205
+    },
+    "1–10": {
+      "weeks": 62,
+      "support_table_forced": 0,
+      "support_table_nonunique": 62,
+      "support_max_exact": 62,
+      "support_max_varies": 0,
+      "frequency_table_unique": 62,
+      "frequency_table_nonunique": 0,
+      "frequency_max_exact": 62
+    },
+    ">10": {
+      "weeks": 84,
+      "support_table_forced": 0,
+      "support_table_nonunique": 84,
+      "support_max_exact": 81,
+      "support_max_varies": 3,
+      "frequency_table_unique": 69,
+      "frequency_table_nonunique": 15,
+      "frequency_max_exact": 84
+    }
+  }
+}

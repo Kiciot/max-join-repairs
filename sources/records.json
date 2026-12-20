@@ -1,0 +1,97 @@
+[
+  {
+    "filename": "DBLP-ACM.zip",
+    "url": "https://dbs.uni-leipzig.de/files/datasets/DBLP-ACM.zip",
+    "source_page": "https://dbs.uni-leipzig.de/research/projects/benchmark-datasets-for-entity-resolution",
+    "bytes": 270239,
+    "sha256": "e37e7ed8e06722499e6d9e94583fdec279207b13ce6270a37595b6a5d594bc40"
+  },
+  {
+    "filename": "DBLP-Scholar.zip",
+    "url": "https://dbs.uni-leipzig.de/files/datasets/DBLP-Scholar.zip",
+    "source_page": "https://dbs.uni-leipzig.de/research/projects/benchmark-datasets-for-entity-resolution",
+    "bytes": 4160005,
+    "sha256": "80b9ddbe89d6b78ab583f801e86a8c451e94dbf1a57ba88dfbd180245cff138b"
+  },
+  {
+    "filename": "cameras-gold.json.gz",
+    "url": "https://data.dws.informatik.uni-mannheim.de/largescaleproductcorpus/data/v2_nonnorm/goldstandards/cameras_gs.json.gz",
+    "source_page": "https://webdatacommons.org/largescaleproductcorpus/v2/",
+    "bytes": 721311,
+    "sha256": "9001747fa3829b22af3b68245399be6648c3712470b2aa997b2c6e35c3c50ca8"
+  },
+  {
+    "filename": "computers-gold.json.gz",
+    "url": "https://data.dws.informatik.uni-mannheim.de/largescaleproductcorpus/data/v2_nonnorm/goldstandards/computers_gs.json.gz",
+    "source_page": "https://webdatacommons.org/largescaleproductcorpus/v2/",
+    "bytes": 540448,
+    "sha256": "481647e337ae5edbc00bddd801e6a89f669d9cdec2f3178a53fed8628bb68a9d"
+  },
+  {
+    "filename": "shoes-gold.json.gz",
+    "url": "https://data.dws.informatik.uni-mannheim.de/largescaleproductcorpus/data/v2_nonnorm/goldstandards/shoes_gs.json.gz",
+    "source_page": "https://webdatacommons.org/largescaleproductcorpus/v2/",
+    "bytes": 501253,
+    "sha256": "44e61350e6e4fff04a1e686e575697b8b1abdbce31515b34fcaf1784b3343f93"
+  },
+  {
+    "filename": "watches-gold.json.gz",
+    "url": "https://data.dws.informatik.uni-mannheim.de/largescaleproductcorpus/data/v2_nonnorm/goldstandards/watches_gs.json.gz",
+    "source_page": "https://webdatacommons.org/largescaleproductcorpus/v2/",
+    "bytes": 563916,
+    "sha256": "5666602409bec092a5b4945aafd9812bf30a9038c1100006d5bfca5cb41d1495"
+  },
+  {
+    "filename": "ml-latest-small.zip",
+    "url": "https://files.grouplens.org/datasets/movielens/ml-latest-small.zip",
+    "source_page": "https://grouplens.org/datasets/movielens/latest/",
+    "bytes": 978202,
+    "sha256": "696d65a3dfceac7c45750ad32df2c259311949efec81f0f144fdfb91ebc9e436"
+  },
+  {
+    "filename": "hetrec-lastfm.zip",
+    "url": "https://files.grouplens.org/datasets/hetrec2011/hetrec2011-lastfm-2k.zip",
+    "source_page": "https://grouplens.org/datasets/hetrec-2011/",
+    "bytes": 2589075,
+    "sha256": "6738f48195667ff03caaab4d32ca9a3133d8cc026b7c3cdaf6ce1010e913c59c"
+  },
+  {
+    "filename": "hetrec-delicious.zip",
+    "url": "https://files.grouplens.org/datasets/hetrec2011/hetrec2011-delicious-2k.zip",
+    "source_page": "https://grouplens.org/datasets/hetrec-2011/",
+    "bytes": 13911839,
+    "sha256": "45b3ebb054ec6c089619ef4650e8360ef9ed0ef3ea8df5e52684b92bd8267c01"
+  },
+  {
+    "filename": "census-tract-puma10.txt",
+    "url": "https://web.archive.org/web/20260820150750id_/https://www2.census.gov/geo/docs/maps-data/data/rel/2010_Census_Tract_to_2010_PUMA.txt",
+    "publisher_url": "https://www2.census.gov/geo/docs/maps-data/data/rel/2010_Census_Tract_to_2010_PUMA.txt",
+    "bytes": 1481853,
+    "sha256": "3874b04b00b38d4b31d41de6fa799a9587778e9ade1a6ab10b02bb03a7f5a5ec",
+    "source_page": "https://www.census.gov/programs-surveys/geography/guidance/geo-areas/pumas.html"
+  },
+  {
+    "filename": "census-tract-puma20.txt",
+    "url": "https://web.archive.org/web/20260821203730id_/https://www2.census.gov/geo/docs/maps-data/data/rel2020/2020_Census_Tract_to_2020_PUMA.txt",
+    "publisher_url": "https://www2.census.gov/geo/docs/maps-data/data/rel2020/2020_Census_Tract_to_2020_PUMA.txt",
+    "bytes": 1709076,
+    "sha256": "5262f460b2c8dbe86b00549e916317b1791fdc595c9af72ab18f6f6a67040531",
+    "source_page": "https://www.census.gov/programs-surveys/geography/guidance/geo-areas/pumas.html"
+  },
+  {
+    "filename": "census-tract-parts.txt",
+    "url": "https://web.archive.org/web/20260820152125id_/https://www2.census.gov/geo/docs/maps-data/data/rel2020/tract/tab20_tract20_tract10_natl.txt",
+    "publisher_url": "https://www2.census.gov/geo/docs/maps-data/data/rel2020/tract/tab20_tract20_tract10_natl.txt",
+    "bytes": 18686287,
+    "sha256": "3c2ea8e13bf359349cc6ee042980e539d0a8032328ce8c5ae10679b9000e3d17",
+    "source_page": "https://www.census.gov/geographies/reference-files/2020/geo/relationship-files.html"
+  },
+  {
+    "filename": "census-puma-parts.txt",
+    "url": "https://web.archive.org/web/20260820154315id_/https://www2.census.gov/geo/docs/maps-data/data/rel2020/puma520/tab20_puma520_puma510_natl.txt",
+    "publisher_url": "https://www2.census.gov/geo/docs/maps-data/data/rel2020/puma520/tab20_puma520_puma510_natl.txt",
+    "bytes": 1589204,
+    "sha256": "ad9087454235a2394534b8d2d4cc61426a3a5c95ab2dcb386e6fff25f0dd4579",
+    "source_page": "https://www.census.gov/geographies/reference-files/2020/geo/relationship-files.html"
+  }
+]

@@ -1,0 +1,573 @@
+{
+  "config": {
+    "n_per_root_role": 96,
+    "levels": [
+      2,
+      4,
+      8,
+      16,
+      24,
+      32
+    ],
+    "repeats": 5,
+    "seed": 20261129,
+    "query": "R(x,y),S(y,x),T(y,z),U(z,y),E(x,y,u),F(y,u,v),G(y,v,w),H(y,w); key first",
+    "xy_offsets": [
+      0,
+      1,
+      5
+    ],
+    "extra_core_xy_offset": 11,
+    "expected_optimum": 72,
+    "support_timing_includes": "local index construction, full computation, support deduplication, one full preimage per support",
+    "support_timing_excludes": "input generation, core support intersection, root flow, repair construction and validation",
+    "flow_timing_includes": "network construction, max flow, path extraction",
+    "verification_timing_includes": "full input scan for repair validity, direct repaired-query evaluation, independent projected-superset cut check"
+  },
+  "environment": {
+    "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "cpu_model": "AMD EPYC 9V74 80-Core Processor",
+    "logical_cpus_visible": 9,
+    "implementation": "independent standard-library Python; not author code",
+    "timing": "perf_counter_ns, no tracemalloc during timed runs; GC disabled only within timings",
+    "memory": "separate tracemalloc run, additional traced Python allocations excluding resident input",
+    "timestamp_utc": "2026-11-29T15:48:28.215644+00:00"
+  },
+  "results": [
+    {
+      "k": 2,
+      "input_facts": 4800,
+      "local_facts": 3456,
+      "full_local_bindings": 2304,
+      "xy_supports": 288,
+      "yz_supports": 288,
+      "role_vertices": 288,
+      "maximum_count": 72,
+      "streaming_seconds_median": 0.000801382,
+      "separator_seconds_median": 0.000478011,
+      "speedup": 1.676492800374887,
+      "flow_seconds_median": 0.000892888,
+      "verification_seconds_median": 0.000822264,
+      "streaming_extra_peak_bytes": 284752,
+      "separator_extra_peak_bytes": 215352,
+      "relation_counts": {
+        "R": 384,
+        "S": 384,
+        "T": 288,
+        "U": 288,
+        "E": 576,
+        "F": 1152,
+        "G": 1152,
+        "H": 576
+      },
+      "streaming_seconds_runs": [
+        0.001658497,
+        0.001136892,
+        0.000801382,
+        0.000781293,
+        0.000781713
+      ],
+      "separator_seconds_runs": [
+        0.000478011,
+        0.000489158,
+        0.000468847,
+        0.000470039,
+        0.000497089
+      ],
+      "flow_seconds_runs": [
+        0.001817094,
+        0.000892888,
+        0.000869063,
+        0.001007158,
+        0.000889083
+      ],
+      "verification_seconds_runs": [
+        0.000912598,
+        0.00098114,
+        0.000822264,
+        0.000673973,
+        0.000736415
+      ],
+      "streaming_cpu_seconds_runs": [
+        0.001643434,
+        0.001134748,
+        0.00080026,
+        0.00077982,
+        0.000774532
+      ],
+      "separator_cpu_seconds_runs": [
+        0.000476509,
+        0.000488126,
+        0.000467516,
+        0.000468687,
+        0.000495898
+      ],
+      "flow_cpu_seconds_runs": [
+        0.001808739,
+        0.000891546,
+        0.000868111,
+        0.001004644,
+        0.000855352
+      ],
+      "verification_cpu_seconds_runs": [
+        0.000910895,
+        0.000979026,
+        0.000819819,
+        0.00067242,
+        0.000734392
+      ],
+      "validation": {
+        "repair_witnesses": 72,
+        "cut_size": 72,
+        "membership_and_maximality": true,
+        "cut_blocks_superset": true
+      }
+    },
+    {
+      "k": 4,
+      "input_facts": 12864,
+      "local_facts": 11520,
+      "full_local_bindings": 18432,
+      "xy_supports": 288,
+      "yz_supports": 288,
+      "role_vertices": 288,
+      "maximum_count": 72,
+      "streaming_seconds_median": 0.003938669,
+      "separator_seconds_median": 0.001632499,
+      "speedup": 2.4126624273583017,
+      "flow_seconds_median": 0.000874471,
+      "verification_seconds_median": 0.001444279,
+      "streaming_extra_peak_bytes": 487520,
+      "separator_extra_peak_bytes": 349000,
+      "relation_counts": {
+        "R": 384,
+        "S": 384,
+        "T": 288,
+        "U": 288,
+        "E": 1152,
+        "F": 4608,
+        "G": 4608,
+        "H": 1152
+      },
+      "streaming_seconds_runs": [
+        0.004367137,
+        0.003756278,
+        0.003938669,
+        0.004018108,
+        0.003926371
+      ],
+      "separator_seconds_runs": [
+        0.001632499,
+        0.001691537,
+        0.001748862,
+        0.001602324,
+        0.001536515
+      ],
+      "flow_seconds_runs": [
+        0.001007459,
+        0.000845818,
+        0.000874621,
+        0.000874471,
+        0.000861472
+      ],
+      "verification_seconds_runs": [
+        0.001523246,
+        0.001503407,
+        0.001324921,
+        0.001444279,
+        0.001359502
+      ],
+      "streaming_cpu_seconds_runs": [
+        0.004362699,
+        0.003754945,
+        0.003937166,
+        0.004016233,
+        0.003923415
+      ],
+      "separator_cpu_seconds_runs": [
+        0.001630515,
+        0.001689443,
+        0.001747219,
+        0.001600501,
+        0.001535223
+      ],
+      "flow_cpu_seconds_runs": [
+        0.001005776,
+        0.000844416,
+        0.000873199,
+        0.000873359,
+        0.00086046
+      ],
+      "verification_cpu_seconds_runs": [
+        0.001522093,
+        0.001501173,
+        0.001323298,
+        0.001442506,
+        0.00135806
+      ],
+      "validation": {
+        "repair_witnesses": 72,
+        "cut_size": 72,
+        "membership_and_maximality": true,
+        "cut_blocks_superset": true
+      }
+    },
+    {
+      "k": 8,
+      "input_facts": 42816,
+      "local_facts": 41472,
+      "full_local_bindings": 147456,
+      "xy_supports": 288,
+      "yz_supports": 288,
+      "role_vertices": 288,
+      "maximum_count": 72,
+      "streaming_seconds_median": 0.026209212,
+      "separator_seconds_median": 0.007423885,
+      "speedup": 3.5303903549152498,
+      "flow_seconds_median": 0.000871316,
+      "verification_seconds_median": 0.004241841,
+      "streaming_extra_peak_bytes": 1138768,
+      "separator_extra_peak_bytes": 714552,
+      "relation_counts": {
+        "R": 384,
+        "S": 384,
+        "T": 288,
+        "U": 288,
+        "E": 2304,
+        "F": 18432,
+        "G": 18432,
+        "H": 2304
+      },
+      "streaming_seconds_runs": [
+        0.029472957,
+        0.026209212,
+        0.027368988,
+        0.023871514,
+        0.025257866
+      ],
+      "separator_seconds_runs": [
+        0.007423885,
+        0.007680196,
+        0.007001767,
+        0.007193752,
+        0.011693847
+      ],
+      "flow_seconds_runs": [
+        0.001085084,
+        0.000871316,
+        0.000868732,
+        0.000862103,
+        0.000875382
+      ],
+      "verification_seconds_runs": [
+        0.005136332,
+        0.004241841,
+        0.004044096,
+        0.003906952,
+        0.004342741
+      ],
+      "streaming_cpu_seconds_runs": [
+        0.029466526,
+        0.026205846,
+        0.025872009,
+        0.023867108,
+        0.025253589
+      ],
+      "separator_cpu_seconds_runs": [
+        0.007421468,
+        0.007675906,
+        0.006989997,
+        0.007190364,
+        0.011092608
+      ],
+      "flow_cpu_seconds_runs": [
+        0.001081738,
+        0.000868291,
+        0.00086715,
+        0.00086059,
+        0.000873649
+      ],
+      "verification_cpu_seconds_runs": [
+        0.005131503,
+        0.004239094,
+        0.004041,
+        0.003904608,
+        0.004340696
+      ],
+      "validation": {
+        "repair_witnesses": 72,
+        "cut_size": 72,
+        "membership_and_maximality": true,
+        "cut_blocks_superset": true
+      }
+    },
+    {
+      "k": 16,
+      "input_facts": 158016,
+      "local_facts": 156672,
+      "full_local_bindings": 1179648,
+      "xy_supports": 288,
+      "yz_supports": 288,
+      "role_vertices": 288,
+      "maximum_count": 72,
+      "streaming_seconds_median": 0.20651864,
+      "separator_seconds_median": 0.044120378,
+      "speedup": 4.680799425607822,
+      "flow_seconds_median": 0.000951706,
+      "verification_seconds_median": 0.017357503,
+      "streaming_extra_peak_bytes": 2687072,
+      "separator_extra_peak_bytes": 1249096,
+      "relation_counts": {
+        "R": 384,
+        "S": 384,
+        "T": 288,
+        "U": 288,
+        "E": 4608,
+        "F": 73728,
+        "G": 73728,
+        "H": 4608
+      },
+      "streaming_seconds_runs": [
+        0.219603702,
+        0.230938511,
+        0.20651864,
+        0.20328555,
+        0.203865939
+      ],
+      "separator_seconds_runs": [
+        0.041912474,
+        0.044120378,
+        0.041569202,
+        0.046150879,
+        0.045165824
+      ],
+      "flow_seconds_runs": [
+        0.001108529,
+        0.000951706,
+        0.000862313,
+        0.000909833,
+        0.001036942
+      ],
+      "verification_seconds_runs": [
+        0.019629303,
+        0.016878611,
+        0.017827743,
+        0.017357503,
+        0.016278809
+      ],
+      "streaming_cpu_seconds_runs": [
+        0.219408783,
+        0.230713642,
+        0.206228185,
+        0.20311151,
+        0.203375527
+      ],
+      "separator_cpu_seconds_runs": [
+        0.041897103,
+        0.044115894,
+        0.041563978,
+        0.046144491,
+        0.045001831
+      ],
+      "flow_cpu_seconds_runs": [
+        0.001103822,
+        0.000948792,
+        0.00086081,
+        0.00090779,
+        0.001033156
+      ],
+      "verification_cpu_seconds_runs": [
+        0.019624648,
+        0.016874358,
+        0.017824601,
+        0.017354561,
+        0.016275386
+      ],
+      "validation": {
+        "repair_witnesses": 72,
+        "cut_size": 72,
+        "membership_and_maximality": true,
+        "cut_blocks_superset": true
+      }
+    },
+    {
+      "k": 24,
+      "input_facts": 346944,
+      "local_facts": 345600,
+      "full_local_bindings": 3981312,
+      "xy_supports": 288,
+      "yz_supports": 288,
+      "role_vertices": 288,
+      "maximum_count": 72,
+      "streaming_seconds_median": 0.644357753,
+      "separator_seconds_median": 0.140456507,
+      "speedup": 4.587596308371815,
+      "flow_seconds_median": 0.000925607,
+      "verification_seconds_median": 0.059161162,
+      "streaming_extra_peak_bytes": 5448224,
+      "separator_extra_peak_bytes": 2324280,
+      "relation_counts": {
+        "R": 384,
+        "S": 384,
+        "T": 288,
+        "U": 288,
+        "E": 6912,
+        "F": 165888,
+        "G": 165888,
+        "H": 6912
+      },
+      "streaming_seconds_runs": [
+        0.604492941,
+        0.602488945,
+        0.734426342,
+        0.644357753,
+        0.670954706
+      ],
+      "separator_seconds_runs": [
+        0.138221803,
+        0.140456507,
+        0.131376347,
+        0.148229293,
+        0.147185819
+      ],
+      "flow_seconds_runs": [
+        0.001145915,
+        0.00091388,
+        0.002090691,
+        0.000925607,
+        0.000900199
+      ],
+      "verification_seconds_runs": [
+        0.065810806,
+        0.063228343,
+        0.055267199,
+        0.052666259,
+        0.059161162
+      ],
+      "streaming_cpu_seconds_runs": [
+        0.604035506,
+        0.602066779,
+        0.733877612,
+        0.64387475,
+        0.670578818
+      ],
+      "separator_cpu_seconds_runs": [
+        0.138049343,
+        0.140304507,
+        0.131367544,
+        0.147987873,
+        0.147179491
+      ],
+      "flow_cpu_seconds_runs": [
+        0.001110592,
+        0.000908491,
+        0.001348006,
+        0.000918866,
+        0.000896433
+      ],
+      "verification_cpu_seconds_runs": [
+        0.065804581,
+        0.063219757,
+        0.055106801,
+        0.052659331,
+        0.059153379
+      ],
+      "validation": {
+        "repair_witnesses": 72,
+        "cut_size": 72,
+        "membership_and_maximality": true,
+        "cut_blocks_superset": true
+      }
+    },
+    {
+      "k": 32,
+      "input_facts": 609600,
+      "local_facts": 608256,
+      "full_local_bindings": 9437184,
+      "xy_supports": 288,
+      "yz_supports": 288,
+      "role_vertices": 288,
+      "maximum_count": 72,
+      "streaming_seconds_median": 1.565175349,
+      "separator_seconds_median": 0.301295254,
+      "speedup": 5.19482244814915,
+      "flow_seconds_median": 0.001094719,
+      "verification_seconds_median": 0.137107649,
+      "streaming_extra_peak_bytes": 8028704,
+      "separator_extra_peak_bytes": 2711352,
+      "relation_counts": {
+        "R": 384,
+        "S": 384,
+        "T": 288,
+        "U": 288,
+        "E": 9216,
+        "F": 294912,
+        "G": 294912,
+        "H": 9216
+      },
+      "streaming_seconds_runs": [
+        1.548777584,
+        1.592015194,
+        1.565175349,
+        1.576202754,
+        1.543319364
+      ],
+      "separator_seconds_runs": [
+        0.325099015,
+        0.288264338,
+        0.301295254,
+        0.289867844,
+        0.337310823
+      ],
+      "flow_seconds_runs": [
+        0.001147908,
+        0.001094719,
+        0.00137819,
+        0.000908282,
+        0.000932918
+      ],
+      "verification_seconds_runs": [
+        0.124331734,
+        0.128333386,
+        0.141213948,
+        0.142534112,
+        0.137107649
+      ],
+      "streaming_cpu_seconds_runs": [
+        1.548398875,
+        1.589059774,
+        1.564793753,
+        1.573344208,
+        1.54322617
+      ],
+      "separator_cpu_seconds_runs": [
+        0.325048788,
+        0.288240012,
+        0.301286536,
+        0.289818388,
+        0.337295484
+      ],
+      "flow_cpu_seconds_runs": [
+        0.001142399,
+        0.001086576,
+        0.00137216,
+        0.000902713,
+        0.000926758
+      ],
+      "verification_cpu_seconds_runs": [
+        0.124326212,
+        0.128317998,
+        0.141172787,
+        0.142523255,
+        0.137098758
+      ],
+      "validation": {
+        "repair_witnesses": 72,
+        "cut_size": 72,
+        "membership_and_maximality": true,
+        "cut_blocks_superset": true
+      }
+    }
+  ]
+}

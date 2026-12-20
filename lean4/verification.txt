@@ -1,0 +1,70 @@
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+✔ [2/24] Built JoinBounds.Repair (527ms)
+✔ [4/24] Built JoinBounds.Relabel (894ms)
+✔ [6/24] Built JoinBounds.PairRecovery (878ms)
+✔ [8/24] Built JoinBounds.ForestLift (590ms)
+✔ [10/24] Built JoinBounds.Nonlocal (1.0s)
+✔ [12/24] Built JoinBounds.SourceViews (555ms)
+✔ [14/24] Built JoinBounds.SubdivisionScore (717ms)
+✔ [16/24] Built JoinBounds.StarCover (802ms)
+✔ [18/24] Built JoinBounds.MissingScope (421ms)
+✔ [20/24] Built JoinBounds.EqualSize (444ms)
+✔ [22/24] Built JoinBounds (358ms)
+Build completed successfully (24 jobs).
+Audited 544 theorem declarations in 10 proof modules.
+Modules: [JoinBounds.SubdivisionScore,
+ JoinBounds.Repair,
+ JoinBounds.ForestLift,
+ JoinBounds.SourceViews,
+ JoinBounds.PairRecovery,
+ JoinBounds.Relabel,
+ JoinBounds.EqualSize,
+ JoinBounds.Nonlocal,
+ JoinBounds.StarCover,
+ JoinBounds.MissingScope].
+Transitive axiom dependencies: [Quot.sound, Classical.choice, propext].
+'JoinBounds.simultaneousWitnesses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JoinBounds.thresholdIffFDSubset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JoinBounds.witnessDeterminedAtSource' depends on axioms: [propext, Quot.sound]
+'JoinBounds.ForestLift.liftSupportedPaths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JoinBounds.ForestLift.threshold_iff_sourcePacking' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JoinBounds.ForestLift.rootJoinDependency' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JoinBounds.ForestLift.thresholdDeterminedByViews' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JoinBounds.MissingScope.arbitraryGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JoinBounds.EqualSize.separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JoinBounds.Nonlocal.witnessIffTriangle' depends on axioms: [propext, Quot.sound]
+'JoinBounds.Nonlocal.reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JoinBounds.Nonlocal.FigureTwo.projectedReduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JoinBounds.Nonlocal.FigureTwo.edgeReduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JoinBounds.Nonlocal.FigureTwo.printedOptimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JoinBounds.Relabel.restore_published_labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JoinBounds.Relabel.realize_intermediate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JoinBounds.StarCover.star_cover_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JoinBounds.StarCover.realizable_iff_cover_number' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JoinBounds.StarCover.sharp_lower_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JoinBounds.StarCover.sharp_lower_packing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JoinBounds.StarCover.hidden_center_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JoinBounds.PairRecovery.Subdivision.subcubicReduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JoinBounds.PairRecovery.Subdivision.Score.thresholdShift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JoinBounds.PairRecovery.Subdivision.Score.alphaShift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JoinBounds.PairRecovery.Subdivision.Score.decodeAdditiveError' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'JoinBounds.PairRecovery.Subdivision.Score.subcubicSourceReduction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'JoinBounds.PairRecovery.Subdivision.PortGraph.completionPacking_iff_independent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'JoinBounds.PairRecovery.ThreeRowExample.spuriousCell' depends on axioms: [propext]
+replaying JoinBounds with --fresh
+Exporting 28 named results with their complete dependencies.
+Lean default kernel accepts the solution
+Independent proof-term replay with Nanoda.
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+
+axiom propext {a b : Prop} : Iff a b → Eq a b
+
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)
+
+Checked 2875 declarations with no errors
