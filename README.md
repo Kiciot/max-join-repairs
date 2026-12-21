@@ -1,6 +1,6 @@
 # Maximum Join Cardinality under Primary-Key Repairs: Complexity and Determinacy
 
-Jingchuan Ma, Yuqing Shao, Yanhua Liu and Qiaoyun Huang
+Jingchuan Ma, Xin Wei, Yuqing Shao, Yanhua Liu, and Qiaoyun Huang
 
 [Technical companion](companion.pdf) · [Reproduction guide](REPLAY.md) · [Data sources](sources/) · [Checksums](SHA256SUMS.txt)
 

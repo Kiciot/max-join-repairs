@@ -17,7 +17,7 @@ def require(ok, message):
         raise ValueError(message)
 
 
-def leipzig(load):
+def leipzig(load, archive):
     raw = load("maxsat-baseline.json")
     reduced = load("maxsat-baseline-reduced.json")
     require(raw["cap_s"] == reduced["cap_s"] == 10, "different time limits")
@@ -37,6 +37,24 @@ def leipzig(load):
         require(actual == (active, pairs, v, lo, hi), case)
         require((s["full"], s["split_min"], s["split_max"]) == (v, lo, hi), "endpoints")
         print(case, "labels, pairs, records, L, U", *actual)
+
+        # An input mapping contributes to a join projection only if its
+        # DBLP identifier also occurs on the opposite side.
+        instance = json.loads(decompress(archive.read(f"artifact/instances/{case}.json.gz")))
+        left = set(map(tuple, instance["left"]))
+        right = set(map(tuple, instance["right"]))
+        dx = Counter(y for x, y in left)
+        dz = Counter(y for y, z in right)
+        common = dx.keys() & dz.keys()
+        require(common == set(r["active_dblp"]), "active DBLP identifiers")
+        projections = sum(dx[y] for y in common), sum(dz[y] for y in common)
+        joined = sum(dx[y] * dz[y] for y in common)
+        require((len(left), len(right), *projections, joined) ==
+                tuple(s["actual"][k] for k in ("AB", "BC", "active_AB", "active_BC", "joined")),
+                "raw mappings, active projections and join count")
+        require(sum(dx[y] > 1 for y in common) == s["degrees"]["DBLP_to_ACM"]["multiple"],
+                "active DBLP identifiers with multiple ACM partners")
+        print("  raw XY / YZ, projected XY / YZ, joined", len(left), len(right), *projections, joined)
         rs = [x for x in rows if x["case"] == case + "/split"]
         methods = {x["method"]: x for x in rs}
         require(len(rs) == len(methods) == 4, "baseline rows")
@@ -68,6 +86,7 @@ def leipzig(load):
         print("  separate phase medians ms, build / flow / extraction+repair / total",
               *(f"{values[k]:.2f}" for k in keys))
         if idx == 2:
+            require(projections == (3220, 10929), "two-word join projections")
             low = r["low"]
             require((sum(len(x) for x,z in low),sum(len(z) for x,z in low)) == (2490,7503),
                     "lower construction sizes")
@@ -103,6 +122,34 @@ def weeks(load):
     require(tally == {"lastfm-forced":68,"delicious-forced":276,
                       "disjunction":4,"alternative":3}, "weekly counts")
     print(dict(tally))
+
+    # Only two tag-artist pairs restrict a count in this release. Each
+    # eliminates one of two possible counts, so the IDs settle the tie.
+    inputs = load("summary-certificates-lastfm-inputs.json.gz")["weeks"]["2008-W40"]
+    order = load("query-plan.json.gz")["2008-W40"]["order"]
+    require(len(inputs["pairs"][2]) == 3848 and
+            [p["pair"] for p in order] == [[49, 89], [49, 289]] and
+            all(p["full_range"] == [1, 2] for p in order) and
+            [p["cover_range"] for p in order] == [[1, 1], [2, 2]], "2008-W40 request tie")
+    print("2008-W40: 3,848 pairs, (49, 89) precedes (49, 289) by ID at equal scores")
+
+
+def certificate_costs(load, archive):
+    trials = load("bare-summary-stats.json")["repetitions"]
+    require(sorted(t["rep"] for t in trials) == [1, 2, 3], "weekly repetitions")
+    for t in trials:
+        raw = archive.read(f"artifact/results/bare-summary-r{t['rep']}-proofs.json.gz")
+        require(len(raw) == t["proof_bytes"] == 195267 and t["replay"]["complete"] and
+                sha256(raw).hexdigest() == t["replay"]["proof_sha256"], "weekly proof file")
+        bundles = json.loads(decompress(raw))["weeks"]
+        require({src: len(ws) for src, ws in bundles.items()} == {"lastfm": 74, "delicious": 277}
+                and all(w["support"] and w["frequency"] for ws in bundles.values()
+                        for w in ws.values()), "both certificate types in each weekly entry")
+    generation = median(t["worker_s"]["generation"] for t in trials)
+    total = median(t["end_to_end_s"] for t in trials)
+    require((round(generation, 2), round(total, 2)) == (16.26, 20.33), "weekly timing medians")
+    print("351 weeks, support and frequency proofs, gzip bytes per run", len(raw))
+    print(f"  archived medians in seconds, decoded generation / end-to-end {generation:.2f} {total:.2f}")
 
 
 def connected_instance(case):
@@ -170,8 +217,9 @@ def main():
         def load(name):
             b=archive.read("artifact/results/"+name)
             return json.loads(decompress(b) if name.endswith(".gz") else b)
-        leipzig(load)
+        leipzig(load, archive)
         weeks(load)
+        certificate_costs(load, archive)
         search(load)
 
 
