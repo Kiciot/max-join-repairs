@@ -1,0 +1,446 @@
+{
+  "repetitions": [
+    {
+      "end_to_end_s": 20.274860832985723,
+      "generation_process_s": 16.947830457997043,
+      "phase_sum_s": {
+        "frequency_force_pack": 4.752669214300113,
+        "join": 0.5106068272143602,
+        "support_force_pack": 4.037509438814595,
+        "support_residual": 1.488541582977632,
+        "upper_closure_lp": 0.3854931700916495,
+        "upper_role_three_cuts": 5.144687165913638
+      },
+      "proof_bytes": 195267,
+      "proof_json_bytes": 938034,
+      "rep": 1,
+      "replay": {
+        "complete": true,
+        "counts": {
+          "frequency_forced": 351,
+          "support_alternative": 3,
+          "support_disjunction": 4,
+          "support_forced": 344
+        },
+        "errors": {},
+        "phases": {
+          "proof_verification": 2.86126033400069,
+          "reader": 0.39756654200027697
+        },
+        "proof_sha256": "c2d76d8b3bdf13bb8afe3348e25c42e776d7d1756d5f69cbb353288035f774ac",
+        "residuals": {
+          "delicious/2009-W41": {
+            "branch_packings": 2,
+            "frequency": "forced",
+            "frequency_interval": [
+              158,
+              158
+            ],
+            "support": "disjunction",
+            "support_interval": [
+              157,
+              157
+            ],
+            "upper": 158
+          },
+          "lastfm/2008-W14": {
+            "frequency": "forced",
+            "frequency_interval": [
+              173,
+              173
+            ],
+            "low": 172,
+            "population": 3034,
+            "support": "alternative",
+            "support_interval": [
+              172,
+              172
+            ],
+            "upper": 173
+          },
+          "lastfm/2008-W40": {
+            "frequency": "forced",
+            "frequency_interval": [
+              232,
+              232
+            ],
+            "low": 231,
+            "population": 4011,
+            "support": "alternative",
+            "support_interval": [
+              230,
+              230
+            ],
+            "upper": 232
+          },
+          "lastfm/2010-W04": {
+            "branch_packings": 12,
+            "frequency": "forced",
+            "frequency_interval": [
+              236,
+              236
+            ],
+            "support": "disjunction",
+            "support_interval": [
+              233,
+              233
+            ],
+            "upper": 236
+          },
+          "lastfm/2010-W17": {
+            "branch_packings": 2,
+            "frequency": "forced",
+            "frequency_interval": [
+              272,
+              272
+            ],
+            "support": "disjunction",
+            "support_interval": [
+              271,
+              271
+            ],
+            "upper": 272
+          },
+          "lastfm/2010-W39": {
+            "frequency": "forced",
+            "frequency_interval": [
+              261,
+              261
+            ],
+            "low": 260,
+            "population": 4250,
+            "support": "alternative",
+            "support_interval": [
+              260,
+              260
+            ],
+            "upper": 261
+          },
+          "lastfm/2010-W43": {
+            "branch_packings": 2,
+            "frequency": "forced",
+            "frequency_interval": [
+              265,
+              265
+            ],
+            "support": "disjunction",
+            "support_interval": [
+              264,
+              264
+            ],
+            "upper": 265
+          }
+        }
+      },
+      "replay_process_s": 3.3270303749886807,
+      "start_utc": "2026-12-24T07:35:13.536892+00:00",
+      "week_s": {
+        "max": 1.0900517079862766,
+        "median": 0.00632870799745433,
+        "p95": 0.24751195797580294,
+        "slowest": "delicious/2010-W44"
+      },
+      "worker_s": {
+        "generation": 16.384447958000237,
+        "input_read_project_hash": 0.3546770839893725,
+        "proof_encode_compress_write_hash": 0.03088770800968632,
+        "solver_import": 0.07191058300668374
+      }
+    },
+    {
+      "end_to_end_s": 20.633775458991295,
+      "generation_process_s": 17.00863795899204,
+      "phase_sum_s": {
+        "frequency_force_pack": 4.751453159115044,
+        "join": 0.5128438288229518,
+        "support_force_pack": 4.00738046245533,
+        "support_residual": 1.4409626249980647,
+        "upper_closure_lp": 0.3627734179608524,
+        "upper_role_three_cuts": 5.284308120055357
+      },
+      "proof_bytes": 195267,
+      "proof_json_bytes": 938034,
+      "rep": 2,
+      "replay": {
+        "complete": true,
+        "counts": {
+          "frequency_forced": 351,
+          "support_alternative": 3,
+          "support_disjunction": 4,
+          "support_forced": 344
+        },
+        "errors": {},
+        "phases": {
+          "proof_verification": 3.1127367919834796,
+          "reader": 0.4351602919923607
+        },
+        "proof_sha256": "c2d76d8b3bdf13bb8afe3348e25c42e776d7d1756d5f69cbb353288035f774ac",
+        "residuals": {
+          "delicious/2009-W41": {
+            "branch_packings": 2,
+            "frequency": "forced",
+            "frequency_interval": [
+              158,
+              158
+            ],
+            "support": "disjunction",
+            "support_interval": [
+              157,
+              157
+            ],
+            "upper": 158
+          },
+          "lastfm/2008-W14": {
+            "frequency": "forced",
+            "frequency_interval": [
+              173,
+              173
+            ],
+            "low": 172,
+            "population": 3034,
+            "support": "alternative",
+            "support_interval": [
+              172,
+              172
+            ],
+            "upper": 173
+          },
+          "lastfm/2008-W40": {
+            "frequency": "forced",
+            "frequency_interval": [
+              232,
+              232
+            ],
+            "low": 231,
+            "population": 4011,
+            "support": "alternative",
+            "support_interval": [
+              230,
+              230
+            ],
+            "upper": 232
+          },
+          "lastfm/2010-W04": {
+            "branch_packings": 12,
+            "frequency": "forced",
+            "frequency_interval": [
+              236,
+              236
+            ],
+            "support": "disjunction",
+            "support_interval": [
+              233,
+              233
+            ],
+            "upper": 236
+          },
+          "lastfm/2010-W17": {
+            "branch_packings": 2,
+            "frequency": "forced",
+            "frequency_interval": [
+              272,
+              272
+            ],
+            "support": "disjunction",
+            "support_interval": [
+              271,
+              271
+            ],
+            "upper": 272
+          },
+          "lastfm/2010-W39": {
+            "frequency": "forced",
+            "frequency_interval": [
+              261,
+              261
+            ],
+            "low": 260,
+            "population": 4250,
+            "support": "alternative",
+            "support_interval": [
+              260,
+              260
+            ],
+            "upper": 261
+          },
+          "lastfm/2010-W43": {
+            "branch_packings": 2,
+            "frequency": "forced",
+            "frequency_interval": [
+              265,
+              265
+            ],
+            "support": "disjunction",
+            "support_interval": [
+              264,
+              264
+            ],
+            "upper": 265
+          }
+        }
+      },
+      "replay_process_s": 3.625137499999255,
+      "start_utc": "2026-12-24T07:35:33.813262+00:00",
+      "week_s": {
+        "max": 1.114025875023799,
+        "median": 0.006706542015308514,
+        "p95": 0.25077495799632743,
+        "slowest": "delicious/2010-W44"
+      },
+      "worker_s": {
+        "generation": 16.430870291980682,
+        "input_read_project_hash": 0.3569706669950392,
+        "proof_encode_compress_write_hash": 0.03113116600434296,
+        "solver_import": 0.07618879101937637
+      }
+    },
+    {
+      "end_to_end_s": 19.44647837500088,
+      "generation_process_s": 16.284363958984613,
+      "phase_sum_s": {
+        "frequency_force_pack": 4.600044257473201,
+        "join": 0.48663708471576683,
+        "support_force_pack": 3.929825797007652,
+        "support_residual": 1.5049083329504356,
+        "upper_closure_lp": 0.3788880399952177,
+        "upper_role_three_cuts": 4.7551091199566144
+      },
+      "proof_bytes": 195267,
+      "proof_json_bytes": 938034,
+      "rep": 3,
+      "replay": {
+        "complete": true,
+        "counts": {
+          "frequency_forced": 351,
+          "support_alternative": 3,
+          "support_disjunction": 4,
+          "support_forced": 344
+        },
+        "errors": {},
+        "phases": {
+          "proof_verification": 2.693757957982598,
+          "reader": 0.40114258299581707
+        },
+        "proof_sha256": "c2d76d8b3bdf13bb8afe3348e25c42e776d7d1756d5f69cbb353288035f774ac",
+        "residuals": {
+          "delicious/2009-W41": {
+            "branch_packings": 2,
+            "frequency": "forced",
+            "frequency_interval": [
+              158,
+              158
+            ],
+            "support": "disjunction",
+            "support_interval": [
+              157,
+              157
+            ],
+            "upper": 158
+          },
+          "lastfm/2008-W14": {
+            "frequency": "forced",
+            "frequency_interval": [
+              173,
+              173
+            ],
+            "low": 172,
+            "population": 3034,
+            "support": "alternative",
+            "support_interval": [
+              172,
+              172
+            ],
+            "upper": 173
+          },
+          "lastfm/2008-W40": {
+            "frequency": "forced",
+            "frequency_interval": [
+              232,
+              232
+            ],
+            "low": 231,
+            "population": 4011,
+            "support": "alternative",
+            "support_interval": [
+              230,
+              230
+            ],
+            "upper": 232
+          },
+          "lastfm/2010-W04": {
+            "branch_packings": 12,
+            "frequency": "forced",
+            "frequency_interval": [
+              236,
+              236
+            ],
+            "support": "disjunction",
+            "support_interval": [
+              233,
+              233
+            ],
+            "upper": 236
+          },
+          "lastfm/2010-W17": {
+            "branch_packings": 2,
+            "frequency": "forced",
+            "frequency_interval": [
+              272,
+              272
+            ],
+            "support": "disjunction",
+            "support_interval": [
+              271,
+              271
+            ],
+            "upper": 272
+          },
+          "lastfm/2010-W39": {
+            "frequency": "forced",
+            "frequency_interval": [
+              261,
+              261
+            ],
+            "low": 260,
+            "population": 4250,
+            "support": "alternative",
+            "support_interval": [
+              260,
+              260
+            ],
+            "upper": 261
+          },
+          "lastfm/2010-W43": {
+            "branch_packings": 2,
+            "frequency": "forced",
+            "frequency_interval": [
+              265,
+              265
+            ],
+            "support": "disjunction",
+            "support_interval": [
+              264,
+              264
+            ],
+            "upper": 265
+          }
+        }
+      },
+      "replay_process_s": 3.1621144160162657,
+      "start_utc": "2026-12-24T07:35:54.448684+00:00",
+      "week_s": {
+        "max": 0.9608479170128703,
+        "median": 0.006244499993044883,
+        "p95": 0.24759562499821186,
+        "slowest": "delicious/2010-W44"
+      },
+      "worker_s": {
+        "generation": 15.718724083999405,
+        "input_read_project_hash": 0.3548248749866616,
+        "proof_encode_compress_write_hash": 0.02964625001186505,
+        "solver_import": 0.07220370799768716
+      }
+    }
+  ],
+  "timing": "Sequential fresh processes, monotonic wall seconds; OS cache uncontrolled. End-to-end includes startup, input projection, proof and timing-log writes, process exits and disk replay. Week times cover inference only; p95 is the nearest rank."
+}

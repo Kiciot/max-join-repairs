@@ -1,0 +1,795 @@
+{
+  "baseline": {
+    "movielens": {
+      "flow": 58,
+      "tree": 53
+    },
+    "trials": 105,
+    "guarded_trials": 7,
+    "timed_out_screens": 9
+  },
+  "release": 3,
+  "simple": {
+    "bib-mapped": {
+      "active": 2161,
+      "outer": 4965,
+      "left": 2161,
+      "right": 4965,
+      "interval": [
+        2142,
+        2153
+      ]
+    },
+    "bib-prefix3": {
+      "active": 2200,
+      "outer": 5672,
+      "left": 2525,
+      "right": 5780,
+      "interval": [
+        2109,
+        2169
+      ]
+    },
+    "bib-prefix2": {
+      "active": 2248,
+      "outer": 11014,
+      "left": 3220,
+      "right": 10929,
+      "interval": [
+        1979,
+        2191
+      ]
+    }
+  },
+  "real": {
+    "year_sqlite": {
+      "original_facts": 52133,
+      "timed_facts": 52063,
+      "original_witnesses": 2201,
+      "witnesses": 2201
+    },
+    "census_reference": "Verified 2334 links, 120473 tract witnesses and 1535803076367 square meters for the separate area objective.",
+    "census_thresholds": [
+      {
+        "above_or_at_threshold": 2296,
+        "cardinality": 2334,
+        "minimum_below_threshold": 38,
+        "threshold_m2": 1000000
+      },
+      {
+        "above_or_at_threshold": 1800,
+        "cardinality": 2334,
+        "minimum_below_threshold": 534,
+        "threshold_m2": 10000000
+      }
+    ],
+    "census_metrics": {
+      "adjacent_matching_sizes": [
+        2351,
+        72412,
+        2462
+      ],
+      "area_greedy": 2323,
+      "area_optimum_m2": 1535803076367,
+      "area_solution_links": 2318,
+      "common_pairs": 6461,
+      "direct_only": [],
+      "direct_optimum": 2334,
+      "direct_pairs": 6461,
+      "eligible_middle_pairs": 120473,
+      "eligible_without_two_assignments": 0,
+      "greedy": 2263,
+      "greedy_augmenting_path": [
+        [
+          "0101305",
+          "01073012302",
+          "01073012104",
+          "0101301",
+          234866
+        ],
+        [
+          "0101304",
+          "01073011600",
+          "01073011600",
+          "0101301",
+          105758785
+        ],
+        [
+          "0101304",
+          "01073011704",
+          "01073011704",
+          "0101402",
+          66962276
+        ]
+      ],
+      "minimum_single_tract_overlap_m2": {
+        "1": {
+          "optimum": 2334,
+          "pairs": 6461,
+          "tract_witnesses": 120473
+        },
+        "1000000": {
+          "optimum": 2299,
+          "pairs": 3275,
+          "tract_witnesses": 73980
+        },
+        "10000000": {
+          "optimum": 1804,
+          "pairs": 2357,
+          "tract_witnesses": 30895
+        }
+      },
+      "new_with_multiple_old": 1916,
+      "old_with_multiple_new": 1873,
+      "optimum": 2334,
+      "pairs": 6461,
+      "state_caps": 2341,
+      "states": {
+        "01": {
+          "area_greedy": 33,
+          "direct_optimum": 34,
+          "direct_pairs": 78,
+          "greedy": 33,
+          "new": 39,
+          "old": 34,
+          "optimum": 34,
+          "pairs": 78,
+          "witnesses": 1886
+        },
+        "02": {
+          "area_greedy": 5,
+          "direct_optimum": 5,
+          "direct_pairs": 19,
+          "greedy": 5,
+          "new": 5,
+          "old": 5,
+          "optimum": 5,
+          "pairs": 19,
+          "witnesses": 352
+        },
+        "04": {
+          "area_greedy": 54,
+          "direct_optimum": 54,
+          "direct_pairs": 186,
+          "greedy": 53,
+          "new": 57,
+          "old": 54,
+          "optimum": 54,
+          "pairs": 186,
+          "witnesses": 2629
+        },
+        "05": {
+          "area_greedy": 18,
+          "direct_optimum": 19,
+          "direct_pairs": 72,
+          "greedy": 17,
+          "new": 20,
+          "old": 20,
+          "optimum": 19,
+          "pairs": 72,
+          "witnesses": 1425
+        },
+        "06": {
+          "area_greedy": 263,
+          "direct_optimum": 264,
+          "direct_pairs": 858,
+          "greedy": 255,
+          "new": 281,
+          "old": 265,
+          "optimum": 264,
+          "pairs": 858,
+          "witnesses": 12681
+        },
+        "08": {
+          "area_greedy": 42,
+          "direct_optimum": 42,
+          "direct_pairs": 131,
+          "greedy": 40,
+          "new": 45,
+          "old": 42,
+          "optimum": 42,
+          "pairs": 131,
+          "witnesses": 2242
+        },
+        "09": {
+          "area_greedy": 25,
+          "direct_optimum": 25,
+          "direct_pairs": 57,
+          "greedy": 22,
+          "new": 25,
+          "old": 26,
+          "optimum": 25,
+          "pairs": 57,
+          "witnesses": 1280
+        },
+        "10": {
+          "area_greedy": 6,
+          "direct_optimum": 6,
+          "direct_pairs": 18,
+          "greedy": 6,
+          "new": 8,
+          "old": 6,
+          "optimum": 6,
+          "pairs": 18,
+          "witnesses": 416
+        },
+        "11": {
+          "area_greedy": 5,
+          "direct_optimum": 5,
+          "direct_pairs": 15,
+          "greedy": 5,
+          "new": 6,
+          "old": 5,
+          "optimum": 5,
+          "pairs": 15,
+          "witnesses": 276
+        },
+        "12": {
+          "area_greedy": 151,
+          "direct_optimum": 151,
+          "direct_pairs": 381,
+          "greedy": 150,
+          "new": 168,
+          "old": 151,
+          "optimum": 151,
+          "pairs": 381,
+          "witnesses": 6845
+        },
+        "13": {
+          "area_greedy": 72,
+          "direct_optimum": 72,
+          "direct_pairs": 153,
+          "greedy": 67,
+          "new": 77,
+          "old": 72,
+          "optimum": 72,
+          "pairs": 153,
+          "witnesses": 3571
+        },
+        "15": {
+          "area_greedy": 10,
+          "direct_optimum": 10,
+          "direct_pairs": 20,
+          "greedy": 10,
+          "new": 10,
+          "old": 10,
+          "optimum": 10,
+          "pairs": 20,
+          "witnesses": 559
+        },
+        "16": {
+          "area_greedy": 14,
+          "direct_optimum": 14,
+          "direct_pairs": 54,
+          "greedy": 14,
+          "new": 14,
+          "old": 14,
+          "optimum": 14,
+          "pairs": 54,
+          "witnesses": 813
+        },
+        "17": {
+          "area_greedy": 86,
+          "direct_optimum": 86,
+          "direct_pairs": 274,
+          "greedy": 81,
+          "new": 88,
+          "old": 88,
+          "optimum": 86,
+          "pairs": 274,
+          "witnesses": 4914
+        },
+        "18": {
+          "area_greedy": 50,
+          "direct_optimum": 50,
+          "direct_pairs": 85,
+          "greedy": 50,
+          "new": 51,
+          "old": 50,
+          "optimum": 50,
+          "pairs": 85,
+          "witnesses": 2360
+        },
+        "19": {
+          "area_greedy": 22,
+          "direct_optimum": 22,
+          "direct_pairs": 40,
+          "greedy": 22,
+          "new": 24,
+          "old": 22,
+          "optimum": 22,
+          "pairs": 40,
+          "witnesses": 1340
+        },
+        "20": {
+          "area_greedy": 21,
+          "direct_optimum": 21,
+          "direct_pairs": 43,
+          "greedy": 21,
+          "new": 21,
+          "old": 22,
+          "optimum": 21,
+          "pairs": 43,
+          "witnesses": 1205
+        },
+        "21": {
+          "area_greedy": 34,
+          "direct_optimum": 34,
+          "direct_pairs": 53,
+          "greedy": 34,
+          "new": 35,
+          "old": 34,
+          "optimum": 34,
+          "pairs": 53,
+          "witnesses": 1781
+        },
+        "22": {
+          "area_greedy": 34,
+          "direct_optimum": 34,
+          "direct_pairs": 86,
+          "greedy": 34,
+          "new": 35,
+          "old": 34,
+          "optimum": 34,
+          "pairs": 86,
+          "witnesses": 1993
+        },
+        "23": {
+          "area_greedy": 10,
+          "direct_optimum": 10,
+          "direct_pairs": 14,
+          "greedy": 10,
+          "new": 10,
+          "old": 10,
+          "optimum": 10,
+          "pairs": 14,
+          "witnesses": 466
+        },
+        "24": {
+          "area_greedy": 44,
+          "direct_optimum": 44,
+          "direct_pairs": 102,
+          "greedy": 44,
+          "new": 48,
+          "old": 44,
+          "optimum": 44,
+          "pairs": 102,
+          "witnesses": 1987
+        },
+        "25": {
+          "area_greedy": 50,
+          "direct_optimum": 52,
+          "direct_pairs": 156,
+          "greedy": 50,
+          "new": 54,
+          "old": 52,
+          "optimum": 52,
+          "pairs": 156,
+          "witnesses": 2200
+        },
+        "26": {
+          "area_greedy": 68,
+          "direct_optimum": 68,
+          "direct_pairs": 161,
+          "greedy": 68,
+          "new": 68,
+          "old": 68,
+          "optimum": 68,
+          "pairs": 161,
+          "witnesses": 4146
+        },
+        "27": {
+          "area_greedy": 42,
+          "direct_optimum": 43,
+          "direct_pairs": 142,
+          "greedy": 42,
+          "new": 48,
+          "old": 43,
+          "optimum": 43,
+          "pairs": 142,
+          "witnesses": 2720
+        },
+        "28": {
+          "area_greedy": 20,
+          "direct_optimum": 20,
+          "direct_pairs": 31,
+          "greedy": 20,
+          "new": 21,
+          "old": 21,
+          "optimum": 20,
+          "pairs": 31,
+          "witnesses": 1230
+        },
+        "29": {
+          "area_greedy": 46,
+          "direct_optimum": 47,
+          "direct_pairs": 108,
+          "greedy": 47,
+          "new": 47,
+          "old": 47,
+          "optimum": 47,
+          "pairs": 108,
+          "witnesses": 2531
+        },
+        "30": {
+          "area_greedy": 7,
+          "direct_optimum": 7,
+          "direct_pairs": 24,
+          "greedy": 7,
+          "new": 8,
+          "old": 7,
+          "optimum": 7,
+          "pairs": 24,
+          "witnesses": 728
+        },
+        "31": {
+          "area_greedy": 14,
+          "direct_optimum": 14,
+          "direct_pairs": 26,
+          "greedy": 14,
+          "new": 14,
+          "old": 14,
+          "optimum": 14,
+          "pairs": 26,
+          "witnesses": 720
+        },
+        "32": {
+          "area_greedy": 18,
+          "direct_optimum": 18,
+          "direct_pairs": 52,
+          "greedy": 16,
+          "new": 20,
+          "old": 18,
+          "optimum": 18,
+          "pairs": 52,
+          "witnesses": 1075
+        },
+        "33": {
+          "area_greedy": 10,
+          "direct_optimum": 10,
+          "direct_pairs": 33,
+          "greedy": 10,
+          "new": 10,
+          "old": 10,
+          "optimum": 10,
+          "pairs": 33,
+          "witnesses": 767
+        },
+        "34": {
+          "area_greedy": 73,
+          "direct_optimum": 73,
+          "direct_pairs": 277,
+          "greedy": 72,
+          "new": 74,
+          "old": 73,
+          "optimum": 73,
+          "pairs": 277,
+          "witnesses": 3780
+        },
+        "35": {
+          "area_greedy": 17,
+          "direct_optimum": 17,
+          "direct_pairs": 65,
+          "greedy": 16,
+          "new": 17,
+          "old": 18,
+          "optimum": 17,
+          "pairs": 65,
+          "witnesses": 1108
+        },
+        "36": {
+          "area_greedy": 143,
+          "direct_optimum": 143,
+          "direct_pairs": 310,
+          "greedy": 137,
+          "new": 144,
+          "old": 145,
+          "optimum": 143,
+          "pairs": 310,
+          "witnesses": 6722
+        },
+        "37": {
+          "area_greedy": 76,
+          "direct_optimum": 76,
+          "direct_pairs": 286,
+          "greedy": 76,
+          "new": 76,
+          "old": 78,
+          "optimum": 76,
+          "pairs": 286,
+          "witnesses": 3619
+        },
+        "38": {
+          "area_greedy": 5,
+          "direct_optimum": 5,
+          "direct_pairs": 12,
+          "greedy": 5,
+          "new": 6,
+          "old": 5,
+          "optimum": 5,
+          "pairs": 12,
+          "witnesses": 434
+        },
+        "39": {
+          "area_greedy": 86,
+          "direct_optimum": 89,
+          "direct_pairs": 242,
+          "greedy": 82,
+          "new": 90,
+          "old": 93,
+          "optimum": 89,
+          "pairs": 242,
+          "witnesses": 4216
+        },
+        "40": {
+          "area_greedy": 27,
+          "direct_optimum": 28,
+          "direct_pairs": 99,
+          "greedy": 25,
+          "new": 31,
+          "old": 28,
+          "optimum": 28,
+          "pairs": 99,
+          "witnesses": 1716
+        },
+        "41": {
+          "area_greedy": 31,
+          "direct_optimum": 31,
+          "direct_pairs": 111,
+          "greedy": 29,
+          "new": 35,
+          "old": 31,
+          "optimum": 31,
+          "pairs": 111,
+          "witnesses": 1537
+        },
+        "42": {
+          "area_greedy": 92,
+          "direct_optimum": 92,
+          "direct_pairs": 226,
+          "greedy": 92,
+          "new": 95,
+          "old": 92,
+          "optimum": 92,
+          "pairs": 226,
+          "witnesses": 4781
+        },
+        "44": {
+          "area_greedy": 7,
+          "direct_optimum": 7,
+          "direct_pairs": 20,
+          "greedy": 7,
+          "new": 7,
+          "old": 7,
+          "optimum": 7,
+          "pairs": 20,
+          "witnesses": 506
+        },
+        "45": {
+          "area_greedy": 30,
+          "direct_optimum": 30,
+          "direct_pairs": 111,
+          "greedy": 30,
+          "new": 41,
+          "old": 30,
+          "optimum": 30,
+          "pairs": 111,
+          "witnesses": 1755
+        },
+        "46": {
+          "area_greedy": 6,
+          "direct_optimum": 6,
+          "direct_pairs": 13,
+          "greedy": 6,
+          "new": 6,
+          "old": 6,
+          "optimum": 6,
+          "pairs": 13,
+          "witnesses": 358
+        },
+        "47": {
+          "area_greedy": 49,
+          "direct_optimum": 49,
+          "direct_pairs": 122,
+          "greedy": 48,
+          "new": 58,
+          "old": 49,
+          "optimum": 49,
+          "pairs": 122,
+          "witnesses": 2195
+        },
+        "48": {
+          "area_greedy": 212,
+          "direct_optimum": 212,
+          "direct_pairs": 473,
+          "greedy": 211,
+          "new": 217,
+          "old": 212,
+          "optimum": 212,
+          "pairs": 473,
+          "witnesses": 8984
+        },
+        "49": {
+          "area_greedy": 22,
+          "direct_optimum": 22,
+          "direct_pairs": 87,
+          "greedy": 21,
+          "new": 23,
+          "old": 22,
+          "optimum": 22,
+          "pairs": 87,
+          "witnesses": 1238
+        },
+        "50": {
+          "area_greedy": 4,
+          "direct_optimum": 4,
+          "direct_pairs": 10,
+          "greedy": 4,
+          "new": 4,
+          "old": 4,
+          "optimum": 4,
+          "pairs": 10,
+          "witnesses": 434
+        },
+        "51": {
+          "area_greedy": 56,
+          "direct_optimum": 56,
+          "direct_pairs": 175,
+          "greedy": 50,
+          "new": 60,
+          "old": 56,
+          "optimum": 56,
+          "pairs": 175,
+          "witnesses": 3406
+        },
+        "53": {
+          "area_greedy": 56,
+          "direct_optimum": 56,
+          "direct_pairs": 213,
+          "greedy": 51,
+          "new": 61,
+          "old": 56,
+          "optimum": 56,
+          "pairs": 213,
+          "witnesses": 2886
+        },
+        "54": {
+          "area_greedy": 12,
+          "direct_optimum": 12,
+          "direct_pairs": 23,
+          "greedy": 11,
+          "new": 12,
+          "old": 13,
+          "optimum": 12,
+          "pairs": 23,
+          "witnesses": 838
+        },
+        "55": {
+          "area_greedy": 40,
+          "direct_optimum": 40,
+          "direct_pairs": 108,
+          "greedy": 38,
+          "new": 43,
+          "old": 40,
+          "optimum": 40,
+          "pairs": 108,
+          "witnesses": 2535
+        },
+        "56": {
+          "area_greedy": 5,
+          "direct_optimum": 5,
+          "direct_pairs": 6,
+          "greedy": 5,
+          "new": 5,
+          "old": 5,
+          "optimum": 5,
+          "pairs": 6,
+          "witnesses": 287
+        }
+      },
+      "witnessed_only": [],
+      "witnesses": 120473
+    }
+  },
+  "joint": {
+    "certificates": 49,
+    "instances": 20
+  },
+  "stress": 18,
+  "dense": {
+    "duals": 59,
+    "projected_cuts": 72
+  },
+  "weekly": {
+    "weeks": 351,
+    "ambiguous": 168,
+    "support_exact": 348,
+    "ambiguous_exact": 165,
+    "over_ten": 84,
+    "over_ten_exact": 81,
+    "by_source": {
+      "lastfm": {
+        "weeks": 74,
+        "ambiguous": 67,
+        "support_exact": 71,
+        "ambiguous_exact": 64,
+        "over_ten": 58,
+        "over_ten_exact": 55
+      },
+      "delicious": {
+        "weeks": 277,
+        "ambiguous": 101,
+        "support_exact": 277,
+        "ambiguous_exact": 101,
+        "over_ten": 26,
+        "over_ten_exact": 26
+      }
+    },
+    "replay_passes": 3,
+    "distinct_payloads": 1,
+    "requests": {
+      "2008-W14": {
+        "all_pairs": 2949,
+        "crossing_row": [
+          1423,
+          109,
+          293
+        ],
+        "decisive": 1,
+        "fixed_decisive": 1,
+        "pair": [
+          109,
+          293
+        ],
+        "population": 3034,
+        "replies": {
+          "1": 172,
+          "2": 173
+        },
+        "variable_counts": 116
+      },
+      "2008-W40": {
+        "all_pairs": 3848,
+        "crossing_row": [
+          129,
+          49,
+          89
+        ],
+        "decisive": 1,
+        "fixed_decisive": 1,
+        "pair": [
+          49,
+          89
+        ],
+        "population": 4011,
+        "replies": {
+          "1": 231,
+          "2": 232
+        },
+        "variable_counts": 348
+      },
+      "2010-W39": {
+        "all_pairs": 4008,
+        "crossing_row": [
+          214,
+          209,
+          157
+        ],
+        "decisive": 1,
+        "fixed_decisive": 1,
+        "pair": [
+          209,
+          157
+        ],
+        "population": 4250,
+        "replies": {
+          "2": 260,
+          "3": 261
+        },
+        "variable_counts": 509
+      }
+    }
+  },
+  "flow_certificates": 28,
+  "results_sha256": "d6a8c56b5a141913e71073c3ff7ba516d6a4507e55b33bcbaedb6e0969951cb2"
+}

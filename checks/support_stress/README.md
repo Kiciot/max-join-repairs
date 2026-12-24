@@ -1,6 +1,6 @@
-# Reproducing Table 7
+# Historical support measurements
 
-Table 7 measures the cost of constructing the local supports in §3 when the final flow network is fixed. This directory contains the independent Python implementation used for the table. The catalog compiler and its ARM measurements are in the adjacent `local_join/` directory.
+The historical control measures the cost of constructing the local supports in §3 when the final flow network is fixed. The current article uses [the M5 measurements](../../experiments-m5/README.md) for Table 6. This directory contains the original Python control. The catalog compiler and its ARM measurements are in the adjacent `local_join/` directory.
 
 ## Read the published measurements
 
@@ -8,7 +8,7 @@ From this directory, run the following with Python 3.12. The programs use the st
 
     python3 report_table.py
 
-The report recomputes each wall-time median from five individual observations in `results.json` and checks it against `results.csv`. It prints the six levels shown in Table 7. The archive records CPU times and the measurement environment as well. The published run used a single thread on Linux x86-64, CPython 3.12.14 and an AMD EPYC 9V74.
+The report recomputes each wall-time median from five individual observations in `results.json` and checks it against `results.csv`. It prints the six archived levels. The archive records CPU times and the measurement environment as well. The historical run used a single thread on Linux x86-64, CPython 3.12.14 and an AMD EPYC 9V74.
 
 ## Run the experiment
 

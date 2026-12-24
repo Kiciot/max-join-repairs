@@ -1,0 +1,5 @@
+2026-12-24T07:35:02.886810+00:00 latin 16 ipm
+Traceback (most recent call last):
+  File "dense.py", line 149, in <module>
+    assert rec['status']=='Time limit reached',rec
+AssertionError: {'status': 'Unknown', 'build_s': 0.00167183400481008, 'solve_s': 0.041781374980928376, 'check_s': 0.0010504999954719096, 'cells': 4096, 'dual_ub': 4096, 'objective': 15.999999984462452, 'ipm_steps': 12, 'simplex_steps': 0, 'certificate': 'dual-latin-16-ipm-0.json.gz', 'certificate_sha256': '89b0a4b4d682818d1e2bc98e2b7cae1626006e867da163f2a499991977cc60e8'}

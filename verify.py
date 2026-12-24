@@ -36,7 +36,7 @@ def check(cwd, label, *args):
 
 def main():
     check_archive()
-    check(ROOT, 'Tables 3–6: measured times, weekly residuals and paired search budgets', 'checks/article_tables.py')
+    check(ROOT, 'Tables 3–8: M5 log aggregates, release statistics and historical controls', 'checks/article_tables.py')
     with TemporaryDirectory(prefix='join-replay-') as tmp:
         local = Path(tmp)
         copytree(ROOT / 'checks', local / 'checks')
@@ -54,8 +54,8 @@ def main():
         check(local, 'Section 7.2: fixed row counts', 'checks/fixed_population.py')
         check(art, 'Theorem 8.3: footprint bounds', 'verify_gap.py')
         check(art, 'Section 9.1: Leipzig records and both endpoints', 'leipzig_release.py')
-        check(art, 'Table 5: support and histogram certificates', 'summary_certificates.py', 'verify')
-        check(local, 'Table 5: stratification by candidate count', 'checks/weekly_strata.py', str(art / 'results'))
+        check(art, 'Table 7: support and histogram certificates', 'summary_certificates.py', 'verify')
+        check(local, 'Table 7: stratification by candidate count', 'checks/weekly_strata.py', str(art / 'results'))
         check(art, 'Section 9.3: three support-only requests', 'point_requests.py', 'verify',
               'results/query-supports.json.gz', '--plan', 'results/query-plan.json.gz',
               '--answers', 'results/query-answers.json.gz', '--transcript', 'results/query-transcript.json.gz')
@@ -67,7 +67,7 @@ def main():
         check(art, 'Section 9.4: branching proofs and negative controls', 'packing_proofs.py', 'replay')
         check(art, 'Section 9.4: Latin controls', 'latin_expansion.py', 'verify')
         check(art, 'Section 9.4: zero-plane controls', 'hub_planes.py', 'verify')
-        check(local, 'Table 7: six rows from saved runs', 'checks/support_stress/report_table.py')
+        check(local, 'Historical support experiment: six saved rows', 'checks/support_stress/report_table.py')
     print('All 22 checks passed. See REPLAY.md for raw data, timings and Lean.')
 
 

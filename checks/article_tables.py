@@ -213,6 +213,11 @@ def search(load):
 
 
 def main():
+    import sys
+    import subprocess
+    print("Article measurements (M5)",flush=True)
+    subprocess.run([sys.executable,"-I","-S","-B",str(ROOT/"experiments-m5/article.py"),"--check"],check=True)
+    print("Release statistics and historical controls (companion Sections 3–5)")
     with ZipFile(ROOT/"inputs/experiments.zip") as archive:
         def load(name):
             b=archive.read("artifact/results/"+name)

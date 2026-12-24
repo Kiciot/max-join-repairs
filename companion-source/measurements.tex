@@ -1,0 +1,109 @@
+\documentclass[10pt,letterpaper]{article}
+\usepackage[left=54pt,right=54pt,top=74pt,bottom=86pt,footskip=26pt]{geometry}
+\usepackage{fontspec,booktabs,xcolor,amsmath}
+\setmainfont{LinLibertine_R.otf}[BoldFont=LinLibertine_RB.otf,ItalicFont=LinLibertine_RI.otf]
+\setsansfont{LinBiolinum_R.otf}[BoldFont=LinBiolinum_RB.otf]
+\definecolor{ink}{HTML}{183F54}
+\definecolor{sea}{HTML}{14675E}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\newcommand{\header}[2]{{\sffamily\color{sea}\bfseries\small TECHNICAL COMPANION\hfill #1}\par
+{\sffamily\bfseries\LARGE\color{ink}#2}\par}
+\newcommand{\subhead}[1]{\par\medskip{\sffamily\bfseries\large\color{ink}#1}\par}
+\newcommand{\tbl}[2]{\par\smallskip\begingroup\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}#1@{}}\toprule #2 \\ \bottomrule\end{tabular*}\par\endgroup}
+\begin{document}
+\setcounter{page}{13}
+\header{ARTICLE \S9.1--9.2}{8\quad Measuring the cost of a complete repair}
+The article reports one series on an Apple M5 Pro (64 GiB, macOS arm64). Sections 3--5 of this companion
+also give earlier measurements on the same problems. Use the tables here for comparisons with the article.
+We ran one benchmark at a time with one thread, using CPython 3.12.2, HiGHS 1.11.0, DuckDB 2.0.1 and
+Clang C++17 (\texttt{-O3}). Unless specified, times are wall-clock medians in milliseconds over five runs
+after a warm-up or successful screening run. Input decoding, loading and independent verification are separate.
+\subhead{8.1\quad Leipzig: solving from the records}
+Article Table 4 starts from in-memory inputs. The C++ implementation reads indexed arrays and Python reads
+sets. Both return a repair and a cut. The LP times include construction and solution of the relaxation.
+Across the six LP entries the shortest time is 12.49 ms for the original path LP and the longest is 99.21 ms
+for the two-word path LP.
+\tbl{lrrr}{Method & Original & Three words & Two words \\ \midrule
+C++17 flow and repair & 1.22 & 1.35 & 1.60\\
+Python flow and repair & 22.62 & 26.07 & 34.60\\
+Compact edge LP & 13.46 & 19.58 & 41.35\\
+Path LP & 12.49 & 23.89 & 99.21\\
+Clique repair MIP & 65.50 & 157.08 & 1,158.79\\
+Witness MIP & 57.67 & $[2{,}168,2{,}254]$ & $[1{,}846,2{,}956]$\\
+Reduced RC2 & 460.10 & $\le 3{,}566$ & $\le 9{,}172$\\
+Reduced IHS & $[2{,}151,4{,}399]$ & $[2{,}148,8{,}063]$ & $[2{,}103,29{,}715]$}
+\textbf{Timeouts.} We report a median only if the screen and all five runs finished within the 60 s budget.
+Native calls can return late. For each of the seven missed Leipzig screens, we separately logged solver
+progress with a 60 s deadline. Brackets and inequalities give the last available bounds within that deadline,
+rounding upper bounds down for integer objectives. They are progress reports. The matching repairs and
+cuts independently establish the optima 2,153, 2,168 and 2,188. Unreduced RC2 took 1,783.3 ms on Original.
+
+\textbf{Phase times.} Nine separate instrumented Python runs gave median network construction times of
+8.78, 9.92 and 15.61 ms, flow times of 9.89, 11.48 and 13.91 ms, and extraction and completion times of
+5.25, 6.97 and 10.11 ms. Each phase has its own median.
+\subhead{8.2\quad Multi-atom queries and scaling}
+Article Table 5 starts with resident relations. DuckDB computes supports and retains preimages. The timed
+pipeline encodes the graph, obtains paths and a cut, recovers the selected facts and fills all remaining key
+blocks. Python returns the same kinds of outputs. The ratio divides the two total medians. Different input
+representations and implementations both affect it.
+\tbl{lrrrrrr}{Workload & Facts & Witnesses & Optimum & SQL + C++ & Python & Ratio\\ \midrule
+Leipzig with year & 52,063 & 2,201 & 1,884 & 27.04 & 309.05 & $11.43\times$\\
+Census PUMAs & 797,375 & 120,473 & 2,334 & 366.00 & 6,925.84 & $18.92\times$\\
+Split $(10^4,8)$ & 320,000 & 640,000 & 8,750 & 10.64 & 303.70 & $28.53\times$\\
+Split $(2\cdot10^4,16)$ & 1,280,000 & 5,120,000 & 17,500 & 33.39 & 1,243.70 & $37.25\times$\\
+Split $(5\cdot10^4,16)$ & 3,200,000 & 12,800,000 & 43,750 & 84.75 & 3,430.83 & $40.48\times$\\
+Split $(10^5,16)$ & 6,400,000 & 25,600,000 & 87,500 & 179.21 & 7,986.17 & $44.56\times$}
+The year query spent 5.18 ms on SQL and retrieval, 2.17 ms on encoding and flow and 19.01 ms completing
+the repair. The Census medians were 80.07, 147.51 and 123.80 ms. Independent checks took 356.06 and
+6,699.69 ms respectively. On the largest split input, indexed arrays alone took 88.45 ms.
+\newpage
+\header{ARTICLE \S9.2--9.4}{8\quad Supports, audit certificates and dense views}
+\subhead{8.3\quad Cost of local supports}
+Article Table 6 isolates the time to construct 288 supported pairs and recover one preimage per pair.
+All methods run on the same inputs and must pass repair and cut checks. The root optimum is 72 throughout.
+The separate root phase takes 0.56--0.66 ms across the method and size medians.
+\tbl{rrrrr}{$k$ & Local bindings & Streaming (Python) & Reuse (Python) & Reuse (DuckDB) \\ \midrule
+2 & 2,304 & 0.48 & 0.31 & 1.61\\
+4 & 18,432 & 2.30 & 0.99 & 1.85\\
+8 & 147,456 & 14.26 & 4.56 & 2.51\\
+16 & 1,179,648 & 104.60 & 30.70 & 4.89\\
+24 & 3,981,312 & 315.41 & 89.39 & 7.57\\
+32 & 9,437,184 & 764.67 & 189.96 & 11.36}
+\subhead{8.4\quad What an auditor can verify}
+For the three Leipzig releases in article Table 3, we timed certificate construction and checking from decoded
+views. On the two-word release, the 73,189-byte certificate proves that 1,979 and 2,191 are attainable and
+that every compatible maximum lies between them. The actual maximum is 2,188.
+\tbl{lrrrrr}{Mapping & Actual maximum & Attainable interval & Generate (ms) & Check (ms) & Gzip bytes \\ \midrule
+Original & 2,153 & $[2{,}142,2{,}153]$ & 32.98 & 164.81 & 60,428\\
+Three words & 2,168 & $[2{,}109,2{,}169]$ & 37.47 & 166.93 & 62,343\\
+Two words & 2,188 & $[1{,}979,2{,}191]$ & 50.03 & 199.98 & 73,189}
+For article Table 7, 344 of 351 weeks close by forced rows. Four more require alternative packings
+(2.29--9.89 ms to prepare and 0.15--0.89 ms to check). The remaining three admit two maxima each.
+Pair supports determine 348 maxima and 183 tables, including 165 determined maxima among the
+168 ambiguous tables. All pair frequencies determine all 351 maxima.
+
+\textbf{Three independent runs.} Each run produces both kinds of proofs in a single 195,267-byte gzip file.
+The median generation time from decoded histograms is \textbf{16.384 s}. Checking proofs alone takes
+\textbf{2.861 s}. The entire replay process, including startup and reading, takes \textbf{3.327 s}.
+The end-to-end median of \textbf{20.275 s} includes generation, file handling and replay. These are nested
+timings with separate medians.
+\subhead{8.5\quad Search and dense margins}
+Article Table 8 uses the same 20 connected inputs for each strategy, with one attempt per input.
+At 256 nodes, rectangle branching closes 9 cases, row branching with a greedy seed closes 16 and row
+branching with a checked MIP seed closes 18. The corresponding median times over all attempts, including
+seeding, are 466.41, 31.34 and 182.84 ms. The 18 MIP-seeded proofs have median compressed size 1.05 KiB
+and median check time 0.34 ms. The two retries close at 749 and 551 nodes.
+
+For dense margins we time the solver separately from construction and integer checking. The simplex limit
+is 15 s and the interior-point limit is 30 s. Both interior-point formulations use the same constraints and
+tolerances. An unknown status supplies no optimal solve time. We check integer bounds independently.
+\tbl{lrrrrr}{Instance & Dual simplex & IPM, maximize & IPM, minimize negative & Three cuts & Bound \\ \midrule
+Latin 16 & 941.59 & Unknown & 38.94 & 0.31 & 16\\
+Latin 32 & Timeout & Unknown & 386.39 & 1.26 & 32\\
+Latin 64 & Timeout & 1,938.00 & 1,940.96 & 5.76 & 64\\
+Latin 128 & --- & --- & --- & 24.92 & 128\\
+Zero planes 32 & 42.08 & Unknown & 36.33 & --- & 3\\
+Zero planes 64 & 411.27 & Unknown & 327.98 & --- & 3}
+\end{document}

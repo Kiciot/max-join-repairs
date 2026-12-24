@@ -1,0 +1,5888 @@
+{
+  "cases": {
+    "delicious": {
+      "2003-W47": {
+        "candidates": 1,
+        "frequency_mip": null,
+        "frequency_packing": 1,
+        "phases": {
+          "frequency_force_pack": 7.95800588093698e-06,
+          "join": 6.000016583129764e-06,
+          "support_force_pack": 6.624992238357663e-06,
+          "upper_role_three_cuts": 3.266701241955161e-05
+        },
+        "seconds": 5.8874982642009854e-05,
+        "support_mip": null,
+        "support_packing": 1,
+        "upper": 1,
+        "upper_method": "role"
+      },
+      "2003-W49": {
+        "candidates": 22,
+        "frequency_mip": null,
+        "frequency_packing": 1,
+        "phases": {
+          "frequency_force_pack": 5.037500523030758e-05,
+          "join": 1.7999991541728377e-05,
+          "support_force_pack": 2.8125010430812836e-05,
+          "upper_role_three_cuts": 0.00018179099424742162
+        },
+        "seconds": 0.00028425001073628664,
+        "support_mip": null,
+        "support_packing": 1,
+        "upper": 1,
+        "upper_method": "role"
+      },
+      "2003-W50": {
+        "candidates": 3,
+        "frequency_mip": null,
+        "frequency_packing": 1,
+        "phases": {
+          "frequency_force_pack": 1.029198756441474e-05,
+          "join": 3.916997229680419e-06,
+          "support_force_pack": 6.459013093262911e-06,
+          "upper_role_three_cuts": 3.612501313909888e-05
+        },
+        "seconds": 6.041600136086345e-05,
+        "support_mip": null,
+        "support_packing": 1,
+        "upper": 1,
+        "upper_method": "role"
+      },
+      "2004-W01": {
+        "candidates": 14,
+        "frequency_mip": null,
+        "frequency_packing": 1,
+        "phases": {
+          "frequency_force_pack": 9.770799078978598e-05,
+          "join": 8.708011591807008e-06,
+          "support_force_pack": 1.5208002878353e-05,
+          "upper_role_three_cuts": 5.616599810309708e-05
+        },
+        "seconds": 0.00018404098227620125,
+        "support_mip": null,
+        "support_packing": 1,
+        "upper": 1,
+        "upper_method": "role"
+      },
+      "2004-W39": {
+        "candidates": 25,
+        "frequency_mip": null,
+        "frequency_packing": 1,
+        "phases": {
+          "frequency_force_pack": 5.7792000006884336e-05,
+          "join": 2.025000867433846e-05,
+          "support_force_pack": 3.125000512227416e-05,
+          "upper_role_three_cuts": 0.00010891698184423149
+        },
+        "seconds": 0.0002266670053359121,
+        "support_mip": null,
+        "support_packing": 1,
+        "upper": 1,
+        "upper_method": "role"
+      },
+      "2004-W40": {
+        "candidates": 6,
+        "frequency_mip": null,
+        "frequency_packing": 1,
+        "phases": {
+          "frequency_force_pack": 1.6708014300093055e-05,
+          "join": 5.5000127758830786e-06,
+          "support_force_pack": 1.0125018889084458e-05,
+          "upper_role_three_cuts": 4.708397318609059e-05
+        },
+        "seconds": 8.350002462975681e-05,
+        "support_mip": null,
+        "support_packing": 1,
+        "upper": 1,
+        "upper_method": "role"
+      },
+      "2004-W41": {
+        "candidates": 7,
+        "frequency_mip": null,
+        "frequency_packing": 1,
+        "phases": {
+          "frequency_force_pack": 1.737498678267002e-05,
+          "join": 5.708017852157354e-06,
+          "support_force_pack": 9.99998883344233e-06,
+          "upper_role_three_cuts": 4.5833003241568804e-05
+        },
+        "seconds": 8.250001701526344e-05,
+        "support_mip": null,
+        "support_packing": 1,
+        "upper": 1,
+        "upper_method": "role"
+      },
+      "2004-W44": {
+        "candidates": 2,
+        "frequency_mip": null,
+        "frequency_packing": 1,
+        "phases": {
+          "frequency_force_pack": 7.583992555737495e-06,
+          "join": 2.500019036233425e-06,
+          "support_force_pack": 6.750022293999791e-06,
+          "upper_role_three_cuts": 2.6958005037158728e-05
+        },
+        "seconds": 4.695798270404339e-05,
+        "support_mip": null,
+        "support_packing": 1,
+        "upper": 1,
+        "upper_method": "role"
+      },
+      "2004-W46": {
+        "candidates": 2,
+        "frequency_mip": null,
+        "frequency_packing": 1,
+        "phases": {
+          "frequency_force_pack": 7.165974238887429e-06,
+          "join": 2.2920139599591494e-06,
+          "support_force_pack": 5.083013093098998e-06,
+          "upper_role_three_cuts": 2.4083012249320745e-05
+        },
+        "seconds": 4.179199459031224e-05,
+        "support_mip": null,
+        "support_packing": 1,
+        "upper": 1,
+        "upper_method": "role"
+      },
+      "2004-W47": {
+        "candidates": 9,
+        "frequency_mip": null,
+        "frequency_packing": 1,
+        "phases": {
+          "frequency_force_pack": 1.8999999156221747e-05,
+          "join": 6.124988431110978e-06,
+          "support_force_pack": 1.0832998668774962e-05,
+          "upper_role_three_cuts": 4.7833018470555544e-05
+        },
+        "seconds": 8.741600322537124e-05,
+        "support_mip": null,
+        "support_packing": 1,
+        "upper": 1,
+        "upper_method": "role"
+      },
+      "2004-W48": {
+        "candidates": 9,
+        "frequency_mip": null,
+        "frequency_packing": 1,
+        "phases": {
+          "frequency_force_pack": 2.1875021047890186e-05,
+          "join": 6.833986844867468e-06,
+          "support_force_pack": 1.0791991371661425e-05,
+          "upper_role_three_cuts": 5.125001189298928e-05
+        },
+        "seconds": 9.41250182222575e-05,
+        "support_mip": null,
+        "support_packing": 1,
+        "upper": 1,
+        "upper_method": "role"
+      },
+      "2004-W50": {
+        "candidates": 3,
+        "frequency_mip": null,
+        "frequency_packing": 1,
+        "phases": {
+          "frequency_force_pack": 1.016599708236754e-05,
+          "join": 3.374996595084667e-06,
+          "support_force_pack": 6.582995411008596e-06,
+          "upper_role_three_cuts": 3.183298395015299e-05
+        },
+        "seconds": 5.512498319149017e-05,
+        "support_mip": null,
+        "support_packing": 1,
+        "upper": 1,
+        "upper_method": "role"
+      },
+      "2005-W05": {
+        "candidates": 7,
+        "frequency_mip": null,
+        "frequency_packing": 1,
+        "phases": {
+          "frequency_force_pack": 1.7624988686293364e-05,
+          "join": 5.583016900345683e-06,
+          "support_force_pack": 9.082985343411565e-06,
+          "upper_role_three_cuts": 4.4832995627075434e-05
+        },
+        "seconds": 8.04169976618141e-05,
+        "support_mip": null,
+        "support_packing": 1,
+        "upper": 1,
+        "upper_method": "role"
+      },
+      "2005-W09": {
+        "candidates": 3,
+        "frequency_mip": null,
+        "frequency_packing": 1,
+        "phases": {
+          "frequency_force_pack": 9.625015081837773e-06,
+          "join": 2.9999937396496534e-06,
+          "support_force_pack": 5.832989700138569e-06,
+          "upper_role_three_cuts": 2.9749993700534105e-05
+        },
+        "seconds": 5.133400554768741e-05,
+        "support_mip": null,
+        "support_packing": 1,
+        "upper": 1,
+        "upper_method": "role"
+      },
+      "2005-W14": {
+        "candidates": 33,
+        "frequency_mip": null,
+        "frequency_packing": 1,
+        "phases": {
+          "frequency_force_pack": 6.424999446608126e-05,
+          "join": 2.012500772252679e-05,
+          "support_force_pack": 3.2374984584748745e-05,
+          "upper_role_three_cuts": 0.00011520899715833366
+        },
+        "seconds": 0.00023637499543838203,
+        "support_mip": null,
+        "support_packing": 1,
+        "upper": 1,
+        "upper_method": "role"
+      },
+      "2005-W17": {
+        "candidates": 1,
+        "frequency_mip": null,
+        "frequency_packing": 1,
+        "phases": {
+          "frequency_force_pack": 5.207984941080213e-06,
+          "join": 1.7920101527124643e-06,
+          "support_force_pack": 3.958004526793957e-06,
+          "upper_role_three_cuts": 2.1249987185001373e-05
+        },
+        "seconds": 3.500000457279384e-05,
+        "support_mip": null,
+        "support_packing": 1,
+        "upper": 1,
+        "upper_method": "role"
+      },
+      "2005-W19": {
+        "candidates": 4,
+        "frequency_mip": null,
+        "frequency_packing": 1,
+        "phases": {
+          "frequency_force_pack": 1.1750002158805728e-05,
+          "join": 3.416003892198205e-06,
+          "support_force_pack": 6.667018169537187e-06,
+          "upper_role_three_cuts": 3.195900353603065e-05
+        },
+        "seconds": 5.691699334420264e-05,
+        "support_mip": null,
+        "support_packing": 1,
+        "upper": 1,
+        "upper_method": "role"
+      },
+      "2005-W20": {
+        "candidates": 9,
+        "frequency_mip": null,
+        "frequency_packing": 1,
+        "phases": {
+          "frequency_force_pack": 2.579198917374015e-05,
+          "join": 1.575000351294875e-05,
+          "support_force_pack": 1.7874990589916706e-05,
+          "upper_role_three_cuts": 6.845800089649856e-05
+        },
+        "seconds": 0.000137166993226856,
+        "support_mip": null,
+        "support_packing": 1,
+        "upper": 1,
+        "upper_method": "role"
+      },
+      "2005-W27": {
+        "candidates": 5,
+        "frequency_mip": null,
+        "frequency_packing": 1,
+        "phases": {
+          "frequency_force_pack": 1.983300899155438e-05,
+          "join": 5.791982403025031e-06,
+          "support_force_pack": 1.9333005184307694e-05,
+          "upper_role_three_cuts": 0.0001892919826786965
+        },
+        "seconds": 0.00024241700884886086,
+        "support_mip": null,
+        "support_packing": 1,
+        "upper": 1,
+        "upper_method": "role"
+      },
+      "2005-W32": {
+        "candidates": 10,
+        "frequency_mip": null,
+        "frequency_packing": 1,
+        "phases": {
+          "frequency_force_pack": 2.4125009076669812e-05,
+          "join": 8.125003660097718e-06,
+          "support_force_pack": 1.333298860117793e-05,
+          "upper_role_three_cuts": 5.516599048860371e-05
+        },
+        "seconds": 0.00010524998651817441,
+        "support_mip": null,
+        "support_packing": 1,
+        "upper": 1,
+        "upper_method": "role"
+      },
+      "2005-W33": {
+        "candidates": 13,
+        "frequency_mip": null,
+        "frequency_packing": 1,
+        "phases": {
+          "frequency_force_pack": 3.0208000680431724e-05,
+          "join": 9.917013812810183e-06,
+          "support_force_pack": 1.5334022464230657e-05,
+          "upper_role_three_cuts": 6.416701944544911e-05
+        },
+        "seconds": 0.0001232920039910823,
+        "support_mip": null,
+        "support_packing": 1,
+        "upper": 1,
+        "upper_method": "role"
+      },
+      "2005-W34": {
+        "candidates": 1,
+        "frequency_mip": null,
+        "frequency_packing": 1,
+        "phases": {
+          "frequency_force_pack": 5.292007699608803e-06,
+          "join": 1.7919810488820076e-06,
+          "support_force_pack": 3.9590231608599424e-06,
+          "upper_role_three_cuts": 2.1208019461482763e-05
+        },
+        "seconds": 3.545801155269146e-05,
+        "support_mip": null,
+        "support_packing": 1,
+        "upper": 1,
+        "upper_method": "role"
+      },
+      "2005-W35": {
+        "candidates": 3,
+        "frequency_mip": null,
+        "frequency_packing": 1,
+        "phases": {
+          "frequency_force_pack": 1.0416988516226411e-05,
+          "join": 3.0410010367631912e-06,
+          "support_force_pack": 5.790992872789502e-06,
+          "upper_role_three_cuts": 2.8875016141682863e-05
+        },
+        "seconds": 5.1125010941177607e-05,
+        "support_mip": null,
+        "support_packing": 1,
+        "upper": 1,
+        "upper_method": "role"
+      },
+      "2005-W36": {
+        "candidates": 1,
+        "frequency_mip": null,
+        "frequency_packing": 1,
+        "phases": {
+          "frequency_force_pack": 5.209003575146198e-06,
+          "join": 1.7919810488820076e-06,
+          "support_force_pack": 3.4999975468963385e-06,
+          "upper_role_three_cuts": 2.1750020096078515e-05
+        },
+        "seconds": 3.5375007428228855e-05,
+        "support_mip": null,
+        "support_packing": 1,
+        "upper": 1,
+        "upper_method": "role"
+      },
+      "2005-W39": {
+        "candidates": 12,
+        "frequency_mip": null,
+        "frequency_packing": 2,
+        "phases": {
+          "frequency_force_pack": 2.7082976885139942e-05,
+          "join": 1.1417025234550238e-05,
+          "support_force_pack": 1.5208002878353e-05,
+          "upper_role_three_cuts": 7.008400280028582e-05
+        },
+        "seconds": 0.00012799998512491584,
+        "support_mip": null,
+        "support_packing": 2,
+        "upper": 2,
+        "upper_method": "role"
+      },
+      "2005-W41": {
+        "candidates": 2,
+        "frequency_mip": null,
+        "frequency_packing": 1,
+        "phases": {
+          "frequency_force_pack": 7.499998901039362e-06,
+          "join": 2.749991836026311e-06,
+          "support_force_pack": 5.0000089686363935e-06,
+          "upper_role_three_cuts": 2.5291985366493464e-05
+        },
+        "seconds": 4.3790991185233e-05,
+        "support_mip": null,
+        "support_packing": 1,
+        "upper": 1,
+        "upper_method": "role"
+      },
+      "2005-W43": {
+        "candidates": 2,
+        "frequency_mip": null,
+        "frequency_packing": 1,
+        "phases": {
+          "frequency_force_pack": 7.208989700302482e-06,
+          "join": 2.3329921532422304e-06,
+          "support_force_pack": 4.04199818149209e-06,
+          "upper_role_three_cuts": 2.333297743462026e-05
+        },
+        "seconds": 4.0000013541430235e-05,
+        "support_mip": null,
+        "support_packing": 1,
+        "upper": 1,
+        "upper_method": "role"
+      },
+      "2005-W44": {
+        "candidates": 10,
+        "frequency_mip": null,
+        "frequency_packing": 1,
+        "phases": {
+          "frequency_force_pack": 2.4999986635521054e-05,
+          "join": 8.374976459890604e-06,
+          "support_force_pack": 1.4833989553153515e-05,
+          "upper_role_three_cuts": 7.337500574067235e-05
+        },
+        "seconds": 0.00012675000471062958,
+        "support_mip": null,
+        "support_packing": 1,
+        "upper": 1,
+        "upper_method": "role"
+      },
+      "2005-W45": {
+        "candidates": 5,
+        "frequency_mip": null,
+        "frequency_packing": 1,
+        "phases": {
+          "frequency_force_pack": 3.566598752513528e-05,
+          "join": 4.583009285852313e-06,
+          "support_force_pack": 7.916998583823442e-06,
+          "upper_role_three_cuts": 3.737499355338514e-05
+        },
+        "seconds": 9.08750225789845e-05,
+        "support_mip": null,
+        "support_packing": 1,
+        "upper": 1,
+        "upper_method": "role"
+      },
+      "2005-W47": {
+        "candidates": 5,
+        "frequency_mip": null,
+        "frequency_packing": 1,
+        "phases": {
+          "frequency_force_pack": 1.3832992408424616e-05,
+          "join": 4.62500611320138e-06,
+          "support_force_pack": 7.6669966802001e-06,
+          "upper_role_three_cuts": 3.999998443759978e-05
+        },
+        "seconds": 6.975000724196434e-05,
+        "support_mip": null,
+        "support_packing": 1,
+        "upper": 1,
+        "upper_method": "role"
+      },
+      "2005-W49": {
+        "candidates": 2,
+        "frequency_mip": null,
+        "frequency_packing": 1,
+        "phases": {
+          "frequency_force_pack": 6.749993190169334e-06,
+          "join": 2.2919848561286926e-06,
+          "support_force_pack": 4.125002305954695e-06,
+          "upper_role_three_cuts": 2.4208013201132417e-05
+        },
+        "seconds": 4.020801861770451e-05,
+        "support_mip": null,
+        "support_packing": 1,
+        "upper": 1,
+        "upper_method": "role"
+      },
+      "2005-W52": {
+        "candidates": 5,
+        "frequency_mip": null,
+        "frequency_packing": 1,
+        "phases": {
+          "frequency_force_pack": 1.3459008187055588e-05,
+          "join": 6.000016583129764e-06,
+          "support_force_pack": 7.33401975594461e-06,
+          "upper_role_three_cuts": 3.866699989885092e-05
+        },
+        "seconds": 6.874999962747097e-05,
+        "support_mip": null,
+        "support_packing": 1,
+        "upper": 1,
+        "upper_method": "role"
+      },
+      "2006-W02": {
+        "candidates": 5,
+        "frequency_mip": null,
+        "frequency_packing": 2,
+        "phases": {
+          "frequency_force_pack": 1.4124991139397025e-05,
+          "join": 4.542001988738775e-06,
+          "support_force_pack": 8.917006198316813e-06,
+          "upper_role_three_cuts": 4.7582987463101745e-05
+        },
+        "seconds": 7.841701153665781e-05,
+        "support_mip": null,
+        "support_packing": 2,
+        "upper": 2,
+        "upper_method": "role"
+      },
+      "2006-W06": {
+        "candidates": 5,
+        "frequency_mip": null,
+        "frequency_packing": 2,
+        "phases": {
+          "frequency_force_pack": 1.4416000340133905e-05,
+          "join": 4.292000085115433e-06,
+          "support_force_pack": 8.083006832748652e-06,
+          "upper_role_three_cuts": 4.2916013626381755e-05
+        },
+        "seconds": 7.295800605788827e-05,
+        "support_mip": null,
+        "support_packing": 2,
+        "upper": 2,
+        "upper_method": "role"
+      },
+      "2006-W07": {
+        "candidates": 18,
+        "frequency_mip": null,
+        "frequency_packing": 1,
+        "phases": {
+          "frequency_force_pack": 3.591697895899415e-05,
+          "join": 1.1541997082531452e-05,
+          "support_force_pack": 1.8582999473437667e-05,
+          "upper_role_three_cuts": 6.641700747422874e-05
+        },
+        "seconds": 0.00013604099513031542,
+        "support_mip": null,
+        "support_packing": 1,
+        "upper": 1,
+        "upper_method": "role"
+      },
+      "2006-W08": {
+        "candidates": 6,
+        "frequency_mip": null,
+        "frequency_packing": 2,
+        "phases": {
+          "frequency_force_pack": 1.504199462942779e-05,
+          "join": 5.08397351950407e-06,
+          "support_force_pack": 8.917006198316813e-06,
+          "upper_role_three_cuts": 5.0000002374872565e-05
+        },
+        "seconds": 8.237498695962131e-05,
+        "support_mip": null,
+        "support_packing": 2,
+        "upper": 2,
+        "upper_method": "role"
+      },
+      "2006-W09": {
+        "candidates": 4,
+        "frequency_mip": null,
+        "frequency_packing": 1,
+        "phases": {
+          "frequency_force_pack": 1.0957999620586634e-05,
+          "join": 3.3339892979711294e-06,
+          "support_force_pack": 6.457994459196925e-06,
+          "upper_role_three_cuts": 3.070800448767841e-05
+        },
+        "seconds": 5.445801070891321e-05,
+        "support_mip": null,
+        "support_packing": 1,
+        "upper": 1,
+        "upper_method": "role"
+      },
+      "2006-W10": {
+        "candidates": 8,
+        "frequency_mip": null,
+        "frequency_packing": 2,
+        "phases": {
+          "frequency_force_pack": 2.0625011529773474e-05,
+          "join": 6.66698906570673e-06,
+          "support_force_pack": 1.1083000572398305e-05,
+          "upper_role_three_cuts": 5.416700150817633e-05
+        },
+        "seconds": 9.600000339560211e-05,
+        "support_mip": null,
+        "support_packing": 2,
+        "upper": 2,
+        "upper_method": "role"
+      },
+      "2006-W11": {
+        "candidates": 18,
+        "frequency_mip": null,
+        "frequency_packing": 2,
+        "phases": {
+          "frequency_force_pack": 3.950000973418355e-05,
+          "join": 1.2208009138703346e-05,
+          "support_force_pack": 2.0790990674868226e-05,
+          "upper_role_three_cuts": 9.579199831932783e-05
+        },
+        "seconds": 0.00017229202785529196,
+        "support_mip": null,
+        "support_packing": 2,
+        "upper": 2,
+        "upper_method": "role"
+      },
+      "2006-W15": {
+        "candidates": 4,
+        "frequency_mip": null,
+        "frequency_packing": 1,
+        "phases": {
+          "frequency_force_pack": 1.1625001206994057e-05,
+          "join": 3.541994374245405e-06,
+          "support_force_pack": 7.208000170066953e-06,
+          "upper_role_three_cuts": 3.200001083314419e-05
+        },
+        "seconds": 5.76250022277236e-05,
+        "support_mip": null,
+        "support_packing": 1,
+        "upper": 1,
+        "upper_method": "role"
+      },
+      "2006-W17": {
+        "candidates": 14,
+        "frequency_mip": null,
+        "frequency_packing": 4,
+        "phases": {
+          "frequency_force_pack": 3.195900353603065e-05,
+          "join": 9.749986929818988e-06,
+          "support_force_pack": 1.7040991224348545e-05,
+          "upper_role_three_cuts": 9.225000394508243e-05
+        },
+        "seconds": 0.00015454101958312094,
+        "support_mip": null,
+        "support_packing": 4,
+        "upper": 4,
+        "upper_method": "role"
+      },
+      "2006-W18": {
+        "candidates": 18,
+        "frequency_mip": null,
+        "frequency_packing": 2,
+        "phases": {
+          "frequency_force_pack": 3.7707999581471086e-05,
+          "join": 1.2040982255712152e-05,
+          "support_force_pack": 1.9750004867091775e-05,
+          "upper_role_three_cuts": 8.4708008216694e-05
+        },
+        "seconds": 0.0001579590025357902,
+        "support_mip": null,
+        "support_packing": 2,
+        "upper": 2,
+        "upper_method": "role"
+      },
+      "2006-W19": {
+        "candidates": 22,
+        "frequency_mip": null,
+        "frequency_packing": 2,
+        "phases": {
+          "frequency_force_pack": 4.6250002924352884e-05,
+          "join": 1.3957993360236287e-05,
+          "support_force_pack": 2.3458997020497918e-05,
+          "upper_role_three_cuts": 9.862499427981675e-05
+        },
+        "seconds": 0.00018641698989085853,
+        "support_mip": null,
+        "support_packing": 2,
+        "upper": 2,
+        "upper_method": "role"
+      },
+      "2006-W20": {
+        "candidates": 20,
+        "frequency_mip": null,
+        "frequency_packing": 2,
+        "phases": {
+          "frequency_force_pack": 4.1624996811151505e-05,
+          "join": 1.2500007869675756e-05,
+          "support_force_pack": 2.1333980839699507e-05,
+          "upper_role_three_cuts": 0.00010520900832489133
+        },
+        "seconds": 0.00018499998259358108,
+        "support_mip": null,
+        "support_packing": 2,
+        "upper": 2,
+        "upper_method": "role"
+      },
+      "2006-W21": {
+        "candidates": 24,
+        "frequency_mip": null,
+        "frequency_packing": 3,
+        "phases": {
+          "frequency_force_pack": 7.300000288523734e-05,
+          "join": 1.5375000657513738e-05,
+          "support_force_pack": 4.358397563919425e-05,
+          "upper_role_three_cuts": 0.00013525001122616231
+        },
+        "seconds": 0.000277625018497929,
+        "support_mip": null,
+        "support_packing": 3,
+        "upper": 3,
+        "upper_method": "role"
+      },
+      "2006-W22": {
+        "candidates": 8,
+        "frequency_mip": null,
+        "frequency_packing": 1,
+        "phases": {
+          "frequency_force_pack": 2.2916996385902166e-05,
+          "join": 8.750008419156075e-06,
+          "support_force_pack": 1.3417011359706521e-05,
+          "upper_role_three_cuts": 6.658298661932349e-05
+        },
+        "seconds": 0.00011704102507792413,
+        "support_mip": null,
+        "support_packing": 1,
+        "upper": 1,
+        "upper_method": "role"
+      },
+      "2006-W23": {
+        "candidates": 9,
+        "frequency_mip": null,
+        "frequency_packing": 2,
+        "phases": {
+          "frequency_force_pack": 2.258300082758069e-05,
+          "join": 7.458991603925824e-06,
+          "support_force_pack": 1.4040997484698892e-05,
+          "upper_role_three_cuts": 6.470800144597888e-05
+        },
+        "seconds": 0.0001130840100813657,
+        "support_mip": null,
+        "support_packing": 2,
+        "upper": 2,
+        "upper_method": "role"
+      },
+      "2006-W24": {
+        "candidates": 16,
+        "frequency_mip": null,
+        "frequency_packing": 4,
+        "phases": {
+          "frequency_force_pack": 3.770901821553707e-05,
+          "join": 1.1708005331456661e-05,
+          "support_force_pack": 1.9750004867091775e-05,
+          "upper_role_three_cuts": 0.00010104200919158757
+        },
+        "seconds": 0.000174457993125543,
+        "support_mip": null,
+        "support_packing": 4,
+        "upper": 4,
+        "upper_method": "role"
+      },
+      "2006-W25": {
+        "candidates": 40,
+        "frequency_mip": null,
+        "frequency_packing": 4,
+        "phases": {
+          "frequency_force_pack": 8.625001646578312e-05,
+          "join": 2.779200440272689e-05,
+          "support_force_pack": 4.170800093561411e-05,
+          "upper_role_three_cuts": 0.00020175002282485366
+        },
+        "seconds": 0.000364125007763505,
+        "support_mip": null,
+        "support_packing": 4,
+        "upper": 4,
+        "upper_method": "role"
+      },
+      "2006-W26": {
+        "candidates": 4,
+        "frequency_mip": null,
+        "frequency_packing": 1,
+        "phases": {
+          "frequency_force_pack": 1.1666998034343123e-05,
+          "join": 4.249974153935909e-06,
+          "support_force_pack": 7.6669966802001e-06,
+          "upper_role_three_cuts": 3.587501123547554e-05
+        },
+        "seconds": 6.312498589977622e-05,
+        "support_mip": null,
+        "support_packing": 1,
+        "upper": 1,
+        "upper_method": "role"
+      },
+      "2006-W27": {
+        "candidates": 7,
+        "frequency_mip": null,
+        "frequency_packing": 1,
+        "phases": {
+          "frequency_force_pack": 1.679101842455566e-05,
+          "join": 5.707988748326898e-06,
+          "support_force_pack": 8.957984391599894e-06,
+          "upper_role_three_cuts": 4.691700451076031e-05
+        },
+        "seconds": 8.145900210365653e-05,
+        "support_mip": null,
+        "support_packing": 1,
+        "upper": 1,
+        "upper_method": "role"
+      },
+      "2006-W28": {
+        "candidates": 17,
+        "frequency_mip": null,
+        "frequency_packing": 1,
+        "phases": {
+          "frequency_force_pack": 3.6541983718052506e-05,
+          "join": 1.2333010090515018e-05,
+          "support_force_pack": 1.883300137706101e-05,
+          "upper_role_three_cuts": 8.037500083446503e-05
+        },
+        "seconds": 0.00015225002425722778,
+        "support_mip": null,
+        "support_packing": 1,
+        "upper": 1,
+        "upper_method": "role"
+      },
+      "2006-W30": {
+        "candidates": 29,
+        "frequency_mip": null,
+        "frequency_packing": 3,
+        "phases": {
+          "frequency_force_pack": 6.15829776506871e-05,
+          "join": 1.9208993762731552e-05,
+          "support_force_pack": 3.200001083314419e-05,
+          "upper_role_three_cuts": 0.00014899999951012433
+        },
+        "seconds": 0.0002669170207809657,
+        "support_mip": null,
+        "support_packing": 3,
+        "upper": 3,
+        "upper_method": "role"
+      },
+      "2006-W31": {
+        "candidates": 74,
+        "frequency_mip": null,
+        "frequency_packing": 3,
+        "phases": {
+          "frequency_force_pack": 0.0002424580161459744,
+          "join": 4.400001489557326e-05,
+          "support_force_pack": 8.408300345763564e-05,
+          "upper_role_three_cuts": 0.0004874579899478704
+        },
+        "seconds": 0.0008758329786360264,
+        "support_mip": null,
+        "support_packing": 3,
+        "upper": 3,
+        "upper_method": "role"
+      },
+      "2006-W32": {
+        "candidates": 64,
+        "frequency_mip": null,
+        "frequency_packing": 5,
+        "phases": {
+          "frequency_force_pack": 0.0001528330030851066,
+          "join": 7.479099440388381e-05,
+          "support_force_pack": 9.604200022295117e-05,
+          "upper_role_three_cuts": 0.0004394999996293336
+        },
+        "seconds": 0.0007783749897498637,
+        "support_mip": null,
+        "support_packing": 5,
+        "upper": 5,
+        "upper_method": "role"
+      },
+      "2006-W33": {
+        "candidates": 113,
+        "frequency_mip": null,
+        "frequency_packing": 6,
+        "phases": {
+          "frequency_force_pack": 0.00027120800223201513,
+          "join": 7.37080117687583e-05,
+          "support_force_pack": 0.0001094590115826577,
+          "upper_role_three_cuts": 0.0006046660128049552
+        },
+        "seconds": 0.0010716669785324484,
+        "support_mip": null,
+        "support_packing": 6,
+        "upper": 6,
+        "upper_method": "role"
+      },
+      "2006-W34": {
+        "candidates": 33,
+        "frequency_mip": null,
+        "frequency_packing": 4,
+        "phases": {
+          "frequency_force_pack": 7.045798702165484e-05,
+          "join": 2.5375018594786525e-05,
+          "support_force_pack": 3.645900869742036e-05,
+          "upper_role_three_cuts": 0.00027483399026095867
+        },
+        "seconds": 0.000415165995946154,
+        "support_mip": null,
+        "support_packing": 4,
+        "upper": 4,
+        "upper_method": "role"
+      },
+      "2006-W35": {
+        "candidates": 79,
+        "frequency_mip": null,
+        "frequency_packing": 6,
+        "phases": {
+          "frequency_force_pack": 0.0001585420104674995,
+          "join": 0.00013616698561236262,
+          "support_force_pack": 8.045899448916316e-05,
+          "upper_role_three_cuts": 0.00037487500230781734
+        },
+        "seconds": 0.0007602080004289746,
+        "support_mip": null,
+        "support_packing": 6,
+        "upper": 6,
+        "upper_method": "role"
+      },
+      "2006-W36": {
+        "candidates": 177,
+        "frequency_mip": null,
+        "frequency_packing": 8,
+        "phases": {
+          "frequency_force_pack": 0.0003481250023469329,
+          "join": 0.00010233398643322289,
+          "support_force_pack": 0.00015870897914282978,
+          "upper_role_three_cuts": 0.0006723339902237058
+        },
+        "seconds": 0.0012947089853696525,
+        "support_mip": null,
+        "support_packing": 8,
+        "upper": 8,
+        "upper_method": "role"
+      },
+      "2006-W37": {
+        "candidates": 139,
+        "frequency_mip": null,
+        "frequency_packing": 10,
+        "phases": {
+          "frequency_force_pack": 0.0002770000137388706,
+          "join": 8.320898632518947e-05,
+          "support_force_pack": 0.00013083399971947074,
+          "upper_role_three_cuts": 0.0006348750030156225
+        },
+        "seconds": 0.0011377919872757047,
+        "support_mip": null,
+        "support_packing": 10,
+        "upper": 10,
+        "upper_method": "role"
+      },
+      "2006-W38": {
+        "candidates": 41,
+        "frequency_mip": null,
+        "frequency_packing": 8,
+        "phases": {
+          "frequency_force_pack": 9.358301758766174e-05,
+          "join": 2.9290997190400958e-05,
+          "support_force_pack": 5.679202149622142e-05,
+          "upper_role_three_cuts": 0.00029691599775105715
+        },
+        "seconds": 0.000491540995426476,
+        "support_mip": null,
+        "support_packing": 8,
+        "upper": 8,
+        "upper_method": "role"
+      },
+      "2006-W39": {
+        "candidates": 75,
+        "frequency_mip": null,
+        "frequency_packing": 8,
+        "phases": {
+          "frequency_force_pack": 0.00018154201097786427,
+          "join": 4.8999994760379195e-05,
+          "support_force_pack": 0.00018120798631571233,
+          "upper_role_three_cuts": 0.00042295799357816577
+        },
+        "seconds": 0.00086508400272578,
+        "support_mip": null,
+        "support_packing": 8,
+        "upper": 8,
+        "upper_method": "role"
+      },
+      "2006-W40": {
+        "candidates": 76,
+        "frequency_mip": null,
+        "frequency_packing": 8,
+        "phases": {
+          "frequency_force_pack": 0.0001609169994480908,
+          "join": 9.86250233836472e-05,
+          "support_force_pack": 0.00010895798914134502,
+          "upper_role_three_cuts": 0.0003730409953277558
+        },
+        "seconds": 0.0007534169999416918,
+        "support_mip": null,
+        "support_packing": 8,
+        "upper": 8,
+        "upper_method": "role"
+      },
+      "2006-W41": {
+        "candidates": 76,
+        "frequency_mip": null,
+        "frequency_packing": 15,
+        "phases": {
+          "frequency_force_pack": 0.00033224999788217247,
+          "join": 4.824998904950917e-05,
+          "support_force_pack": 7.816602010279894e-05,
+          "upper_role_three_cuts": 0.0004691669892054051
+        },
+        "seconds": 0.0009417910187039524,
+        "support_mip": null,
+        "support_packing": 15,
+        "upper": 15,
+        "upper_method": "role"
+      },
+      "2006-W42": {
+        "candidates": 19,
+        "frequency_mip": null,
+        "frequency_packing": 6,
+        "phases": {
+          "frequency_force_pack": 4.7416018787771463e-05,
+          "join": 1.8916995031759143e-05,
+          "support_force_pack": 2.8166978154331446e-05,
+          "upper_role_three_cuts": 0.00020716700237244368
+        },
+        "seconds": 0.00031162501545622945,
+        "support_mip": null,
+        "support_packing": 6,
+        "upper": 6,
+        "upper_method": "role"
+      },
+      "2006-W43": {
+        "candidates": 55,
+        "frequency_mip": null,
+        "frequency_packing": 7,
+        "phases": {
+          "frequency_force_pack": 0.00011079100659117103,
+          "join": 3.454202669672668e-05,
+          "support_force_pack": 5.420797970145941e-05,
+          "upper_role_three_cuts": 0.00026470801094546914
+        },
+        "seconds": 0.0004713749804068357,
+        "support_mip": null,
+        "support_packing": 7,
+        "upper": 7,
+        "upper_method": "role"
+      },
+      "2006-W44": {
+        "candidates": 273,
+        "frequency_mip": null,
+        "frequency_packing": 12,
+        "phases": {
+          "frequency_force_pack": 0.000530958001036197,
+          "join": 0.00016308299382217228,
+          "support_force_pack": 0.00027329198201186955,
+          "upper_role_three_cuts": 0.0011577499972190708
+        },
+        "seconds": 0.0021445410093292594,
+        "support_mip": null,
+        "support_packing": 12,
+        "upper": 12,
+        "upper_method": "role"
+      },
+      "2006-W45": {
+        "candidates": 94,
+        "frequency_mip": null,
+        "frequency_packing": 6,
+        "phases": {
+          "frequency_force_pack": 0.00018470801296643913,
+          "join": 5.037500523030758e-05,
+          "support_force_pack": 8.854101179167628e-05,
+          "upper_role_three_cuts": 0.00033912502112798393
+        },
+        "seconds": 0.0006710409943480045,
+        "support_mip": null,
+        "support_packing": 6,
+        "upper": 6,
+        "upper_method": "role"
+      },
+      "2006-W46": {
+        "candidates": 127,
+        "frequency_mip": null,
+        "frequency_packing": 11,
+        "phases": {
+          "frequency_force_pack": 0.0003418340056668967,
+          "join": 7.166698924265802e-05,
+          "support_force_pack": 0.00013070800923742354,
+          "upper_role_three_cuts": 0.000567584007512778
+        },
+        "seconds": 0.0011256250145379454,
+        "support_mip": null,
+        "support_packing": 11,
+        "upper": 11,
+        "upper_method": "role"
+      },
+      "2006-W47": {
+        "candidates": 128,
+        "frequency_mip": null,
+        "frequency_packing": 12,
+        "phases": {
+          "frequency_force_pack": 0.00036700000055134296,
+          "join": 0.0001460410130675882,
+          "support_force_pack": 0.00013454200234264135,
+          "upper_role_three_cuts": 0.0007395840075332671
+        },
+        "seconds": 0.0014066250005271286,
+        "support_mip": null,
+        "support_packing": 12,
+        "upper": 12,
+        "upper_method": "role"
+      },
+      "2006-W48": {
+        "candidates": 152,
+        "frequency_mip": null,
+        "frequency_packing": 11,
+        "phases": {
+          "frequency_force_pack": 0.00030849999166093767,
+          "join": 9.233297896571457e-05,
+          "support_force_pack": 0.00014708400703966618,
+          "upper_role_three_cuts": 0.0007407920202240348
+        },
+        "seconds": 0.001302958989981562,
+        "support_mip": null,
+        "support_packing": 11,
+        "upper": 11,
+        "upper_method": "role"
+      },
+      "2006-W49": {
+        "candidates": 86,
+        "frequency_mip": null,
+        "frequency_packing": 10,
+        "phases": {
+          "frequency_force_pack": 0.0001695420069154352,
+          "join": 5.295799928717315e-05,
+          "support_force_pack": 8.362499647773802e-05,
+          "upper_role_three_cuts": 0.00042120800935663283
+        },
+        "seconds": 0.000735500012524426,
+        "support_mip": null,
+        "support_packing": 10,
+        "upper": 10,
+        "upper_method": "role"
+      },
+      "2006-W50": {
+        "candidates": 138,
+        "frequency_mip": null,
+        "frequency_packing": 10,
+        "phases": {
+          "frequency_force_pack": 0.00037366701872088015,
+          "join": 7.866599480621517e-05,
+          "support_force_pack": 0.00013212498743087053,
+          "upper_role_three_cuts": 0.0006115830037742853
+        },
+        "seconds": 0.0012104170164093375,
+        "support_mip": null,
+        "support_packing": 10,
+        "upper": 10,
+        "upper_method": "role"
+      },
+      "2006-W51": {
+        "candidates": 83,
+        "frequency_mip": null,
+        "frequency_packing": 11,
+        "phases": {
+          "frequency_force_pack": 0.00032108399318531156,
+          "join": 5.49999822396785e-05,
+          "support_force_pack": 9.291700553148985e-05,
+          "upper_role_three_cuts": 0.0007449580007232726
+        },
+        "seconds": 0.001230291003594175,
+        "support_mip": null,
+        "support_packing": 11,
+        "upper": 11,
+        "upper_method": "role"
+      },
+      "2006-W52": {
+        "candidates": 198,
+        "frequency_mip": null,
+        "frequency_packing": 7,
+        "phases": {
+          "frequency_force_pack": 0.0006242920062504709,
+          "join": 0.00012166702072136104,
+          "support_force_pack": 0.0002632919931784272,
+          "upper_role_three_cuts": 0.0011336250172462314
+        },
+        "seconds": 0.002168542006984353,
+        "support_mip": null,
+        "support_packing": 7,
+        "upper": 7,
+        "upper_method": "role"
+      },
+      "2007-W01": {
+        "candidates": 161,
+        "frequency_mip": null,
+        "frequency_packing": 9,
+        "phases": {
+          "frequency_force_pack": 0.00031945898081175983,
+          "join": 0.00010083400411531329,
+          "support_force_pack": 0.00015849998453631997,
+          "upper_role_three_cuts": 0.0010111249866895378
+        },
+        "seconds": 0.0016072909929789603,
+        "support_mip": null,
+        "support_packing": 9,
+        "upper": 9,
+        "upper_method": "role"
+      },
+      "2007-W02": {
+        "candidates": 105,
+        "frequency_mip": null,
+        "frequency_packing": 14,
+        "phases": {
+          "frequency_force_pack": 0.0002239170134998858,
+          "join": 6.824999582022429e-05,
+          "support_force_pack": 0.00011208400246687233,
+          "upper_role_three_cuts": 0.000723915989510715
+        },
+        "seconds": 0.001141957996878773,
+        "support_mip": null,
+        "support_packing": 14,
+        "upper": 14,
+        "upper_method": "role"
+      },
+      "2007-W03": {
+        "candidates": 97,
+        "frequency_mip": null,
+        "frequency_packing": 13,
+        "phases": {
+          "frequency_force_pack": 0.00019179200171492994,
+          "join": 6.154199945740402e-05,
+          "support_force_pack": 9.791698539629579e-05,
+          "upper_role_three_cuts": 0.0005097080138511956
+        },
+        "seconds": 0.0008711660047993064,
+        "support_mip": null,
+        "support_packing": 13,
+        "upper": 13,
+        "upper_method": "role"
+      },
+      "2007-W04": {
+        "candidates": 233,
+        "frequency_mip": null,
+        "frequency_packing": 13,
+        "phases": {
+          "frequency_force_pack": 0.0005283330101519823,
+          "join": 0.00013733399100601673,
+          "support_force_pack": 0.00026383402291685343,
+          "upper_role_three_cuts": 0.001238582975929603
+        },
+        "seconds": 0.0021878749830648303,
+        "support_mip": null,
+        "support_packing": 13,
+        "upper": 13,
+        "upper_method": "role"
+      },
+      "2007-W05": {
+        "candidates": 307,
+        "frequency_mip": null,
+        "frequency_packing": 14,
+        "phases": {
+          "frequency_force_pack": 0.0006101250182837248,
+          "join": 0.00017533398931846023,
+          "support_force_pack": 0.00029262498719617724,
+          "upper_role_three_cuts": 0.0014647079806309193
+        },
+        "seconds": 0.0025733330112416297,
+        "support_mip": null,
+        "support_packing": 14,
+        "upper": 14,
+        "upper_method": "role"
+      },
+      "2007-W06": {
+        "candidates": 220,
+        "frequency_mip": null,
+        "frequency_packing": 12,
+        "phases": {
+          "frequency_force_pack": 0.0005106249882373959,
+          "join": 0.00013629099703393877,
+          "support_force_pack": 0.00038466701516881585,
+          "upper_role_three_cuts": 0.0009684170072432607
+        },
+        "seconds": 0.0020242500177118927,
+        "support_mip": null,
+        "support_packing": 12,
+        "upper": 12,
+        "upper_method": "role"
+      },
+      "2007-W07": {
+        "candidates": 309,
+        "frequency_mip": null,
+        "frequency_packing": 14,
+        "phases": {
+          "frequency_force_pack": 0.0006144170183688402,
+          "join": 0.00022820799495093524,
+          "support_force_pack": 0.00031025000498630106,
+          "upper_role_three_cuts": 0.0014526250015478581
+        },
+        "seconds": 0.0026333749992772937,
+        "support_mip": null,
+        "support_packing": 14,
+        "upper": 14,
+        "upper_method": "role"
+      },
+      "2007-W08": {
+        "candidates": 281,
+        "frequency_mip": null,
+        "frequency_packing": 15,
+        "phases": {
+          "frequency_force_pack": 0.000546958006452769,
+          "join": 0.0001608329766895622,
+          "support_force_pack": 0.0002527089964132756,
+          "upper_role_three_cuts": 0.001249167020432651
+        },
+        "seconds": 0.002230499987490475,
+        "support_mip": null,
+        "support_packing": 15,
+        "upper": 15,
+        "upper_method": "role"
+      },
+      "2007-W09": {
+        "candidates": 292,
+        "frequency_mip": null,
+        "frequency_packing": 10,
+        "phases": {
+          "frequency_force_pack": 0.0006476670096162707,
+          "join": 0.00016633298946544528,
+          "support_force_pack": 0.00032712501706555486,
+          "upper_role_three_cuts": 0.0014295830042101443
+        },
+        "seconds": 0.0025969590060412884,
+        "support_mip": null,
+        "support_packing": 10,
+        "upper": 10,
+        "upper_method": "role"
+      },
+      "2007-W10": {
+        "candidates": 135,
+        "frequency_mip": null,
+        "frequency_packing": 15,
+        "phases": {
+          "frequency_force_pack": 0.0002767499827314168,
+          "join": 8.487500599585474e-05,
+          "support_force_pack": 0.00015916599659249187,
+          "upper_role_three_cuts": 0.0009389169863425195
+        },
+        "seconds": 0.001477959012845531,
+        "support_mip": null,
+        "support_packing": 15,
+        "upper": 15,
+        "upper_method": "role"
+      },
+      "2007-W11": {
+        "candidates": 120,
+        "frequency_mip": null,
+        "frequency_packing": 16,
+        "phases": {
+          "frequency_force_pack": 0.00024374999338760972,
+          "join": 7.899999036453664e-05,
+          "support_force_pack": 0.00012295899796299636,
+          "upper_role_three_cuts": 0.0006399160192813724
+        },
+        "seconds": 0.0010972080053761601,
+        "support_mip": null,
+        "support_packing": 16,
+        "upper": 16,
+        "upper_method": "role"
+      },
+      "2007-W12": {
+        "candidates": 172,
+        "frequency_mip": null,
+        "frequency_packing": 16,
+        "phases": {
+          "frequency_force_pack": 0.00036129201180301607,
+          "join": 0.00010475001181475818,
+          "support_force_pack": 0.00018558400915935636,
+          "upper_role_three_cuts": 0.0009191249846480787
+        },
+        "seconds": 0.001588957995409146,
+        "support_mip": null,
+        "support_packing": 16,
+        "upper": 16,
+        "upper_method": "role"
+      },
+      "2007-W13": {
+        "candidates": 151,
+        "frequency_mip": null,
+        "frequency_packing": 16,
+        "phases": {
+          "frequency_force_pack": 0.00031350000062957406,
+          "join": 0.00013633299386128783,
+          "support_force_pack": 0.00019633301417343318,
+          "upper_role_three_cuts": 0.0008108339970931411
+        },
+        "seconds": 0.0014756249729543924,
+        "support_mip": null,
+        "support_packing": 16,
+        "upper": 16,
+        "upper_method": "role"
+      },
+      "2007-W14": {
+        "candidates": 80,
+        "frequency_mip": null,
+        "frequency_packing": 12,
+        "phases": {
+          "frequency_force_pack": 0.00016941700596362352,
+          "join": 5.212498945184052e-05,
+          "support_force_pack": 8.054097997955978e-05,
+          "upper_role_three_cuts": 0.0004586669965647161
+        },
+        "seconds": 0.0007711249927524477,
+        "support_mip": null,
+        "support_packing": 12,
+        "upper": 12,
+        "upper_method": "role"
+      },
+      "2007-W15": {
+        "candidates": 108,
+        "frequency_mip": null,
+        "frequency_packing": 17,
+        "phases": {
+          "frequency_force_pack": 0.00021837500389665365,
+          "join": 6.337498780339956e-05,
+          "support_force_pack": 0.00010791598469950259,
+          "upper_role_three_cuts": 0.0006622090004384518
+        },
+        "seconds": 0.0010632500052452087,
+        "support_mip": null,
+        "support_packing": 17,
+        "upper": 17,
+        "upper_method": "role"
+      },
+      "2007-W16": {
+        "candidates": 116,
+        "frequency_mip": null,
+        "frequency_packing": 16,
+        "phases": {
+          "frequency_force_pack": 0.00022687498130835593,
+          "join": 6.991700502112508e-05,
+          "support_force_pack": 0.00011491699842736125,
+          "upper_role_three_cuts": 0.0005571249930653721
+        },
+        "seconds": 0.000978791998932138,
+        "support_mip": null,
+        "support_packing": 16,
+        "upper": 16,
+        "upper_method": "role"
+      },
+      "2007-W17": {
+        "candidates": 162,
+        "frequency_mip": null,
+        "frequency_packing": 16,
+        "phases": {
+          "frequency_force_pack": 0.00031470798421651125,
+          "join": 0.00010320800356566906,
+          "support_force_pack": 0.0001621670089662075,
+          "upper_role_three_cuts": 0.0008159590070135891
+        },
+        "seconds": 0.0014081670087762177,
+        "support_mip": null,
+        "support_packing": 16,
+        "upper": 16,
+        "upper_method": "role"
+      },
+      "2007-W18": {
+        "candidates": 110,
+        "frequency_mip": null,
+        "frequency_packing": 17,
+        "phases": {
+          "frequency_force_pack": 0.0002324579982087016,
+          "join": 6.295798812061548e-05,
+          "support_force_pack": 0.0001235830131918192,
+          "upper_role_three_cuts": 0.0008814169850666076
+        },
+        "seconds": 0.0013159159861970693,
+        "support_mip": null,
+        "support_packing": 17,
+        "upper": 17,
+        "upper_method": "role"
+      },
+      "2007-W19": {
+        "candidates": 154,
+        "frequency_mip": null,
+        "frequency_packing": 20,
+        "phases": {
+          "frequency_force_pack": 0.00032562497653998435,
+          "join": 9.241598309017718e-05,
+          "support_force_pack": 0.00014108300092630088,
+          "upper_role_three_cuts": 0.0009126669901888818
+        },
+        "seconds": 0.001485041982959956,
+        "support_mip": null,
+        "support_packing": 20,
+        "upper": 20,
+        "upper_method": "role"
+      },
+      "2007-W20": {
+        "candidates": 175,
+        "frequency_mip": null,
+        "frequency_packing": 19,
+        "phases": {
+          "frequency_force_pack": 0.00033866698504425585,
+          "join": 0.00014562500291503966,
+          "support_force_pack": 0.00016912500723265111,
+          "upper_role_three_cuts": 0.0009913330140989274
+        },
+        "seconds": 0.0016604170086793602,
+        "support_mip": null,
+        "support_packing": 19,
+        "upper": 19,
+        "upper_method": "role"
+      },
+      "2007-W21": {
+        "candidates": 179,
+        "frequency_mip": null,
+        "frequency_packing": 15,
+        "phases": {
+          "frequency_force_pack": 0.00034737499663606286,
+          "join": 0.00010429200483486056,
+          "support_force_pack": 0.00017512499471195042,
+          "upper_role_three_cuts": 0.000909958005649969
+        },
+        "seconds": 0.001550292014144361,
+        "support_mip": null,
+        "support_packing": 15,
+        "upper": 15,
+        "upper_method": "role"
+      },
+      "2007-W22": {
+        "candidates": 262,
+        "frequency_mip": null,
+        "frequency_packing": 17,
+        "phases": {
+          "frequency_force_pack": 0.0004841670161113143,
+          "join": 0.00015616699238307774,
+          "support_force_pack": 0.00028129201382398605,
+          "upper_role_three_cuts": 0.0011703750060405582
+        },
+        "seconds": 0.002112083020620048,
+        "support_mip": null,
+        "support_packing": 17,
+        "upper": 17,
+        "upper_method": "role"
+      },
+      "2007-W23": {
+        "candidates": 175,
+        "frequency_mip": null,
+        "frequency_packing": 17,
+        "phases": {
+          "frequency_force_pack": 0.0004032920114696026,
+          "join": 0.00010970799485221505,
+          "support_force_pack": 0.00017729197861626744,
+          "upper_role_three_cuts": 0.000921958009712398
+        },
+        "seconds": 0.0016365000046789646,
+        "support_mip": null,
+        "support_packing": 17,
+        "upper": 17,
+        "upper_method": "role"
+      },
+      "2007-W24": {
+        "candidates": 176,
+        "frequency_mip": null,
+        "frequency_packing": 16,
+        "phases": {
+          "frequency_force_pack": 0.0003700829984154552,
+          "join": 0.00010545799159444869,
+          "support_force_pack": 0.00017724998178891838,
+          "upper_role_three_cuts": 0.0008890419849194586
+        },
+        "seconds": 0.001557917013997212,
+        "support_mip": null,
+        "support_packing": 16,
+        "upper": 16,
+        "upper_method": "role"
+      },
+      "2007-W25": {
+        "candidates": 267,
+        "frequency_mip": null,
+        "frequency_packing": 17,
+        "phases": {
+          "frequency_force_pack": 0.0005619580042548478,
+          "join": 0.00015350000467151403,
+          "support_force_pack": 0.00026208299095742404,
+          "upper_role_three_cuts": 0.0012299169902689755
+        },
+        "seconds": 0.0022301250137388706,
+        "support_mip": null,
+        "support_packing": 17,
+        "upper": 17,
+        "upper_method": "role"
+      },
+      "2007-W26": {
+        "candidates": 376,
+        "frequency_mip": null,
+        "frequency_packing": 19,
+        "phases": {
+          "frequency_force_pack": 0.0008316669845953584,
+          "join": 0.00025179199292324483,
+          "support_force_pack": 0.0003404580056667328,
+          "upper_role_three_cuts": 0.001491665985668078
+        },
+        "seconds": 0.0029489170119632035,
+        "support_mip": null,
+        "support_packing": 19,
+        "upper": 19,
+        "upper_method": "role"
+      },
+      "2007-W27": {
+        "candidates": 247,
+        "frequency_mip": null,
+        "frequency_packing": 18,
+        "phases": {
+          "frequency_force_pack": 0.0004888749972451478,
+          "join": 0.00014537500101141632,
+          "support_force_pack": 0.0002181250019930303,
+          "upper_role_three_cuts": 0.001210749993333593
+        },
+        "seconds": 0.002080542006297037,
+        "support_mip": null,
+        "support_packing": 18,
+        "upper": 18,
+        "upper_method": "role"
+      },
+      "2007-W28": {
+        "candidates": 149,
+        "frequency_mip": null,
+        "frequency_packing": 14,
+        "phases": {
+          "frequency_force_pack": 0.0002903749991673976,
+          "join": 8.86659836396575e-05,
+          "support_force_pack": 0.00014979200204834342,
+          "upper_role_three_cuts": 0.000686291023157537
+        },
+        "seconds": 0.0012272080057300627,
+        "support_mip": null,
+        "support_packing": 14,
+        "upper": 14,
+        "upper_method": "role"
+      },
+      "2007-W29": {
+        "candidates": 132,
+        "frequency_mip": null,
+        "frequency_packing": 20,
+        "phases": {
+          "frequency_force_pack": 0.00026854200405068696,
+          "join": 7.600002572871745e-05,
+          "support_force_pack": 0.0001359590096399188,
+          "upper_role_three_cuts": 0.0007618750096298754
+        },
+        "seconds": 0.0012557499867398292,
+        "support_mip": null,
+        "support_packing": 20,
+        "upper": 20,
+        "upper_method": "pivot"
+      },
+      "2007-W30": {
+        "candidates": 238,
+        "frequency_mip": null,
+        "frequency_packing": 20,
+        "phases": {
+          "frequency_force_pack": 0.000455000001238659,
+          "join": 0.0001294999965466559,
+          "support_force_pack": 0.00022362498566508293,
+          "upper_role_three_cuts": 0.0011266660003457218
+        },
+        "seconds": 0.0019524999952409416,
+        "support_mip": null,
+        "support_packing": 20,
+        "upper": 20,
+        "upper_method": "role"
+      },
+      "2007-W31": {
+        "candidates": 116,
+        "frequency_mip": null,
+        "frequency_packing": 9,
+        "phases": {
+          "frequency_force_pack": 0.00022808401263318956,
+          "join": 6.645801477134228e-05,
+          "support_force_pack": 0.00011033299961127341,
+          "upper_role_three_cuts": 0.0005268329987302423
+        },
+        "seconds": 0.0009423749870620668,
+        "support_mip": null,
+        "support_packing": 9,
+        "upper": 9,
+        "upper_method": "role"
+      },
+      "2007-W32": {
+        "candidates": 186,
+        "frequency_mip": null,
+        "frequency_packing": 22,
+        "phases": {
+          "frequency_force_pack": 0.00036837501102127135,
+          "join": 0.00010520798969082534,
+          "support_force_pack": 0.0001747499918565154,
+          "upper_role_three_cuts": 0.0009601250058040023
+        },
+        "seconds": 0.0016224159917328507,
+        "support_mip": null,
+        "support_packing": 22,
+        "upper": 22,
+        "upper_method": "role"
+      },
+      "2007-W33": {
+        "candidates": 114,
+        "frequency_mip": null,
+        "frequency_packing": 18,
+        "phases": {
+          "frequency_force_pack": 0.00022516699391417205,
+          "join": 6.795799708925188e-05,
+          "support_force_pack": 0.00011045800056308508,
+          "upper_role_three_cuts": 0.0006017499836161733
+        },
+        "seconds": 0.0010154159972444177,
+        "support_mip": null,
+        "support_packing": 18,
+        "upper": 18,
+        "upper_method": "role"
+      },
+      "2007-W34": {
+        "candidates": 207,
+        "frequency_mip": null,
+        "frequency_packing": 17,
+        "phases": {
+          "frequency_force_pack": 0.00039075000677257776,
+          "join": 0.00011845800327137113,
+          "support_force_pack": 0.00019745799363590777,
+          "upper_role_three_cuts": 0.0008619999862276018
+        },
+        "seconds": 0.0015822089917492121,
+        "support_mip": null,
+        "support_packing": 17,
+        "upper": 17,
+        "upper_method": "role"
+      },
+      "2007-W35": {
+        "candidates": 309,
+        "frequency_mip": null,
+        "frequency_packing": 21,
+        "phases": {
+          "frequency_force_pack": 0.0006418749981094152,
+          "join": 0.00019141699885949492,
+          "support_force_pack": 0.00028654199559241533,
+          "upper_role_three_cuts": 0.0013502919755410403
+        },
+        "seconds": 0.002494915999704972,
+        "support_mip": null,
+        "support_packing": 21,
+        "upper": 21,
+        "upper_method": "role"
+      },
+      "2007-W36": {
+        "candidates": 212,
+        "frequency_mip": null,
+        "frequency_packing": 24,
+        "phases": {
+          "frequency_force_pack": 0.0004240830021444708,
+          "join": 0.00012658300693146884,
+          "support_force_pack": 0.0002163330209441483,
+          "upper_role_three_cuts": 0.0010746250045485795
+        },
+        "seconds": 0.0018613749998621643,
+        "support_mip": null,
+        "support_packing": 24,
+        "upper": 24,
+        "upper_method": "role"
+      },
+      "2007-W37": {
+        "candidates": 159,
+        "frequency_mip": null,
+        "frequency_packing": 27,
+        "phases": {
+          "frequency_force_pack": 0.0003133749996777624,
+          "join": 0.00010333300451748073,
+          "support_force_pack": 0.00015270899166353047,
+          "upper_role_three_cuts": 0.0008744169899728149
+        },
+        "seconds": 0.0014559999981429428,
+        "support_mip": null,
+        "support_packing": 27,
+        "upper": 27,
+        "upper_method": "role"
+      },
+      "2007-W38": {
+        "candidates": 238,
+        "frequency_mip": null,
+        "frequency_packing": 23,
+        "phases": {
+          "frequency_force_pack": 0.0004644590080715716,
+          "join": 0.00013500000932253897,
+          "support_force_pack": 0.00022133300080895424,
+          "upper_role_three_cuts": 0.001072457991540432
+        },
+        "seconds": 0.0019085000094491988,
+        "support_mip": null,
+        "support_packing": 23,
+        "upper": 23,
+        "upper_method": "role"
+      },
+      "2007-W39": {
+        "candidates": 287,
+        "frequency_mip": null,
+        "frequency_packing": 29,
+        "phases": {
+          "frequency_force_pack": 0.0006020419823471457,
+          "join": 0.00016166598652489483,
+          "support_force_pack": 0.00031233299523591995,
+          "upper_role_three_cuts": 0.0015023750020191073
+        },
+        "seconds": 0.0026049999869428575,
+        "support_mip": null,
+        "support_packing": 29,
+        "upper": 29,
+        "upper_method": "pivot"
+      },
+      "2007-W40": {
+        "candidates": 286,
+        "frequency_mip": null,
+        "frequency_packing": 25,
+        "phases": {
+          "frequency_force_pack": 0.0005662499752361327,
+          "join": 0.00016362499445676804,
+          "support_force_pack": 0.00030449999030679464,
+          "upper_role_three_cuts": 0.0014871660096105188
+        },
+        "seconds": 0.0025449579989071935,
+        "support_mip": null,
+        "support_packing": 25,
+        "upper": 25,
+        "upper_method": "role"
+      },
+      "2007-W41": {
+        "candidates": 158,
+        "frequency_mip": null,
+        "frequency_packing": 28,
+        "phases": {
+          "frequency_force_pack": 0.0003159169864375144,
+          "join": 9.604200022295117e-05,
+          "support_force_pack": 0.00015395801165141165,
+          "upper_role_three_cuts": 0.0009102920012082905
+        },
+        "seconds": 0.0014897500223014504,
+        "support_mip": null,
+        "support_packing": 28,
+        "upper": 28,
+        "upper_method": "role"
+      },
+      "2007-W42": {
+        "candidates": 191,
+        "frequency_mip": null,
+        "frequency_packing": 25,
+        "phases": {
+          "frequency_force_pack": 0.00037495800643227994,
+          "join": 0.00010900001507252455,
+          "support_force_pack": 0.0001837919990066439,
+          "upper_role_three_cuts": 0.001028250000672415
+        },
+        "seconds": 0.0017097499803639948,
+        "support_mip": null,
+        "support_packing": 25,
+        "upper": 25,
+        "upper_method": "role"
+      },
+      "2007-W43": {
+        "candidates": 203,
+        "frequency_mip": null,
+        "frequency_packing": 20,
+        "phases": {
+          "frequency_force_pack": 0.0003945839998777956,
+          "join": 0.00011829100549221039,
+          "support_force_pack": 0.00018941698363050818,
+          "upper_role_three_cuts": 0.0009926249913405627
+        },
+        "seconds": 0.0017082499980460852,
+        "support_mip": null,
+        "support_packing": 20,
+        "upper": 20,
+        "upper_method": "role"
+      },
+      "2007-W44": {
+        "candidates": 223,
+        "frequency_mip": null,
+        "frequency_packing": 28,
+        "phases": {
+          "frequency_force_pack": 0.0004382090119179338,
+          "join": 0.0001289999927394092,
+          "support_force_pack": 0.00022091701976023614,
+          "upper_role_three_cuts": 0.0011711249826475978
+        },
+        "seconds": 0.001976708008442074,
+        "support_mip": null,
+        "support_packing": 28,
+        "upper": 28,
+        "upper_method": "role"
+      },
+      "2007-W45": {
+        "candidates": 233,
+        "frequency_mip": null,
+        "frequency_packing": 23,
+        "phases": {
+          "frequency_force_pack": 0.0004458750190678984,
+          "join": 0.00012483299360610545,
+          "support_force_pack": 0.00021391702466644347,
+          "upper_role_three_cuts": 0.0012788340100087225
+        },
+        "seconds": 0.002078417019220069,
+        "support_mip": null,
+        "support_packing": 23,
+        "upper": 23,
+        "upper_method": "role"
+      },
+      "2007-W46": {
+        "candidates": 223,
+        "frequency_mip": null,
+        "frequency_packing": 28,
+        "phases": {
+          "frequency_force_pack": 0.00044520897790789604,
+          "join": 0.00012345801224000752,
+          "support_force_pack": 0.00021633299184031785,
+          "upper_role_three_cuts": 0.0011985419841948897
+        },
+        "seconds": 0.0019992919987998903,
+        "support_mip": null,
+        "support_packing": 28,
+        "upper": 28,
+        "upper_method": "role"
+      },
+      "2007-W47": {
+        "candidates": 108,
+        "frequency_mip": null,
+        "frequency_packing": 19,
+        "phases": {
+          "frequency_force_pack": 0.00021433300571516156,
+          "join": 6.53750030323863e-05,
+          "support_force_pack": 0.00011049999739043415,
+          "upper_role_three_cuts": 0.0006127079832367599
+        },
+        "seconds": 0.0010150000161956996,
+        "support_mip": null,
+        "support_packing": 19,
+        "upper": 19,
+        "upper_method": "role"
+      },
+      "2007-W48": {
+        "candidates": 200,
+        "frequency_mip": null,
+        "frequency_packing": 25,
+        "phases": {
+          "frequency_force_pack": 0.00038845802191644907,
+          "join": 0.00011491699842736125,
+          "support_force_pack": 0.00019012499251402915,
+          "upper_role_three_cuts": 0.001002624980174005
+        },
+        "seconds": 0.0017092080088332295,
+        "support_mip": null,
+        "support_packing": 25,
+        "upper": 25,
+        "upper_method": "role"
+      },
+      "2007-W49": {
+        "candidates": 216,
+        "frequency_mip": null,
+        "frequency_packing": 22,
+        "phases": {
+          "frequency_force_pack": 0.00041954100015573204,
+          "join": 0.0001194999786093831,
+          "support_force_pack": 0.00018849998014047742,
+          "upper_role_three_cuts": 0.0009677500056568533
+        },
+        "seconds": 0.0017092499765567482,
+        "support_mip": null,
+        "support_packing": 22,
+        "upper": 22,
+        "upper_method": "role"
+      },
+      "2007-W50": {
+        "candidates": 133,
+        "frequency_mip": null,
+        "frequency_packing": 20,
+        "phases": {
+          "frequency_force_pack": 0.0002879170060623437,
+          "join": 7.837501470930874e-05,
+          "support_force_pack": 0.0001372499973513186,
+          "upper_role_three_cuts": 0.0006777080125175416
+        },
+        "seconds": 0.001200250000692904,
+        "support_mip": null,
+        "support_packing": 20,
+        "upper": 20,
+        "upper_method": "role"
+      },
+      "2007-W51": {
+        "candidates": 171,
+        "frequency_mip": null,
+        "frequency_packing": 21,
+        "phases": {
+          "frequency_force_pack": 0.00032783299684524536,
+          "join": 9.833299554884434e-05,
+          "support_force_pack": 0.00015874998643994331,
+          "upper_role_three_cuts": 0.0008490830077789724
+        },
+        "seconds": 0.0014461250102613121,
+        "support_mip": null,
+        "support_packing": 21,
+        "upper": 21,
+        "upper_method": "role"
+      },
+      "2007-W52": {
+        "candidates": 92,
+        "frequency_mip": null,
+        "frequency_packing": 16,
+        "phases": {
+          "frequency_force_pack": 0.00018191701383329928,
+          "join": 5.3208990721032023e-05,
+          "support_force_pack": 9.479201980866492e-05,
+          "upper_role_three_cuts": 0.00046812501386739314
+        },
+        "seconds": 0.0008067500020842999,
+        "support_mip": null,
+        "support_packing": 16,
+        "upper": 16,
+        "upper_method": "role"
+      },
+      "2008-W01": {
+        "candidates": 237,
+        "frequency_mip": null,
+        "frequency_packing": 19,
+        "phases": {
+          "frequency_force_pack": 0.0004460829950403422,
+          "join": 0.000133916997583583,
+          "support_force_pack": 0.0002142080047633499,
+          "upper_role_three_cuts": 0.0011377079936210066
+        },
+        "seconds": 0.0019463750068098307,
+        "support_mip": null,
+        "support_packing": 19,
+        "upper": 19,
+        "upper_method": "role"
+      },
+      "2008-W02": {
+        "candidates": 494,
+        "frequency_mip": null,
+        "frequency_packing": 21,
+        "phases": {
+          "frequency_force_pack": 0.0009938330040313303,
+          "join": 0.00030362498364411294,
+          "support_force_pack": 0.00044333399273455143,
+          "upper_role_three_cuts": 0.002110792003804818
+        },
+        "seconds": 0.0038859579944983125,
+        "support_mip": null,
+        "support_packing": 21,
+        "upper": 21,
+        "upper_method": "role"
+      },
+      "2008-W03": {
+        "candidates": 213,
+        "frequency_mip": null,
+        "frequency_packing": 27,
+        "phases": {
+          "frequency_force_pack": 0.0004168330051470548,
+          "join": 0.00012304200208745897,
+          "support_force_pack": 0.0002052919880952686,
+          "upper_role_three_cuts": 0.0010707089968491346
+        },
+        "seconds": 0.0018308750004507601,
+        "support_mip": null,
+        "support_packing": 27,
+        "upper": 27,
+        "upper_method": "role"
+      },
+      "2008-W04": {
+        "candidates": 263,
+        "frequency_mip": null,
+        "frequency_packing": 31,
+        "phases": {
+          "frequency_force_pack": 0.0005274159775581211,
+          "join": 0.00014904100680723786,
+          "support_force_pack": 0.00025137499324046075,
+          "upper_role_three_cuts": 0.0013991250016260892
+        },
+        "seconds": 0.0023465419944841415,
+        "support_mip": null,
+        "support_packing": 31,
+        "upper": 31,
+        "upper_method": "role"
+      },
+      "2008-W05": {
+        "candidates": 312,
+        "frequency_mip": null,
+        "frequency_packing": 37,
+        "phases": {
+          "frequency_force_pack": 0.0006444579921662807,
+          "join": 0.00017933300114236772,
+          "support_force_pack": 0.0003128749958705157,
+          "upper_role_three_cuts": 0.0016372499812860042
+        },
+        "seconds": 0.002798917004838586,
+        "support_mip": null,
+        "support_packing": 37,
+        "upper": 37,
+        "upper_method": "role"
+      },
+      "2008-W06": {
+        "candidates": 472,
+        "frequency_mip": null,
+        "frequency_packing": 35,
+        "phases": {
+          "frequency_force_pack": 0.0009712920000310987,
+          "join": 0.0003021669981535524,
+          "support_force_pack": 0.0004580410022754222,
+          "upper_role_three_cuts": 0.002289291995111853
+        },
+        "seconds": 0.004056208999827504,
+        "support_mip": null,
+        "support_packing": 35,
+        "upper": 35,
+        "upper_method": "role"
+      },
+      "2008-W07": {
+        "candidates": 377,
+        "frequency_mip": null,
+        "frequency_packing": 37,
+        "phases": {
+          "frequency_force_pack": 0.0007889580156188458,
+          "join": 0.00024362499243579805,
+          "support_force_pack": 0.0003642499796114862,
+          "upper_role_three_cuts": 0.002176374982809648
+        },
+        "seconds": 0.003601458010962233,
+        "support_mip": null,
+        "support_packing": 37,
+        "upper": 37,
+        "upper_method": "role"
+      },
+      "2008-W08": {
+        "candidates": 433,
+        "frequency_mip": null,
+        "frequency_packing": 31,
+        "phases": {
+          "frequency_force_pack": 0.000871957978233695,
+          "join": 0.00028070900589227676,
+          "support_force_pack": 0.0004130830056965351,
+          "upper_role_three_cuts": 0.001980041997740045
+        },
+        "seconds": 0.0035809169930871576,
+        "support_mip": null,
+        "support_packing": 31,
+        "upper": 31,
+        "upper_method": "role"
+      },
+      "2008-W09": {
+        "candidates": 275,
+        "frequency_mip": null,
+        "frequency_packing": 27,
+        "phases": {
+          "frequency_force_pack": 0.0005398750072345138,
+          "join": 0.00015720902592875063,
+          "support_force_pack": 0.0002760839997790754,
+          "upper_role_three_cuts": 0.0013972080196253955
+        },
+        "seconds": 0.0023927500005811453,
+        "support_mip": null,
+        "support_packing": 27,
+        "upper": 27,
+        "upper_method": "role"
+      },
+      "2008-W10": {
+        "candidates": 637,
+        "frequency_mip": null,
+        "frequency_packing": 32,
+        "phases": {
+          "frequency_force_pack": 0.0016348340141121298,
+          "join": 0.00037724999128840864,
+          "support_force_pack": 0.000588875001994893,
+          "upper_role_three_cuts": 0.00297129200771451
+        },
+        "seconds": 0.005632333020912483,
+        "support_mip": null,
+        "support_packing": 32,
+        "upper": 32,
+        "upper_method": "role"
+      },
+      "2008-W11": {
+        "candidates": 450,
+        "frequency_mip": null,
+        "frequency_packing": 36,
+        "phases": {
+          "frequency_force_pack": 0.0009937080030795187,
+          "join": 0.0002878749801311642,
+          "support_force_pack": 0.0004198749957140535,
+          "upper_role_three_cuts": 0.002238957997178659
+        },
+        "seconds": 0.003978374996222556,
+        "support_mip": null,
+        "support_packing": 36,
+        "upper": 36,
+        "upper_method": "role"
+      },
+      "2008-W12": {
+        "candidates": 457,
+        "frequency_mip": null,
+        "frequency_packing": 30,
+        "phases": {
+          "frequency_force_pack": 0.0009201670181937516,
+          "join": 0.00028074998408555984,
+          "support_force_pack": 0.00042229201062582433,
+          "upper_role_three_cuts": 0.00220529199577868
+        },
+        "seconds": 0.0038631669885944575,
+        "support_mip": null,
+        "support_packing": 30,
+        "upper": 30,
+        "upper_method": "role"
+      },
+      "2008-W13": {
+        "candidates": 390,
+        "frequency_mip": null,
+        "frequency_packing": 31,
+        "phases": {
+          "frequency_force_pack": 0.0009474589896854013,
+          "join": 0.0002492500061634928,
+          "support_force_pack": 0.0003816249954979867,
+          "upper_role_three_cuts": 0.0022715830127708614
+        },
+        "seconds": 0.0038867080002091825,
+        "support_mip": null,
+        "support_packing": 31,
+        "upper": 31,
+        "upper_method": "role"
+      },
+      "2008-W14": {
+        "candidates": 495,
+        "frequency_mip": null,
+        "frequency_packing": 39,
+        "phases": {
+          "frequency_force_pack": 0.0010946250113192946,
+          "join": 0.0003101250040344894,
+          "support_force_pack": 0.0005246250075288117,
+          "upper_role_three_cuts": 0.0025859999877866358
+        },
+        "seconds": 0.004556500003673136,
+        "support_mip": null,
+        "support_packing": 39,
+        "upper": 39,
+        "upper_method": "role"
+      },
+      "2008-W15": {
+        "candidates": 668,
+        "frequency_mip": null,
+        "frequency_packing": 39,
+        "phases": {
+          "frequency_force_pack": 0.0017389999993611127,
+          "join": 0.0003994999860879034,
+          "support_force_pack": 0.0006679169891867787,
+          "upper_role_three_cuts": 0.00347445800434798
+        },
+        "seconds": 0.00632870799745433,
+        "support_mip": null,
+        "support_packing": 39,
+        "upper": 39,
+        "upper_method": "role"
+      },
+      "2008-W16": {
+        "candidates": 408,
+        "frequency_mip": null,
+        "frequency_packing": 37,
+        "phases": {
+          "frequency_force_pack": 0.0008440839883405715,
+          "join": 0.00026304202037863433,
+          "support_force_pack": 0.0004053330048918724,
+          "upper_role_three_cuts": 0.0023022920067887753
+        },
+        "seconds": 0.0038518749934155494,
+        "support_mip": null,
+        "support_packing": 37,
+        "upper": 37,
+        "upper_method": "role"
+      },
+      "2008-W17": {
+        "candidates": 462,
+        "frequency_mip": null,
+        "frequency_packing": 44,
+        "phases": {
+          "frequency_force_pack": 0.001049375016009435,
+          "join": 0.0003236250195186585,
+          "support_force_pack": 0.0004682920116465539,
+          "upper_role_three_cuts": 0.002827749995049089
+        },
+        "seconds": 0.004708207998191938,
+        "support_mip": null,
+        "support_packing": 44,
+        "upper": 44,
+        "upper_method": "role"
+      },
+      "2008-W18": {
+        "candidates": 684,
+        "frequency_mip": null,
+        "frequency_packing": 47,
+        "phases": {
+          "frequency_force_pack": 0.001593374996446073,
+          "join": 0.00043408299097791314,
+          "support_force_pack": 0.0006700840021949261,
+          "upper_role_three_cuts": 0.003917499998351559
+        },
+        "seconds": 0.00666816599550657,
+        "support_mip": null,
+        "support_packing": 47,
+        "upper": 47,
+        "upper_method": "role"
+      },
+      "2008-W19": {
+        "candidates": 642,
+        "frequency_mip": null,
+        "frequency_packing": 48,
+        "phases": {
+          "frequency_force_pack": 0.0013635000213980675,
+          "join": 0.00043241700041107833,
+          "support_force_pack": 0.000654792005661875,
+          "upper_role_three_cuts": 0.004823458002647385
+        },
+        "seconds": 0.00733175000641495,
+        "support_mip": null,
+        "support_packing": 48,
+        "upper": 48,
+        "upper_method": "role"
+      },
+      "2008-W20": {
+        "candidates": 656,
+        "frequency_mip": null,
+        "frequency_packing": 55,
+        "phases": {
+          "frequency_force_pack": 0.001536208001198247,
+          "join": 0.0004004579968750477,
+          "support_force_pack": 0.000648958986857906,
+          "upper_role_three_cuts": 0.004266042000381276
+        },
+        "seconds": 0.0069127090100664645,
+        "support_mip": null,
+        "support_packing": 55,
+        "upper": 55,
+        "upper_method": "pivot"
+      },
+      "2008-W21": {
+        "candidates": 457,
+        "frequency_mip": null,
+        "frequency_packing": 52,
+        "phases": {
+          "frequency_force_pack": 0.0009622910001780838,
+          "join": 0.00029870797879993916,
+          "support_force_pack": 0.0004504999960772693,
+          "upper_role_three_cuts": 0.003051416017115116
+        },
+        "seconds": 0.004801375005627051,
+        "support_mip": null,
+        "support_packing": 52,
+        "upper": 52,
+        "upper_method": "role"
+      },
+      "2008-W22": {
+        "candidates": 430,
+        "frequency_mip": null,
+        "frequency_packing": 53,
+        "phases": {
+          "frequency_force_pack": 0.0011003749968949705,
+          "join": 0.0002721250057220459,
+          "support_force_pack": 0.0004735830007120967,
+          "upper_role_three_cuts": 0.002454583009239286
+        },
+        "seconds": 0.004356332996394485,
+        "support_mip": null,
+        "support_packing": 53,
+        "upper": 53,
+        "upper_method": "role"
+      },
+      "2008-W23": {
+        "candidates": 1173,
+        "frequency_mip": null,
+        "frequency_packing": 45,
+        "phases": {
+          "frequency_force_pack": 0.0025044170033652335,
+          "join": 0.0008430420130025595,
+          "support_force_pack": 0.0011614579998422414,
+          "upper_role_three_cuts": 0.004973750008502975
+        },
+        "seconds": 0.009613583009922877,
+        "support_mip": null,
+        "support_packing": 45,
+        "upper": 45,
+        "upper_method": "role"
+      },
+      "2008-W24": {
+        "candidates": 732,
+        "frequency_mip": null,
+        "frequency_packing": 46,
+        "phases": {
+          "frequency_force_pack": 0.00163237500237301,
+          "join": 0.00046816698159091175,
+          "support_force_pack": 0.0006925000052433461,
+          "upper_role_three_cuts": 0.003621374984504655
+        },
+        "seconds": 0.00651154198567383,
+        "support_mip": null,
+        "support_packing": 46,
+        "upper": 46,
+        "upper_method": "role"
+      },
+      "2008-W25": {
+        "candidates": 523,
+        "frequency_mip": null,
+        "frequency_packing": 45,
+        "phases": {
+          "frequency_force_pack": 0.0011152499937452376,
+          "join": 0.00038470799336209893,
+          "support_force_pack": 0.0005232919938862324,
+          "upper_role_three_cuts": 0.003357083012815565
+        },
+        "seconds": 0.005428957985714078,
+        "support_mip": null,
+        "support_packing": 45,
+        "upper": 45,
+        "upper_method": "role"
+      },
+      "2008-W26": {
+        "candidates": 712,
+        "frequency_mip": null,
+        "frequency_packing": 63,
+        "phases": {
+          "frequency_force_pack": 0.0017262499895878136,
+          "join": 0.0006814170046709478,
+          "support_force_pack": 0.0006926250061951578,
+          "upper_role_three_cuts": 0.00409183299052529
+        },
+        "seconds": 0.007260749989654869,
+        "support_mip": null,
+        "support_packing": 63,
+        "upper": 63,
+        "upper_method": "pivot"
+      },
+      "2008-W27": {
+        "candidates": 748,
+        "frequency_mip": null,
+        "frequency_packing": 64,
+        "phases": {
+          "frequency_force_pack": 0.0017365840030834079,
+          "join": 0.0004881249915342778,
+          "support_force_pack": 0.0007240840059239417,
+          "upper_role_three_cuts": 0.0037935409927740693
+        },
+        "seconds": 0.006799624999985099,
+        "support_mip": null,
+        "support_packing": 64,
+        "upper": 64,
+        "upper_method": "role"
+      },
+      "2008-W28": {
+        "candidates": 711,
+        "frequency_mip": null,
+        "frequency_packing": 56,
+        "phases": {
+          "frequency_force_pack": 0.0015381250123027712,
+          "join": 0.0004579590167850256,
+          "support_force_pack": 0.0008572080114390701,
+          "upper_role_three_cuts": 0.003882624994730577
+        },
+        "seconds": 0.006802707997849211,
+        "support_mip": null,
+        "support_packing": 56,
+        "upper": 56,
+        "upper_method": "role"
+      },
+      "2008-W29": {
+        "candidates": 568,
+        "frequency_mip": null,
+        "frequency_packing": 48,
+        "phases": {
+          "frequency_force_pack": 0.0015312089817598462,
+          "join": 0.0003598750045057386,
+          "support_force_pack": 0.0005787499831058085,
+          "upper_role_three_cuts": 0.003258875018218532
+        },
+        "seconds": 0.005791417002910748,
+        "support_mip": null,
+        "support_packing": 48,
+        "upper": 48,
+        "upper_method": "role"
+      },
+      "2008-W30": {
+        "candidates": 452,
+        "frequency_mip": null,
+        "frequency_packing": 44,
+        "phases": {
+          "frequency_force_pack": 0.0009845829918049276,
+          "join": 0.00038762501208111644,
+          "support_force_pack": 0.0004625000001396984,
+          "upper_role_three_cuts": 0.0025975420139729977
+        },
+        "seconds": 0.00447991699911654,
+        "support_mip": null,
+        "support_packing": 44,
+        "upper": 44,
+        "upper_method": "pivot"
+      },
+      "2008-W31": {
+        "candidates": 630,
+        "frequency_mip": null,
+        "frequency_packing": 49,
+        "phases": {
+          "frequency_force_pack": 0.001410875003784895,
+          "join": 0.00040225000702776015,
+          "support_force_pack": 0.0006673749885521829,
+          "upper_role_three_cuts": 0.0037602919910568744
+        },
+        "seconds": 0.006299125001532957,
+        "support_mip": null,
+        "support_packing": 49,
+        "upper": 49,
+        "upper_method": "role"
+      },
+      "2008-W32": {
+        "candidates": 732,
+        "frequency_mip": null,
+        "frequency_packing": 58,
+        "phases": {
+          "frequency_force_pack": 0.0015143750060815364,
+          "join": 0.00047695799730718136,
+          "support_force_pack": 0.0007017500174697489,
+          "upper_role_three_cuts": 0.0033452500065322965
+        },
+        "seconds": 0.006090249982662499,
+        "support_mip": null,
+        "support_packing": 58,
+        "upper": 58,
+        "upper_method": "role"
+      },
+      "2008-W33": {
+        "candidates": 711,
+        "frequency_mip": null,
+        "frequency_packing": 58,
+        "phases": {
+          "frequency_force_pack": 0.0014764169754926115,
+          "join": 0.00047637498937547207,
+          "support_force_pack": 0.0007027499959804118,
+          "upper_role_three_cuts": 0.00356266598100774
+        },
+        "seconds": 0.006271791993640363,
+        "support_mip": null,
+        "support_packing": 58,
+        "upper": 58,
+        "upper_method": "role"
+      },
+      "2008-W34": {
+        "candidates": 716,
+        "frequency_mip": null,
+        "frequency_packing": 44,
+        "phases": {
+          "frequency_force_pack": 0.0015042079903651029,
+          "join": 0.000446291989646852,
+          "support_force_pack": 0.0006607499963138252,
+          "upper_role_three_cuts": 0.003052666987059638
+        },
+        "seconds": 0.005721374996937811,
+        "support_mip": null,
+        "support_packing": 44,
+        "upper": 44,
+        "upper_method": "role"
+      },
+      "2008-W35": {
+        "candidates": 585,
+        "frequency_mip": null,
+        "frequency_packing": 52,
+        "phases": {
+          "frequency_force_pack": 0.001219124998897314,
+          "join": 0.0003929579979740083,
+          "support_force_pack": 0.0005665000062435865,
+          "upper_role_three_cuts": 0.0034768329933285713
+        },
+        "seconds": 0.005703916976926848,
+        "support_mip": null,
+        "support_packing": 52,
+        "upper": 52,
+        "upper_method": "role"
+      },
+      "2008-W36": {
+        "candidates": 692,
+        "frequency_mip": null,
+        "frequency_packing": 59,
+        "phases": {
+          "frequency_force_pack": 0.0015186670061666518,
+          "join": 0.0004417909949552268,
+          "support_force_pack": 0.000690249988110736,
+          "upper_role_three_cuts": 0.004228457983117551
+        },
+        "seconds": 0.006931957992492244,
+        "support_mip": null,
+        "support_packing": 59,
+        "upper": 59,
+        "upper_method": "pivot"
+      },
+      "2008-W37": {
+        "candidates": 1080,
+        "frequency_mip": null,
+        "frequency_packing": 85,
+        "phases": {
+          "frequency_force_pack": 0.0023583330039400607,
+          "join": 0.0006692910101264715,
+          "support_force_pack": 0.0010929160052910447,
+          "upper_role_three_cuts": 0.006313499994575977
+        },
+        "seconds": 0.010514749999856576,
+        "support_mip": null,
+        "support_packing": 85,
+        "upper": 85,
+        "upper_method": "pivot"
+      },
+      "2008-W38": {
+        "candidates": 674,
+        "frequency_mip": null,
+        "frequency_packing": 65,
+        "phases": {
+          "frequency_force_pack": 0.001406875002430752,
+          "join": 0.0004656249948311597,
+          "support_force_pack": 0.0006440409924834967,
+          "upper_role_three_cuts": 0.0036428329767659307
+        },
+        "seconds": 0.006208667007740587,
+        "support_mip": null,
+        "support_packing": 65,
+        "upper": 65,
+        "upper_method": "pivot"
+      },
+      "2008-W39": {
+        "candidates": 700,
+        "frequency_mip": null,
+        "frequency_packing": 67,
+        "phases": {
+          "frequency_force_pack": 0.001600999996298924,
+          "join": 0.00045449999743141234,
+          "support_force_pack": 0.0006927500071469694,
+          "upper_role_three_cuts": 0.004669666988775134
+        },
+        "seconds": 0.007473292003851384,
+        "support_mip": null,
+        "support_packing": 67,
+        "upper": 67,
+        "upper_method": "pivot"
+      },
+      "2008-W40": {
+        "candidates": 711,
+        "frequency_mip": null,
+        "frequency_packing": 67,
+        "phases": {
+          "frequency_force_pack": 0.0015442500007338822,
+          "join": 0.0004383329942356795,
+          "support_force_pack": 0.000721042015356943,
+          "upper_role_three_cuts": 0.005140083987498656
+        },
+        "seconds": 0.007906542014097795,
+        "support_mip": null,
+        "support_packing": 67,
+        "upper": 67,
+        "upper_method": "pivot"
+      },
+      "2008-W41": {
+        "candidates": 1100,
+        "frequency_mip": null,
+        "frequency_packing": 69,
+        "phases": {
+          "frequency_force_pack": 0.0023607920156791806,
+          "join": 0.0007918339979369193,
+          "support_force_pack": 0.0011341670178808272,
+          "upper_role_three_cuts": 0.00567204097751528
+        },
+        "seconds": 0.010053667007014155,
+        "support_mip": null,
+        "support_packing": 69,
+        "upper": 69,
+        "upper_method": "pivot"
+      },
+      "2008-W42": {
+        "candidates": 670,
+        "frequency_mip": null,
+        "frequency_packing": 65,
+        "phases": {
+          "frequency_force_pack": 0.0019012500124517828,
+          "join": 0.00044612502097152174,
+          "support_force_pack": 0.0007090419821906835,
+          "upper_role_three_cuts": 0.004200541996397078
+        },
+        "seconds": 0.007322916004341096,
+        "support_mip": null,
+        "support_packing": 65,
+        "upper": 65,
+        "upper_method": "role"
+      },
+      "2008-W43": {
+        "candidates": 936,
+        "frequency_mip": null,
+        "frequency_packing": 66,
+        "phases": {
+          "frequency_force_pack": 0.0022276660019997507,
+          "join": 0.0006046250055078417,
+          "support_force_pack": 0.0009029160137288272,
+          "upper_role_three_cuts": 0.005558707984164357
+        },
+        "seconds": 0.009407584002474323,
+        "support_mip": null,
+        "support_packing": 66,
+        "upper": 66,
+        "upper_method": "pivot"
+      },
+      "2008-W44": {
+        "candidates": 838,
+        "frequency_mip": null,
+        "frequency_packing": 69,
+        "phases": {
+          "frequency_force_pack": 0.0019827079959213734,
+          "join": 0.0006041669985279441,
+          "support_force_pack": 0.0008375000033993274,
+          "upper_role_three_cuts": 0.004361334023997188
+        },
+        "seconds": 0.00785774999530986,
+        "support_mip": null,
+        "support_packing": 69,
+        "upper": 69,
+        "upper_method": "pivot"
+      },
+      "2008-W45": {
+        "candidates": 847,
+        "frequency_mip": null,
+        "frequency_packing": 65,
+        "phases": {
+          "frequency_force_pack": 0.0018474580137990415,
+          "join": 0.0006273330072872341,
+          "support_force_pack": 0.0009246249974239618,
+          "upper_role_three_cuts": 0.0047040830249898136
+        },
+        "seconds": 0.008172875008312985,
+        "support_mip": null,
+        "support_packing": 65,
+        "upper": 65,
+        "upper_method": "pivot"
+      },
+      "2008-W46": {
+        "candidates": 781,
+        "frequency_mip": null,
+        "frequency_packing": 74,
+        "phases": {
+          "frequency_force_pack": 0.0020301670010667294,
+          "join": 0.0005000410019420087,
+          "support_force_pack": 0.0007577499782200903,
+          "upper_role_three_cuts": 0.0057265000068582594
+        },
+        "seconds": 0.00907741699484177,
+        "support_mip": null,
+        "support_packing": 74,
+        "upper": 74,
+        "upper_method": "pivot"
+      },
+      "2008-W47": {
+        "candidates": 647,
+        "frequency_mip": null,
+        "frequency_packing": 61,
+        "phases": {
+          "frequency_force_pack": 0.0016900830087251961,
+          "join": 0.00041149999015033245,
+          "support_force_pack": 0.0007902919896878302,
+          "upper_role_three_cuts": 0.0036834589845966548
+        },
+        "seconds": 0.00666858401382342,
+        "support_mip": null,
+        "support_packing": 61,
+        "upper": 61,
+        "upper_method": "role"
+      },
+      "2008-W48": {
+        "candidates": 483,
+        "frequency_mip": null,
+        "frequency_packing": 53,
+        "phases": {
+          "frequency_force_pack": 0.0011320410121697932,
+          "join": 0.00036545799230225384,
+          "support_force_pack": 0.0004893750010523945,
+          "upper_role_three_cuts": 0.0026470000157132745
+        },
+        "seconds": 0.004689791996497661,
+        "support_mip": null,
+        "support_packing": 53,
+        "upper": 53,
+        "upper_method": "role"
+      },
+      "2008-W49": {
+        "candidates": 816,
+        "frequency_mip": null,
+        "frequency_packing": 75,
+        "phases": {
+          "frequency_force_pack": 0.0018006669997703284,
+          "join": 0.000589625007705763,
+          "support_force_pack": 0.0009055830014403909,
+          "upper_role_three_cuts": 0.0049233750032726675
+        },
+        "seconds": 0.008304459013743326,
+        "support_mip": null,
+        "support_packing": 75,
+        "upper": 75,
+        "upper_method": "pivot"
+      },
+      "2008-W50": {
+        "candidates": 807,
+        "frequency_mip": null,
+        "frequency_packing": 70,
+        "phases": {
+          "frequency_force_pack": 0.001823583006625995,
+          "join": 0.0005846249987371266,
+          "support_force_pack": 0.0008748340187594295,
+          "upper_role_three_cuts": 0.0044835830049123615
+        },
+        "seconds": 0.007847666012821719,
+        "support_mip": null,
+        "support_packing": 70,
+        "upper": 70,
+        "upper_method": "pivot"
+      },
+      "2008-W51": {
+        "candidates": 473,
+        "frequency_mip": null,
+        "frequency_packing": 61,
+        "phases": {
+          "frequency_force_pack": 0.0010600830137263983,
+          "join": 0.0003092499973718077,
+          "support_force_pack": 0.0005305000231601298,
+          "upper_role_three_cuts": 0.003219459002139047
+        },
+        "seconds": 0.005163624999113381,
+        "support_mip": null,
+        "support_packing": 61,
+        "upper": 61,
+        "upper_method": "role"
+      },
+      "2008-W52": {
+        "candidates": 290,
+        "frequency_mip": null,
+        "frequency_packing": 32,
+        "phases": {
+          "frequency_force_pack": 0.0005799999926239252,
+          "join": 0.00017124999430961907,
+          "support_force_pack": 0.0002831250021699816,
+          "upper_role_three_cuts": 0.0016280830022878945
+        },
+        "seconds": 0.00268583299475722,
+        "support_mip": null,
+        "support_packing": 32,
+        "upper": 32,
+        "upper_method": "role"
+      },
+      "2009-W01": {
+        "candidates": 458,
+        "frequency_mip": null,
+        "frequency_packing": 48,
+        "phases": {
+          "frequency_force_pack": 0.000963500002399087,
+          "join": 0.00032341599580831826,
+          "support_force_pack": 0.000437583978055045,
+          "upper_role_three_cuts": 0.002407749998383224
+        },
+        "seconds": 0.0041697919950820506,
+        "support_mip": null,
+        "support_packing": 48,
+        "upper": 48,
+        "upper_method": "role"
+      },
+      "2009-W02": {
+        "candidates": 1436,
+        "frequency_mip": null,
+        "frequency_packing": 88,
+        "phases": {
+          "frequency_force_pack": 0.0031376249971799552,
+          "join": 0.0009604170045349747,
+          "support_force_pack": 0.001453915989259258,
+          "upper_role_three_cuts": 0.007441666995873675
+        },
+        "seconds": 0.013122833013767377,
+        "support_mip": null,
+        "support_packing": 88,
+        "upper": 88,
+        "upper_method": "role"
+      },
+      "2009-W03": {
+        "candidates": 669,
+        "frequency_mip": null,
+        "frequency_packing": 77,
+        "phases": {
+          "frequency_force_pack": 0.0014647080097347498,
+          "join": 0.0004342499887570739,
+          "support_force_pack": 0.000674375012749806,
+          "upper_role_three_cuts": 0.0036981250159442425
+        },
+        "seconds": 0.006340834021102637,
+        "support_mip": null,
+        "support_packing": 77,
+        "upper": 77,
+        "upper_method": "role"
+      },
+      "2009-W04": {
+        "candidates": 750,
+        "frequency_mip": null,
+        "frequency_packing": 74,
+        "phases": {
+          "frequency_force_pack": 0.0016339169815182686,
+          "join": 0.0004862500063609332,
+          "support_force_pack": 0.0008004159899428487,
+          "upper_role_three_cuts": 0.003986750001786277
+        },
+        "seconds": 0.006968250003410503,
+        "support_mip": null,
+        "support_packing": 74,
+        "upper": 74,
+        "upper_method": "role"
+      },
+      "2009-W05": {
+        "candidates": 1028,
+        "frequency_mip": null,
+        "frequency_packing": 73,
+        "phases": {
+          "frequency_force_pack": 0.0021402499987743795,
+          "join": 0.0006415419920813292,
+          "support_force_pack": 0.0009583330247551203,
+          "upper_role_three_cuts": 0.0059034999867435545
+        },
+        "seconds": 0.009737624990520999,
+        "support_mip": null,
+        "support_packing": 73,
+        "upper": 73,
+        "upper_method": "pivot"
+      },
+      "2009-W06": {
+        "candidates": 891,
+        "frequency_mip": null,
+        "frequency_packing": 73,
+        "phases": {
+          "frequency_force_pack": 0.0018413750221952796,
+          "join": 0.0005772500007878989,
+          "support_force_pack": 0.0008392090094275773,
+          "upper_role_three_cuts": 0.004132332978770137
+        },
+        "seconds": 0.007460749999154359,
+        "support_mip": null,
+        "support_packing": 73,
+        "upper": 73,
+        "upper_method": "role"
+      },
+      "2009-W07": {
+        "candidates": 696,
+        "frequency_mip": null,
+        "frequency_packing": 80,
+        "phases": {
+          "frequency_force_pack": 0.0014794169983360916,
+          "join": 0.0004887910035904497,
+          "support_force_pack": 0.0006934170087333769,
+          "upper_role_three_cuts": 0.004630833980627358
+        },
+        "seconds": 0.007345750025706366,
+        "support_mip": null,
+        "support_packing": 80,
+        "upper": 80,
+        "upper_method": "pivot"
+      },
+      "2009-W08": {
+        "candidates": 1171,
+        "frequency_mip": null,
+        "frequency_packing": 79,
+        "phases": {
+          "frequency_force_pack": 0.002472457999829203,
+          "join": 0.0007947919948492199,
+          "support_force_pack": 0.0010932080040220171,
+          "upper_role_three_cuts": 0.005413999984739348
+        },
+        "seconds": 0.009850458998698741,
+        "support_mip": null,
+        "support_packing": 79,
+        "upper": 79,
+        "upper_method": "role"
+      },
+      "2009-W09": {
+        "candidates": 1008,
+        "frequency_mip": null,
+        "frequency_packing": 76,
+        "phases": {
+          "frequency_force_pack": 0.002172165986848995,
+          "join": 0.000686624989612028,
+          "support_force_pack": 0.0009716250060591847,
+          "upper_role_three_cuts": 0.005318875017110258
+        },
+        "seconds": 0.009225667017744854,
+        "support_mip": null,
+        "support_packing": 76,
+        "upper": 76,
+        "upper_method": "pivot"
+      },
+      "2009-W10": {
+        "candidates": 1132,
+        "frequency_mip": null,
+        "frequency_packing": 90,
+        "phases": {
+          "frequency_force_pack": 0.002408707980066538,
+          "join": 0.0008088329923339188,
+          "support_force_pack": 0.0010788340005092323,
+          "upper_role_three_cuts": 0.006420291989343241
+        },
+        "seconds": 0.010796541988383979,
+        "support_mip": null,
+        "support_packing": 90,
+        "upper": 90,
+        "upper_method": "role"
+      },
+      "2009-W11": {
+        "candidates": 854,
+        "frequency_mip": null,
+        "frequency_packing": 80,
+        "phases": {
+          "frequency_force_pack": 0.0017914999916683882,
+          "join": 0.0005420000234153122,
+          "support_force_pack": 0.0008394999895244837,
+          "upper_role_three_cuts": 0.005456792016047984
+        },
+        "seconds": 0.008695041993632913,
+        "support_mip": null,
+        "support_packing": 80,
+        "upper": 80,
+        "upper_method": "role"
+      },
+      "2009-W12": {
+        "candidates": 635,
+        "frequency_mip": null,
+        "frequency_packing": 74,
+        "phases": {
+          "frequency_force_pack": 0.0013599999947473407,
+          "join": 0.0003962080227211118,
+          "support_force_pack": 0.00062658402021043,
+          "upper_role_three_cuts": 0.0040021250024437904
+        },
+        "seconds": 0.006431792018702254,
+        "support_mip": null,
+        "support_packing": 74,
+        "upper": 74,
+        "upper_method": "role"
+      },
+      "2009-W13": {
+        "candidates": 922,
+        "frequency_mip": null,
+        "frequency_packing": 91,
+        "phases": {
+          "frequency_force_pack": 0.0023666670022066683,
+          "join": 0.0007482499931938946,
+          "support_force_pack": 0.001058416994055733,
+          "upper_role_three_cuts": 0.005499041988514364
+        },
+        "seconds": 0.009782417007954791,
+        "support_mip": null,
+        "support_packing": 91,
+        "upper": 91,
+        "upper_method": "role"
+      },
+      "2009-W14": {
+        "candidates": 618,
+        "frequency_mip": null,
+        "frequency_packing": 74,
+        "phases": {
+          "frequency_force_pack": 0.0013274580123834312,
+          "join": 0.0004032500146422535,
+          "support_force_pack": 0.0006910829979460686,
+          "upper_role_three_cuts": 0.003407958021853119
+        },
+        "seconds": 0.00588350000907667,
+        "support_mip": null,
+        "support_packing": 74,
+        "upper": 74,
+        "upper_method": "role"
+      },
+      "2009-W15": {
+        "candidates": 775,
+        "frequency_mip": null,
+        "frequency_packing": 83,
+        "phases": {
+          "frequency_force_pack": 0.0017412080196663737,
+          "join": 0.0005336669855751097,
+          "support_force_pack": 0.0009328750020358711,
+          "upper_role_three_cuts": 0.005116708984132856
+        },
+        "seconds": 0.00839904200984165,
+        "support_mip": null,
+        "support_packing": 83,
+        "upper": 83,
+        "upper_method": "pivot"
+      },
+      "2009-W16": {
+        "candidates": 880,
+        "frequency_mip": null,
+        "frequency_packing": 86,
+        "phases": {
+          "frequency_force_pack": 0.002050250011961907,
+          "join": 0.0005533329967875034,
+          "support_force_pack": 0.000885291985468939,
+          "upper_role_three_cuts": 0.005092750012408942
+        },
+        "seconds": 0.008654250006657094,
+        "support_mip": null,
+        "support_packing": 86,
+        "upper": 86,
+        "upper_method": "role"
+      },
+      "2009-W17": {
+        "candidates": 999,
+        "frequency_mip": null,
+        "frequency_packing": 88,
+        "phases": {
+          "frequency_force_pack": 0.0022558330092579126,
+          "join": 0.0006571670237462968,
+          "support_force_pack": 0.0010054170270450413,
+          "upper_role_three_cuts": 0.006186916027218103
+        },
+        "seconds": 0.01020620801136829,
+        "support_mip": null,
+        "support_packing": 88,
+        "upper": 88,
+        "upper_method": "role"
+      },
+      "2009-W18": {
+        "candidates": 762,
+        "frequency_mip": null,
+        "frequency_packing": 85,
+        "phases": {
+          "frequency_force_pack": 0.0016667919990140945,
+          "join": 0.0005503339925780892,
+          "support_force_pack": 0.0007790839881636202,
+          "upper_role_three_cuts": 0.005128624994540587
+        },
+        "seconds": 0.008190416992874816,
+        "support_mip": null,
+        "support_packing": 85,
+        "upper": 85,
+        "upper_method": "pivot"
+      },
+      "2009-W19": {
+        "candidates": 985,
+        "frequency_mip": null,
+        "frequency_packing": 87,
+        "phases": {
+          "frequency_force_pack": 0.002065250009763986,
+          "join": 0.0006566660013049841,
+          "support_force_pack": 0.0009224590030498803,
+          "upper_role_three_cuts": 0.006894040998304263
+        },
+        "seconds": 0.010606833006022498,
+        "support_mip": null,
+        "support_packing": 87,
+        "upper": 87,
+        "upper_method": "role"
+      },
+      "2009-W20": {
+        "candidates": 795,
+        "frequency_mip": null,
+        "frequency_packing": 81,
+        "phases": {
+          "frequency_force_pack": 0.0017571670177858323,
+          "join": 0.0005395000043790787,
+          "support_force_pack": 0.0007434170111082494,
+          "upper_role_three_cuts": 0.004032708005979657
+        },
+        "seconds": 0.0071465410001110286,
+        "support_mip": null,
+        "support_packing": 81,
+        "upper": 81,
+        "upper_method": "role"
+      },
+      "2009-W21": {
+        "candidates": 801,
+        "frequency_mip": null,
+        "frequency_packing": 84,
+        "phases": {
+          "frequency_force_pack": 0.0017085419967770576,
+          "join": 0.0005252919800113887,
+          "support_force_pack": 0.0007920000061858445,
+          "upper_role_three_cuts": 0.004981083009624854
+        },
+        "seconds": 0.008067625021794811,
+        "support_mip": null,
+        "support_packing": 84,
+        "upper": 84,
+        "upper_method": "role"
+      },
+      "2009-W22": {
+        "candidates": 796,
+        "frequency_mip": null,
+        "frequency_packing": 87,
+        "phases": {
+          "frequency_force_pack": 0.0017745409859344363,
+          "join": 0.0005052080086898059,
+          "support_force_pack": 0.0007938329945318401,
+          "upper_role_three_cuts": 0.004810124984942377
+        },
+        "seconds": 0.007960834016557783,
+        "support_mip": null,
+        "support_packing": 87,
+        "upper": 87,
+        "upper_method": "role"
+      },
+      "2009-W23": {
+        "candidates": 1109,
+        "frequency_mip": null,
+        "frequency_packing": 98,
+        "phases": {
+          "frequency_force_pack": 0.002557291998527944,
+          "join": 0.0007615000067744404,
+          "support_force_pack": 0.0011473330087028444,
+          "upper_role_three_cuts": 0.00845100000151433
+        },
+        "seconds": 0.013050791982095689,
+        "support_mip": null,
+        "support_packing": 98,
+        "upper": 98,
+        "upper_method": "pivot"
+      },
+      "2009-W24": {
+        "candidates": 1136,
+        "frequency_mip": null,
+        "frequency_packing": 105,
+        "phases": {
+          "frequency_force_pack": 0.00267966600949876,
+          "join": 0.000773874984588474,
+          "support_force_pack": 0.0011385409743525088,
+          "upper_role_three_cuts": 0.007439790992066264
+        },
+        "seconds": 0.012141459010308608,
+        "support_mip": null,
+        "support_packing": 105,
+        "upper": 105,
+        "upper_method": "role"
+      },
+      "2009-W25": {
+        "candidates": 1280,
+        "frequency_mip": null,
+        "frequency_packing": 115,
+        "phases": {
+          "frequency_force_pack": 0.0027797920047305524,
+          "join": 0.0009261670056730509,
+          "support_force_pack": 0.0011406669800635427,
+          "upper_role_three_cuts": 0.006301916990196332
+        },
+        "seconds": 0.011242750013479963,
+        "support_mip": null,
+        "support_packing": 115,
+        "upper": 115,
+        "upper_method": "role"
+      },
+      "2009-W26": {
+        "candidates": 990,
+        "frequency_mip": null,
+        "frequency_packing": 116,
+        "phases": {
+          "frequency_force_pack": 0.0022631250030826777,
+          "join": 0.0006770420004613698,
+          "support_force_pack": 0.0009913750109262764,
+          "upper_role_three_cuts": 0.005094332998851314
+        },
+        "seconds": 0.00910708398441784,
+        "support_mip": null,
+        "support_packing": 116,
+        "upper": 116,
+        "upper_method": "role"
+      },
+      "2009-W27": {
+        "candidates": 1097,
+        "frequency_mip": null,
+        "frequency_packing": 93,
+        "phases": {
+          "frequency_force_pack": 0.0023626659822184592,
+          "join": 0.0007559999939985573,
+          "support_force_pack": 0.0010625830036588013,
+          "upper_role_three_cuts": 0.006479584000771865
+        },
+        "seconds": 0.010733791976235807,
+        "support_mip": null,
+        "support_packing": 93,
+        "upper": 93,
+        "upper_method": "role"
+      },
+      "2009-W28": {
+        "candidates": 1360,
+        "frequency_mip": null,
+        "frequency_packing": 121,
+        "phases": {
+          "frequency_force_pack": 0.0029234169924166054,
+          "join": 0.0009497499850112945,
+          "support_force_pack": 0.001308042003074661,
+          "upper_role_three_cuts": 0.008218082977691665
+        },
+        "seconds": 0.013491374993463978,
+        "support_mip": null,
+        "support_packing": 121,
+        "upper": 121,
+        "upper_method": "role"
+      },
+      "2009-W29": {
+        "candidates": 1319,
+        "frequency_mip": null,
+        "frequency_packing": 119,
+        "phases": {
+          "frequency_force_pack": 0.0027990840026177466,
+          "join": 0.0008656670106574893,
+          "support_force_pack": 0.0012554170098155737,
+          "upper_role_three_cuts": 0.008235916990088299
+        },
+        "seconds": 0.013265249988762662,
+        "support_mip": null,
+        "support_packing": 119,
+        "upper": 119,
+        "upper_method": "role"
+      },
+      "2009-W30": {
+        "candidates": 1500,
+        "frequency_mip": null,
+        "frequency_packing": 121,
+        "phases": {
+          "frequency_force_pack": 0.003353666979819536,
+          "join": 0.0011011669994331896,
+          "support_force_pack": 0.0015314589836634696,
+          "upper_role_three_cuts": 0.009242375002941117
+        },
+        "seconds": 0.01534500002162531,
+        "support_mip": null,
+        "support_packing": 121,
+        "upper": 121,
+        "upper_method": "pivot"
+      },
+      "2009-W31": {
+        "candidates": 1491,
+        "frequency_mip": null,
+        "frequency_packing": 126,
+        "phases": {
+          "frequency_force_pack": 0.0032441249932162464,
+          "join": 0.0009721670066937804,
+          "support_force_pack": 0.0015407079772558063,
+          "upper_role_three_cuts": 0.008710207999683917
+        },
+        "seconds": 0.014575209002941847,
+        "support_mip": null,
+        "support_packing": 126,
+        "upper": 126,
+        "upper_method": "role"
+      },
+      "2009-W32": {
+        "candidates": 1461,
+        "frequency_mip": null,
+        "frequency_packing": 106,
+        "phases": {
+          "frequency_force_pack": 0.0034395000257063657,
+          "join": 0.0009274999902117997,
+          "support_force_pack": 0.0014681669999845326,
+          "upper_role_three_cuts": 0.007010999979684129
+        },
+        "seconds": 0.012964166991878301,
+        "support_mip": null,
+        "support_packing": 106,
+        "upper": 106,
+        "upper_method": "pivot"
+      },
+      "2009-W33": {
+        "candidates": 1135,
+        "frequency_mip": null,
+        "frequency_packing": 101,
+        "phases": {
+          "frequency_force_pack": 0.002486666984623298,
+          "join": 0.0007139999943319708,
+          "support_force_pack": 0.0010726249893195927,
+          "upper_role_three_cuts": 0.006908417009981349
+        },
+        "seconds": 0.01125858401064761,
+        "support_mip": null,
+        "support_packing": 101,
+        "upper": 101,
+        "upper_method": "pivot"
+      },
+      "2009-W34": {
+        "candidates": 1196,
+        "frequency_mip": null,
+        "frequency_packing": 131,
+        "phases": {
+          "frequency_force_pack": 0.00290045901783742,
+          "join": 0.0007779159932397306,
+          "support_force_pack": 0.0012745830172207206,
+          "upper_role_three_cuts": 0.007940791983855888
+        },
+        "seconds": 0.013021624996326864,
+        "support_mip": null,
+        "support_packing": 131,
+        "upper": 131,
+        "upper_method": "pivot"
+      },
+      "2009-W35": {
+        "candidates": 1181,
+        "frequency_mip": null,
+        "frequency_packing": 111,
+        "phases": {
+          "frequency_force_pack": 0.0030149160011205822,
+          "join": 0.0008077079837676138,
+          "support_force_pack": 0.0014263750053942204,
+          "upper_role_three_cuts": 0.007183707988588139
+        },
+        "seconds": 0.01255483299610205,
+        "support_mip": null,
+        "support_packing": 111,
+        "upper": 111,
+        "upper_method": "role"
+      },
+      "2009-W36": {
+        "candidates": 1246,
+        "frequency_mip": null,
+        "frequency_packing": 121,
+        "phases": {
+          "frequency_force_pack": 0.002807749988278374,
+          "join": 0.0010450410190969706,
+          "support_force_pack": 0.0013692920038010925,
+          "upper_role_three_cuts": 0.00852895897696726
+        },
+        "seconds": 0.013852958014467731,
+        "support_mip": null,
+        "support_packing": 121,
+        "upper": 121,
+        "upper_method": "role"
+      },
+      "2009-W37": {
+        "candidates": 1184,
+        "frequency_mip": null,
+        "frequency_packing": 117,
+        "phases": {
+          "frequency_force_pack": 0.002534583007218316,
+          "join": 0.0007831660041119903,
+          "support_force_pack": 0.0012041250010952353,
+          "upper_role_three_cuts": 0.006464667007094249
+        },
+        "seconds": 0.011074125010054559,
+        "support_mip": null,
+        "support_packing": 117,
+        "upper": 117,
+        "upper_method": "pivot"
+      },
+      "2009-W38": {
+        "candidates": 1540,
+        "frequency_mip": null,
+        "frequency_packing": 131,
+        "phases": {
+          "frequency_force_pack": 0.0033363330003339797,
+          "join": 0.0010543339885771275,
+          "support_force_pack": 0.0015439580020029098,
+          "upper_role_three_cuts": 0.009327290987130255
+        },
+        "seconds": 0.015400000003864989,
+        "support_mip": null,
+        "support_packing": 131,
+        "upper": 131,
+        "upper_method": "pivot"
+      },
+      "2009-W39": {
+        "candidates": 2236,
+        "frequency_mip": null,
+        "frequency_packing": 171,
+        "phases": {
+          "frequency_force_pack": 0.005093791987746954,
+          "join": 0.0015254589961841702,
+          "support_force_pack": 0.002258916007122025,
+          "upper_role_three_cuts": 0.012943874986376613
+        },
+        "seconds": 0.02200749999610707,
+        "support_mip": null,
+        "support_packing": 171,
+        "upper": 171,
+        "upper_method": "pivot"
+      },
+      "2009-W40": {
+        "candidates": 1708,
+        "frequency_mip": null,
+        "frequency_packing": 154,
+        "phases": {
+          "frequency_force_pack": 0.003782042011152953,
+          "join": 0.0011679579911287874,
+          "support_force_pack": 0.0017426250269636512,
+          "upper_role_three_cuts": 0.009173458005534485
+        },
+        "seconds": 0.015980124997440726,
+        "support_mip": null,
+        "support_packing": 154,
+        "upper": 154,
+        "upper_method": "pivot"
+      },
+      "2009-W41": {
+        "candidates": 1359,
+        "frequency_mip": null,
+        "frequency_packing": 158,
+        "phases": {
+          "frequency_force_pack": 0.003649332997156307,
+          "join": 0.0009445410105399787,
+          "support_force_pack": 0.005890959000680596,
+          "support_residual": 0.03564979101065546,
+          "upper_closure_lp": 0.005232791998423636,
+          "upper_role_three_cuts": 0.00917383297928609
+        },
+        "seconds": 0.06070091700530611,
+        "support_mip": null,
+        "support_packing": 157,
+        "upper": 158,
+        "upper_method": "pivot"
+      },
+      "2009-W42": {
+        "candidates": 1326,
+        "frequency_mip": null,
+        "frequency_packing": 135,
+        "phases": {
+          "frequency_force_pack": 0.0033885830198414624,
+          "join": 0.0012382499990053475,
+          "support_force_pack": 0.0014317500172182918,
+          "upper_role_three_cuts": 0.009311790985520929
+        },
+        "seconds": 0.015494625025894493,
+        "support_mip": null,
+        "support_packing": 135,
+        "upper": 135,
+        "upper_method": "role"
+      },
+      "2009-W43": {
+        "candidates": 1399,
+        "frequency_mip": null,
+        "frequency_packing": 151,
+        "phases": {
+          "frequency_force_pack": 0.0035869590064976364,
+          "join": 0.0011396670015528798,
+          "support_force_pack": 0.001702583977021277,
+          "upper_role_three_cuts": 0.010567958001047373
+        },
+        "seconds": 0.017171666986541823,
+        "support_mip": null,
+        "support_packing": 151,
+        "upper": 151,
+        "upper_method": "role"
+      },
+      "2009-W44": {
+        "candidates": 1804,
+        "frequency_mip": null,
+        "frequency_packing": 158,
+        "phases": {
+          "frequency_force_pack": 0.004784832999575883,
+          "join": 0.0014197500131558627,
+          "support_force_pack": 0.002132708003045991,
+          "upper_role_three_cuts": 0.012441500002751127
+        },
+        "seconds": 0.021031375013990328,
+        "support_mip": null,
+        "support_packing": 158,
+        "upper": 158,
+        "upper_method": "role"
+      },
+      "2009-W45": {
+        "candidates": 1834,
+        "frequency_mip": null,
+        "frequency_packing": 159,
+        "phases": {
+          "frequency_force_pack": 0.004644250002456829,
+          "join": 0.0014198750141076744,
+          "support_force_pack": 0.002027542010182515,
+          "upper_role_three_cuts": 0.012371415999950841
+        },
+        "seconds": 0.020642165996832773,
+        "support_mip": null,
+        "support_packing": 159,
+        "upper": 159,
+        "upper_method": "role"
+      },
+      "2009-W46": {
+        "candidates": 1528,
+        "frequency_mip": null,
+        "frequency_packing": 155,
+        "phases": {
+          "frequency_force_pack": 0.0039482080028392375,
+          "join": 0.0010150409943889827,
+          "support_force_pack": 0.001717416977044195,
+          "upper_role_three_cuts": 0.01096270899870433
+        },
+        "seconds": 0.017821833986090496,
+        "support_mip": null,
+        "support_packing": 155,
+        "upper": 155,
+        "upper_method": "role"
+      },
+      "2009-W47": {
+        "candidates": 1583,
+        "frequency_mip": null,
+        "frequency_packing": 158,
+        "phases": {
+          "frequency_force_pack": 0.003870417014695704,
+          "join": 0.0010844999924302101,
+          "support_force_pack": 0.0018167919770348817,
+          "upper_role_three_cuts": 0.010610083001665771
+        },
+        "seconds": 0.017538084008265287,
+        "support_mip": null,
+        "support_packing": 158,
+        "upper": 158,
+        "upper_method": "role"
+      },
+      "2009-W48": {
+        "candidates": 1736,
+        "frequency_mip": null,
+        "frequency_packing": 176,
+        "phases": {
+          "frequency_force_pack": 0.004183334007393569,
+          "join": 0.0012581249757204205,
+          "support_force_pack": 0.002074874995741993,
+          "upper_role_three_cuts": 0.058118041983107105
+        },
+        "seconds": 0.06582054198952392,
+        "support_mip": null,
+        "support_packing": 176,
+        "upper": 176,
+        "upper_method": "pivot"
+      },
+      "2009-W49": {
+        "candidates": 1863,
+        "frequency_mip": null,
+        "frequency_packing": 171,
+        "phases": {
+          "frequency_force_pack": 0.004681749996962026,
+          "join": 0.0014647089992649853,
+          "support_force_pack": 0.002399749995674938,
+          "upper_role_three_cuts": 0.012488040985772386
+        },
+        "seconds": 0.02122620801674202,
+        "support_mip": null,
+        "support_packing": 171,
+        "upper": 171,
+        "upper_method": "role"
+      },
+      "2009-W50": {
+        "candidates": 1767,
+        "frequency_mip": null,
+        "frequency_packing": 174,
+        "phases": {
+          "frequency_force_pack": 0.004585999995470047,
+          "join": 0.001262125006178394,
+          "support_force_pack": 0.002029124996624887,
+          "upper_role_three_cuts": 0.012500417011324316
+        },
+        "seconds": 0.02054937501088716,
+        "support_mip": null,
+        "support_packing": 174,
+        "upper": 174,
+        "upper_method": "pivot"
+      },
+      "2009-W51": {
+        "candidates": 1669,
+        "frequency_mip": null,
+        "frequency_packing": 153,
+        "phases": {
+          "frequency_force_pack": 0.00419670797418803,
+          "join": 0.0011687079968396574,
+          "support_force_pack": 0.002050042006885633,
+          "upper_role_three_cuts": 0.012048917007632554
+        },
+        "seconds": 0.019662000006064773,
+        "support_mip": null,
+        "support_packing": 153,
+        "upper": 153,
+        "upper_method": "pivot"
+      },
+      "2009-W52": {
+        "candidates": 1080,
+        "frequency_mip": null,
+        "frequency_packing": 117,
+        "phases": {
+          "frequency_force_pack": 0.002501375012798235,
+          "join": 0.0007642080017831177,
+          "support_force_pack": 0.001134374993853271,
+          "upper_role_three_cuts": 0.007347124977968633
+        },
+        "seconds": 0.011861082981340587,
+        "support_mip": null,
+        "support_packing": 117,
+        "upper": 117,
+        "upper_method": "role"
+      },
+      "2009-W53": {
+        "candidates": 1173,
+        "frequency_mip": null,
+        "frequency_packing": 116,
+        "phases": {
+          "frequency_force_pack": 0.0027803330158349127,
+          "join": 0.0007580420060548931,
+          "support_force_pack": 0.0013001250044908375,
+          "upper_role_three_cuts": 0.007535417011240497
+        },
+        "seconds": 0.01251949998550117,
+        "support_mip": null,
+        "support_packing": 116,
+        "upper": 116,
+        "upper_method": "pivot"
+      },
+      "2010-W01": {
+        "candidates": 2159,
+        "frequency_mip": null,
+        "frequency_packing": 187,
+        "phases": {
+          "frequency_force_pack": 0.005338207993190736,
+          "join": 0.001584000012371689,
+          "support_force_pack": 0.0023992919886950403,
+          "upper_role_three_cuts": 0.013760959001956508
+        },
+        "seconds": 0.023303624999243766,
+        "support_mip": null,
+        "support_packing": 187,
+        "upper": 187,
+        "upper_method": "pivot"
+      },
+      "2010-W02": {
+        "candidates": 2745,
+        "frequency_mip": null,
+        "frequency_packing": 204,
+        "phases": {
+          "frequency_force_pack": 0.0063957920065149665,
+          "join": 0.001948875025846064,
+          "support_force_pack": 0.010683624976081774,
+          "upper_role_three_cuts": 0.01756237502559088
+        },
+        "seconds": 0.036884959001326934,
+        "support_mip": null,
+        "support_packing": 204,
+        "upper": 204,
+        "upper_method": "pivot"
+      },
+      "2010-W03": {
+        "candidates": 2740,
+        "frequency_mip": null,
+        "frequency_packing": 208,
+        "phases": {
+          "frequency_force_pack": 0.006296667008427903,
+          "join": 0.0020554999937303364,
+          "support_force_pack": 0.0031432919786311686,
+          "upper_role_three_cuts": 0.016740833991207182
+        },
+        "seconds": 0.028465625015087426,
+        "support_mip": null,
+        "support_packing": 208,
+        "upper": 208,
+        "upper_method": "role"
+      },
+      "2010-W04": {
+        "candidates": 2110,
+        "frequency_mip": null,
+        "frequency_packing": 185,
+        "phases": {
+          "frequency_force_pack": 0.004836334002902731,
+          "join": 0.0014968329924158752,
+          "support_force_pack": 0.0023812089930288494,
+          "upper_role_three_cuts": 0.011462833994301036
+        },
+        "seconds": 0.020345875003840774,
+        "support_mip": null,
+        "support_packing": 185,
+        "upper": 185,
+        "upper_method": "role"
+      },
+      "2010-W05": {
+        "candidates": 2375,
+        "frequency_mip": null,
+        "frequency_packing": 220,
+        "phases": {
+          "frequency_force_pack": 0.005531540984520689,
+          "join": 0.0016220409888774157,
+          "support_force_pack": 0.0027034169761464,
+          "upper_role_three_cuts": 0.01597075001336634
+        },
+        "seconds": 0.026012707996414974,
+        "support_mip": null,
+        "support_packing": 220,
+        "upper": 220,
+        "upper_method": "pivot"
+      },
+      "2010-W06": {
+        "candidates": 1966,
+        "frequency_mip": null,
+        "frequency_packing": 209,
+        "phases": {
+          "frequency_force_pack": 0.004598209023242816,
+          "join": 0.0013119590003043413,
+          "support_force_pack": 0.002177457994548604,
+          "upper_role_three_cuts": 0.01270733299315907
+        },
+        "seconds": 0.02094387501711026,
+        "support_mip": null,
+        "support_packing": 209,
+        "upper": 209,
+        "upper_method": "pivot"
+      },
+      "2010-W07": {
+        "candidates": 2565,
+        "frequency_mip": null,
+        "frequency_packing": 207,
+        "phases": {
+          "frequency_force_pack": 0.006034667021594942,
+          "join": 0.0017190829967148602,
+          "support_force_pack": 0.0029470000008586794,
+          "upper_role_three_cuts": 0.0214810409815982
+        },
+        "seconds": 0.03238150000106543,
+        "support_mip": null,
+        "support_packing": 207,
+        "upper": 207,
+        "upper_method": "pivot"
+      },
+      "2010-W08": {
+        "candidates": 2467,
+        "frequency_mip": null,
+        "frequency_packing": 201,
+        "phases": {
+          "frequency_force_pack": 0.005484583001816645,
+          "join": 0.0016727500187698752,
+          "support_force_pack": 0.0026720829773694277,
+          "upper_role_three_cuts": 0.015087959007360041
+        },
+        "seconds": 0.025089125003432855,
+        "support_mip": null,
+        "support_packing": 201,
+        "upper": 201,
+        "upper_method": "role"
+      },
+      "2010-W09": {
+        "candidates": 2533,
+        "frequency_mip": null,
+        "frequency_packing": 216,
+        "phases": {
+          "frequency_force_pack": 0.006155625014798716,
+          "join": 0.0017787499818950891,
+          "support_force_pack": 0.0028404580079950392,
+          "upper_role_three_cuts": 0.01717824998195283
+        },
+        "seconds": 0.028213667013915256,
+        "support_mip": null,
+        "support_packing": 216,
+        "upper": 216,
+        "upper_method": "pivot"
+      },
+      "2010-W10": {
+        "candidates": 2789,
+        "frequency_mip": null,
+        "frequency_packing": 217,
+        "phases": {
+          "frequency_force_pack": 0.006449292006436735,
+          "join": 0.002041500003542751,
+          "support_force_pack": 0.003077583998674527,
+          "upper_role_three_cuts": 0.01748783400398679
+        },
+        "seconds": 0.029309874982573092,
+        "support_mip": null,
+        "support_packing": 217,
+        "upper": 217,
+        "upper_method": "pivot"
+      },
+      "2010-W11": {
+        "candidates": 2702,
+        "frequency_mip": null,
+        "frequency_packing": 221,
+        "phases": {
+          "frequency_force_pack": 0.006531292019644752,
+          "join": 0.0019005409849341959,
+          "support_force_pack": 0.0031727080058772117,
+          "upper_role_three_cuts": 0.016705459012882784
+        },
+        "seconds": 0.028543459018692374,
+        "support_mip": null,
+        "support_packing": 221,
+        "upper": 221,
+        "upper_method": "role"
+      },
+      "2010-W12": {
+        "candidates": 2677,
+        "frequency_mip": null,
+        "frequency_packing": 237,
+        "phases": {
+          "frequency_force_pack": 0.0066114589862991124,
+          "join": 0.0020517910015769303,
+          "support_force_pack": 0.003271291992859915,
+          "upper_role_three_cuts": 0.01944879099028185
+        },
+        "seconds": 0.03164408300654031,
+        "support_mip": null,
+        "support_packing": 237,
+        "upper": 237,
+        "upper_method": "pivot"
+      },
+      "2010-W13": {
+        "candidates": 2268,
+        "frequency_mip": null,
+        "frequency_packing": 201,
+        "phases": {
+          "frequency_force_pack": 0.005306334001943469,
+          "join": 0.001562541991006583,
+          "support_force_pack": 0.0025568339915480465,
+          "upper_role_three_cuts": 0.015006000001449138
+        },
+        "seconds": 0.024643417011247948,
+        "support_mip": null,
+        "support_packing": 201,
+        "upper": 201,
+        "upper_method": "pivot"
+      },
+      "2010-W14": {
+        "candidates": 2504,
+        "frequency_mip": null,
+        "frequency_packing": 228,
+        "phases": {
+          "frequency_force_pack": 0.006308208015980199,
+          "join": 0.0016903750074561685,
+          "support_force_pack": 0.0031521249911747873,
+          "upper_role_three_cuts": 0.020144290989264846
+        },
+        "seconds": 0.03153666699654423,
+        "support_mip": null,
+        "support_packing": 228,
+        "upper": 228,
+        "upper_method": "role"
+      },
+      "2010-W15": {
+        "candidates": 3002,
+        "frequency_mip": null,
+        "frequency_packing": 270,
+        "phases": {
+          "frequency_force_pack": 0.007279417011886835,
+          "join": 0.002050916984444484,
+          "support_force_pack": 0.003392458980670199,
+          "upper_role_three_cuts": 0.021557000000029802
+        },
+        "seconds": 0.03460741598973982,
+        "support_mip": null,
+        "support_packing": 270,
+        "upper": 270,
+        "upper_method": "pivot"
+      },
+      "2010-W16": {
+        "candidates": 2729,
+        "frequency_mip": null,
+        "frequency_packing": 267,
+        "phases": {
+          "frequency_force_pack": 0.006682582985376939,
+          "join": 0.00201254099374637,
+          "support_force_pack": 0.003136624989565462,
+          "upper_role_three_cuts": 0.021205541997915134
+        },
+        "seconds": 0.03331862500635907,
+        "support_mip": null,
+        "support_packing": 267,
+        "upper": 267,
+        "upper_method": "pivot"
+      },
+      "2010-W17": {
+        "candidates": 3493,
+        "frequency_mip": null,
+        "frequency_packing": 275,
+        "phases": {
+          "frequency_force_pack": 0.008410625014221296,
+          "join": 0.002449959021760151,
+          "support_force_pack": 0.003918125003110617,
+          "upper_role_three_cuts": 0.022422624984756112
+        },
+        "seconds": 0.03761029097950086,
+        "support_mip": null,
+        "support_packing": 275,
+        "upper": 275,
+        "upper_method": "pivot"
+      },
+      "2010-W18": {
+        "candidates": 3071,
+        "frequency_mip": null,
+        "frequency_packing": 246,
+        "phases": {
+          "frequency_force_pack": 0.007566750020487234,
+          "join": 0.002218708978034556,
+          "support_force_pack": 0.003861458011670038,
+          "upper_role_three_cuts": 0.023460500000510365
+        },
+        "seconds": 0.03747054099221714,
+        "support_mip": null,
+        "support_packing": 246,
+        "upper": 246,
+        "upper_method": "pivot"
+      },
+      "2010-W19": {
+        "candidates": 3381,
+        "frequency_mip": null,
+        "frequency_packing": 292,
+        "phases": {
+          "frequency_force_pack": 0.008365999994566664,
+          "join": 0.0025400409940630198,
+          "support_force_pack": 0.004446041013579816,
+          "upper_role_three_cuts": 0.025958583981264383
+        },
+        "seconds": 0.04165112500777468,
+        "support_mip": null,
+        "support_packing": 292,
+        "upper": 292,
+        "upper_method": "pivot"
+      },
+      "2010-W20": {
+        "candidates": 3396,
+        "frequency_mip": null,
+        "frequency_packing": 279,
+        "phases": {
+          "frequency_force_pack": 0.007902707991888747,
+          "join": 0.0025712919887155294,
+          "support_force_pack": 0.0037305000005289912,
+          "upper_role_three_cuts": 0.026229459006572142
+        },
+        "seconds": 0.04069916601292789,
+        "support_mip": null,
+        "support_packing": 279,
+        "upper": 279,
+        "upper_method": "pivot"
+      },
+      "2010-W21": {
+        "candidates": 4648,
+        "frequency_mip": null,
+        "frequency_packing": 295,
+        "phases": {
+          "frequency_force_pack": 0.01270812499569729,
+          "join": 0.003104166011326015,
+          "support_force_pack": 0.005671457998687401,
+          "upper_role_three_cuts": 0.07198370798141696
+        },
+        "seconds": 0.09390416700625792,
+        "support_mip": null,
+        "support_packing": 295,
+        "upper": 295,
+        "upper_method": "pivot"
+      },
+      "2010-W22": {
+        "candidates": 4150,
+        "frequency_mip": null,
+        "frequency_packing": 284,
+        "phases": {
+          "frequency_force_pack": 0.010901125002419576,
+          "join": 0.003154959005769342,
+          "support_force_pack": 0.005132582999067381,
+          "upper_role_three_cuts": 0.02783816700684838
+        },
+        "seconds": 0.04747262501041405,
+        "support_mip": null,
+        "support_packing": 284,
+        "upper": 284,
+        "upper_method": "pivot"
+      },
+      "2010-W23": {
+        "candidates": 4317,
+        "frequency_mip": null,
+        "frequency_packing": 319,
+        "phases": {
+          "frequency_force_pack": 0.012893250008346513,
+          "join": 0.0036707920080516487,
+          "support_force_pack": 0.0052020419971086085,
+          "upper_role_three_cuts": 0.03418195800622925
+        },
+        "seconds": 0.05639454201445915,
+        "support_mip": null,
+        "support_packing": 319,
+        "upper": 319,
+        "upper_method": "pivot"
+      },
+      "2010-W24": {
+        "candidates": 3920,
+        "frequency_mip": null,
+        "frequency_packing": 307,
+        "phases": {
+          "frequency_force_pack": 0.00969683300354518,
+          "join": 0.0030583750049117953,
+          "support_force_pack": 0.004430291999597102,
+          "upper_role_three_cuts": 0.028984167001908645
+        },
+        "seconds": 0.046540541981812567,
+        "support_mip": null,
+        "support_packing": 307,
+        "upper": 307,
+        "upper_method": "pivot"
+      },
+      "2010-W25": {
+        "candidates": 4357,
+        "frequency_mip": null,
+        "frequency_packing": 321,
+        "phases": {
+          "frequency_force_pack": 0.01056866699946113,
+          "join": 0.0031777919793967158,
+          "support_force_pack": 0.004904041008558124,
+          "upper_role_three_cuts": 0.02826241700677201
+        },
+        "seconds": 0.047405292018083856,
+        "support_mip": null,
+        "support_packing": 321,
+        "upper": 321,
+        "upper_method": "pivot"
+      },
+      "2010-W26": {
+        "candidates": 4755,
+        "frequency_mip": null,
+        "frequency_packing": 341,
+        "phases": {
+          "frequency_force_pack": 0.011849582981085405,
+          "join": 0.0033617500157561153,
+          "support_force_pack": 0.0054644579940941185,
+          "upper_role_three_cuts": 0.03378925001015887
+        },
+        "seconds": 0.05503316698013805,
+        "support_mip": null,
+        "support_packing": 341,
+        "upper": 341,
+        "upper_method": "pivot"
+      },
+      "2010-W27": {
+        "candidates": 5089,
+        "frequency_mip": null,
+        "frequency_packing": 340,
+        "phases": {
+          "frequency_force_pack": 0.012283584015676752,
+          "join": 0.004198750015348196,
+          "support_force_pack": 0.005786416993942112,
+          "upper_role_three_cuts": 0.03635204100282863
+        },
+        "seconds": 0.059058208018541336,
+        "support_mip": null,
+        "support_packing": 340,
+        "upper": 340,
+        "upper_method": "pivot"
+      },
+      "2010-W28": {
+        "candidates": 5510,
+        "frequency_mip": null,
+        "frequency_packing": 370,
+        "phases": {
+          "frequency_force_pack": 0.013116249989252537,
+          "join": 0.004136083007324487,
+          "support_force_pack": 0.005937000008998439,
+          "upper_role_three_cuts": 0.041170791984768584
+        },
+        "seconds": 0.06485829100711271,
+        "support_mip": null,
+        "support_packing": 370,
+        "upper": 370,
+        "upper_method": "role"
+      },
+      "2010-W29": {
+        "candidates": 5464,
+        "frequency_mip": null,
+        "frequency_packing": 378,
+        "phases": {
+          "frequency_force_pack": 0.0487759170064237,
+          "join": 0.003922042000340298,
+          "support_force_pack": 0.04274254199117422,
+          "upper_role_three_cuts": 0.03801804198883474
+        },
+        "seconds": 0.13400545899639837,
+        "support_mip": null,
+        "support_packing": 378,
+        "upper": 378,
+        "upper_method": "pivot"
+      },
+      "2010-W30": {
+        "candidates": 6044,
+        "frequency_mip": null,
+        "frequency_packing": 392,
+        "phases": {
+          "frequency_force_pack": 0.06514241598779336,
+          "join": 0.004689249995863065,
+          "support_force_pack": 0.10097341699292883,
+          "upper_role_three_cuts": 0.04322987500927411
+        },
+        "seconds": 0.2146442079974804,
+        "support_mip": null,
+        "support_packing": 392,
+        "upper": 392,
+        "upper_method": "pivot"
+      },
+      "2010-W31": {
+        "candidates": 6566,
+        "frequency_mip": null,
+        "frequency_packing": 421,
+        "phases": {
+          "frequency_force_pack": 0.016208249988267198,
+          "join": 0.004878666019067168,
+          "support_force_pack": 0.007359458977589384,
+          "upper_role_three_cuts": 0.0446880420204252
+        },
+        "seconds": 0.07379212501109578,
+        "support_mip": null,
+        "support_packing": 421,
+        "upper": 421,
+        "upper_method": "pivot"
+      },
+      "2010-W32": {
+        "candidates": 7208,
+        "frequency_mip": null,
+        "frequency_packing": 440,
+        "phases": {
+          "frequency_force_pack": 0.01738033301080577,
+          "join": 0.0052755000069737434,
+          "support_force_pack": 0.008124834013869986,
+          "upper_role_three_cuts": 0.04596987500553951
+        },
+        "seconds": 0.07736470899544656,
+        "support_mip": null,
+        "support_packing": 440,
+        "upper": 440,
+        "upper_method": "pivot"
+      },
+      "2010-W33": {
+        "candidates": 7575,
+        "frequency_mip": null,
+        "frequency_packing": 478,
+        "phases": {
+          "frequency_force_pack": 0.020745959016494453,
+          "join": 0.005437666026409715,
+          "support_force_pack": 0.009038458985742182,
+          "upper_role_three_cuts": 0.05226341699017212
+        },
+        "seconds": 0.08824554199236445,
+        "support_mip": null,
+        "support_packing": 478,
+        "upper": 478,
+        "upper_method": "pivot"
+      },
+      "2010-W34": {
+        "candidates": 8764,
+        "frequency_mip": null,
+        "frequency_packing": 507,
+        "phases": {
+          "frequency_force_pack": 0.029346916009671986,
+          "join": 0.006882541027152911,
+          "support_force_pack": 0.01050524998572655,
+          "upper_role_three_cuts": 0.0707094999961555
+        },
+        "seconds": 0.11895791700226255,
+        "support_mip": null,
+        "support_packing": 507,
+        "upper": 507,
+        "upper_method": "pivot"
+      },
+      "2010-W35": {
+        "candidates": 8142,
+        "frequency_mip": null,
+        "frequency_packing": 521,
+        "phases": {
+          "frequency_force_pack": 0.02395995901315473,
+          "join": 0.01099050001357682,
+          "support_force_pack": 0.010403499996755272,
+          "upper_role_three_cuts": 0.07817550000618212
+        },
+        "seconds": 0.12460774998180568,
+        "support_mip": null,
+        "support_packing": 521,
+        "upper": 521,
+        "upper_method": "pivot"
+      },
+      "2010-W36": {
+        "candidates": 10491,
+        "frequency_mip": null,
+        "frequency_packing": 587,
+        "phases": {
+          "frequency_force_pack": 0.028646624996326864,
+          "join": 0.00861550000263378,
+          "support_force_pack": 0.012720833998173475,
+          "upper_role_three_cuts": 0.12926350001362152
+        },
+        "seconds": 0.18019262500456534,
+        "support_mip": null,
+        "support_packing": 587,
+        "upper": 587,
+        "upper_method": "pivot"
+      },
+      "2010-W37": {
+        "candidates": 12173,
+        "frequency_mip": null,
+        "frequency_packing": 636,
+        "phases": {
+          "frequency_force_pack": 0.034096832998329774,
+          "join": 0.009913249989040196,
+          "support_force_pack": 0.01408629200886935,
+          "upper_role_three_cuts": 0.09238795802230015
+        },
+        "seconds": 0.1514450419927016,
+        "support_mip": null,
+        "support_packing": 636,
+        "upper": 636,
+        "upper_method": "pivot"
+      },
+      "2010-W38": {
+        "candidates": 13883,
+        "frequency_mip": null,
+        "frequency_packing": 658,
+        "phases": {
+          "frequency_force_pack": 0.04654441602178849,
+          "join": 0.011842750012874603,
+          "support_force_pack": 0.023821709008188918,
+          "upper_role_three_cuts": 0.10357108397874981
+        },
+        "seconds": 0.18716716600465588,
+        "support_mip": null,
+        "support_packing": 658,
+        "upper": 658,
+        "upper_method": "pivot"
+      },
+      "2010-W39": {
+        "candidates": 18236,
+        "frequency_mip": null,
+        "frequency_packing": 754,
+        "phases": {
+          "frequency_force_pack": 0.26785616599954665,
+          "join": 0.016140708001330495,
+          "support_force_pack": 0.17547820901381783,
+          "upper_role_three_cuts": 0.16952304099686444
+        },
+        "seconds": 0.6308891660009976,
+        "support_mip": null,
+        "support_packing": 754,
+        "upper": 754,
+        "upper_method": "pivot"
+      },
+      "2010-W40": {
+        "candidates": 18351,
+        "frequency_mip": null,
+        "frequency_packing": 800,
+        "phases": {
+          "frequency_force_pack": 0.06349008399411105,
+          "join": 0.016901708993827924,
+          "support_force_pack": 0.024157000007107854,
+          "upper_role_three_cuts": 0.17327550001209602
+        },
+        "seconds": 0.2797821670246776,
+        "support_mip": null,
+        "support_packing": 800,
+        "upper": 800,
+        "upper_method": "pivot"
+      },
+      "2010-W41": {
+        "candidates": 20780,
+        "frequency_mip": null,
+        "frequency_packing": 878,
+        "phases": {
+          "frequency_force_pack": 0.0787257909832988,
+          "join": 0.019635167001979426,
+          "support_force_pack": 0.028971916995942593,
+          "upper_role_three_cuts": 0.19967920798808336
+        },
+        "seconds": 0.3294858330045827,
+        "support_mip": null,
+        "support_packing": 878,
+        "upper": 878,
+        "upper_method": "pivot"
+      },
+      "2010-W42": {
+        "candidates": 25519,
+        "frequency_mip": null,
+        "frequency_packing": 898,
+        "phases": {
+          "frequency_force_pack": 0.09600012502050959,
+          "join": 0.024412083002971485,
+          "support_force_pack": 0.034755708009470254,
+          "upper_role_three_cuts": 0.2854991659987718
+        },
+        "seconds": 0.4434172920009587,
+        "support_mip": null,
+        "support_packing": 898,
+        "upper": 898,
+        "upper_method": "pivot"
+      },
+      "2010-W43": {
+        "candidates": 29313,
+        "frequency_mip": null,
+        "frequency_packing": 919,
+        "phases": {
+          "frequency_force_pack": 0.2647653339954559,
+          "join": 0.028481916000600904,
+          "support_force_pack": 0.18599266701494344,
+          "upper_role_three_cuts": 0.3045144589850679
+        },
+        "seconds": 0.7866682920139283,
+        "support_mip": null,
+        "support_packing": 919,
+        "upper": 919,
+        "upper_method": "pivot"
+      },
+      "2010-W44": {
+        "candidates": 34753,
+        "frequency_mip": null,
+        "frequency_packing": 941,
+        "phases": {
+          "frequency_force_pack": 0.3967249169945717,
+          "join": 0.03252000000793487,
+          "support_force_pack": 0.29320837499108166,
+          "upper_role_three_cuts": 0.3642495000094641
+        },
+        "seconds": 1.0900517079862766,
+        "support_mip": null,
+        "support_packing": 941,
+        "upper": 941,
+        "upper_method": "pivot"
+      },
+      "2010-W45": {
+        "candidates": 9655,
+        "frequency_mip": null,
+        "frequency_packing": 600,
+        "phases": {
+          "frequency_force_pack": 0.02501412498531863,
+          "join": 0.007739834021776915,
+          "support_force_pack": 0.011007082997821271,
+          "upper_role_three_cuts": 0.07404350000433624
+        },
+        "seconds": 0.11858262500027195,
+        "support_mip": null,
+        "support_packing": 600,
+        "upper": 600,
+        "upper_method": "pivot"
+      }
+    },
+    "lastfm": {
+      "1956-W22": {
+        "candidates": 1,
+        "frequency_mip": null,
+        "frequency_packing": 1,
+        "phases": {
+          "frequency_force_pack": 2.083301660604775e-05,
+          "join": 7.709022611379623e-06,
+          "support_force_pack": 0.0019207079894840717,
+          "upper_role_three_cuts": 0.0010268340120092034
+        },
+        "seconds": 0.003374416002770886,
+        "support_mip": null,
+        "support_packing": 1,
+        "upper": 1,
+        "upper_method": "role"
+      },
+      "1956-W35": {
+        "candidates": 2,
+        "frequency_mip": null,
+        "frequency_packing": 1,
+        "phases": {
+          "frequency_force_pack": 1.129199517890811e-05,
+          "join": 6.916990969330072e-06,
+          "support_force_pack": 8.958973921835423e-06,
+          "upper_role_three_cuts": 4.237500252202153e-05
+        },
+        "seconds": 7.525002001784742e-05,
+        "support_mip": null,
+        "support_packing": 1,
+        "upper": 1,
+        "upper_method": "role"
+      },
+      "1957-W09": {
+        "candidates": 1,
+        "frequency_mip": null,
+        "frequency_packing": 1,
+        "phases": {
+          "frequency_force_pack": 6.332993507385254e-06,
+          "join": 3.541994374245405e-06,
+          "support_force_pack": 4.999979864805937e-06,
+          "upper_role_three_cuts": 3.2459007343277335e-05
+        },
+        "seconds": 5.137501284480095e-05,
+        "support_mip": null,
+        "support_packing": 1,
+        "upper": 1,
+        "upper_method": "role"
+      },
+      "1979-W18": {
+        "candidates": 1,
+        "frequency_mip": null,
+        "frequency_packing": 1,
+        "phases": {
+          "frequency_force_pack": 1.208402682095766e-05,
+          "join": 2.1659943740814924e-06,
+          "support_force_pack": 3.6249984987080097e-06,
+          "upper_role_three_cuts": 1.9708008039742708e-05
+        },
+        "seconds": 4.0624989196658134e-05,
+        "support_mip": null,
+        "support_packing": 1,
+        "upper": 1,
+        "upper_method": "role"
+      },
+      "2005-W30": {
+        "candidates": 945,
+        "frequency_mip": null,
+        "frequency_packing": 11,
+        "phases": {
+          "frequency_force_pack": 0.0018000410054810345,
+          "join": 0.0005874159978702664,
+          "support_force_pack": 0.0007982499955687672,
+          "upper_role_three_cuts": 0.002860499982489273
+        },
+        "seconds": 0.006117707991506904,
+        "support_mip": null,
+        "support_packing": 11,
+        "upper": 11,
+        "upper_method": "role"
+      },
+      "2005-W35": {
+        "candidates": 150,
+        "frequency_mip": null,
+        "frequency_packing": 13,
+        "phases": {
+          "frequency_force_pack": 0.00030770900775678456,
+          "join": 0.00010945802205242217,
+          "support_force_pack": 0.00015074998373165727,
+          "upper_role_three_cuts": 0.0006829169869888574
+        },
+        "seconds": 0.0012656670005526394,
+        "support_mip": null,
+        "support_packing": 13,
+        "upper": 13,
+        "upper_method": "role"
+      },
+      "2005-W39": {
+        "candidates": 366,
+        "frequency_mip": null,
+        "frequency_packing": 8,
+        "phases": {
+          "frequency_force_pack": 0.0007480419881176203,
+          "join": 0.00019983301172032952,
+          "support_force_pack": 0.00033666699891909957,
+          "upper_role_three_cuts": 0.0012772089976351708
+        },
+        "seconds": 0.0025914170255418867,
+        "support_mip": null,
+        "support_packing": 8,
+        "upper": 8,
+        "upper_method": "role"
+      },
+      "2005-W44": {
+        "candidates": 684,
+        "frequency_mip": null,
+        "frequency_packing": 5,
+        "phases": {
+          "frequency_force_pack": 0.0012373329955153167,
+          "join": 0.00035562500124797225,
+          "support_force_pack": 0.0005549170018639416,
+          "upper_role_three_cuts": 0.0013181660033296794
+        },
+        "seconds": 0.0035227499902248383,
+        "support_mip": null,
+        "support_packing": 5,
+        "upper": 5,
+        "upper_method": "role"
+      },
+      "2005-W48": {
+        "candidates": 350,
+        "frequency_mip": null,
+        "frequency_packing": 20,
+        "phases": {
+          "frequency_force_pack": 0.0007071669970173389,
+          "join": 0.0002383749815635383,
+          "support_force_pack": 0.00032350001856684685,
+          "upper_role_three_cuts": 0.001428207993740216
+        },
+        "seconds": 0.0027217910101171583,
+        "support_mip": null,
+        "support_packing": 20,
+        "upper": 20,
+        "upper_method": "role"
+      },
+      "2005-W52": {
+        "candidates": 265,
+        "frequency_mip": null,
+        "frequency_packing": 9,
+        "phases": {
+          "frequency_force_pack": 0.0005031249893363565,
+          "join": 0.00014979098341427743,
+          "support_force_pack": 0.00026316699222661555,
+          "upper_role_three_cuts": 0.0011287500092294067
+        },
+        "seconds": 0.002064125001197681,
+        "support_mip": null,
+        "support_packing": 9,
+        "upper": 9,
+        "upper_method": "role"
+      },
+      "2006-W05": {
+        "candidates": 540,
+        "frequency_mip": null,
+        "frequency_packing": 17,
+        "phases": {
+          "frequency_force_pack": 0.0010501659999135882,
+          "join": 0.0003200839855708182,
+          "support_force_pack": 0.00048812502063810825,
+          "upper_role_three_cuts": 0.0019221669936086982
+        },
+        "seconds": 0.003817250020802021,
+        "support_mip": null,
+        "support_packing": 17,
+        "upper": 17,
+        "upper_method": "role"
+      },
+      "2006-W09": {
+        "candidates": 418,
+        "frequency_mip": null,
+        "frequency_packing": 23,
+        "phases": {
+          "frequency_force_pack": 0.0008218750008381903,
+          "join": 0.0002647920046001673,
+          "support_force_pack": 0.0003702090180013329,
+          "upper_role_three_cuts": 0.0015129170205909759
+        },
+        "seconds": 0.0029978750098962337,
+        "support_mip": null,
+        "support_packing": 23,
+        "upper": 23,
+        "upper_method": "role"
+      },
+      "2006-W13": {
+        "candidates": 439,
+        "frequency_mip": null,
+        "frequency_packing": 25,
+        "phases": {
+          "frequency_force_pack": 0.0009684589749667794,
+          "join": 0.000279416999546811,
+          "support_force_pack": 0.00039000000106170774,
+          "upper_role_three_cuts": 0.0018598749884404242
+        },
+        "seconds": 0.003532957984134555,
+        "support_mip": null,
+        "support_packing": 25,
+        "upper": 25,
+        "upper_method": "role"
+      },
+      "2006-W17": {
+        "candidates": 1016,
+        "frequency_mip": null,
+        "frequency_packing": 19,
+        "phases": {
+          "frequency_force_pack": 0.0019752089865505695,
+          "join": 0.0006352920026984066,
+          "support_force_pack": 0.0008584169845562428,
+          "upper_role_three_cuts": 0.003556333016604185
+        },
+        "seconds": 0.007098415982909501,
+        "support_mip": null,
+        "support_packing": 19,
+        "upper": 19,
+        "upper_method": "pivot"
+      },
+      "2006-W22": {
+        "candidates": 330,
+        "frequency_mip": null,
+        "frequency_packing": 27,
+        "phases": {
+          "frequency_force_pack": 0.0007027079991530627,
+          "join": 0.00020766598754562438,
+          "support_force_pack": 0.00032679198193363845,
+          "upper_role_three_cuts": 0.0018048750062007457
+        },
+        "seconds": 0.003070125007070601,
+        "support_mip": null,
+        "support_packing": 27,
+        "upper": 27,
+        "upper_method": "role"
+      },
+      "2006-W26": {
+        "candidates": 729,
+        "frequency_mip": null,
+        "frequency_packing": 36,
+        "phases": {
+          "frequency_force_pack": 0.0015623749932274222,
+          "join": 0.00043879199074581265,
+          "support_force_pack": 0.0006685000262223184,
+          "upper_role_three_cuts": 0.003228624991606921
+        },
+        "seconds": 0.005952041014097631,
+        "support_mip": null,
+        "support_packing": 36,
+        "upper": 36,
+        "upper_method": "role"
+      },
+      "2006-W31": {
+        "candidates": 1141,
+        "frequency_mip": null,
+        "frequency_packing": 46,
+        "phases": {
+          "frequency_force_pack": 0.04341241699876264,
+          "join": 0.0007092080195434391,
+          "support_force_pack": 0.0010612500191200525,
+          "upper_role_three_cuts": 0.004410416004247963
+        },
+        "seconds": 0.049680625001201406,
+        "support_mip": null,
+        "support_packing": 46,
+        "upper": 46,
+        "upper_method": "pivot"
+      },
+      "2006-W35": {
+        "candidates": 766,
+        "frequency_mip": null,
+        "frequency_packing": 53,
+        "phases": {
+          "frequency_force_pack": 0.0016755840042605996,
+          "join": 0.0004827079828828573,
+          "support_force_pack": 0.0006968749803490937,
+          "upper_role_three_cuts": 0.003650625003501773
+        },
+        "seconds": 0.006576666986802593,
+        "support_mip": null,
+        "support_packing": 53,
+        "upper": 53,
+        "upper_method": "pivot"
+      },
+      "2006-W39": {
+        "candidates": 969,
+        "frequency_mip": null,
+        "frequency_packing": 60,
+        "phases": {
+          "frequency_force_pack": 0.002084999985527247,
+          "join": 0.0006517909932881594,
+          "support_force_pack": 0.0008712080016266555,
+          "upper_role_three_cuts": 0.004683707986259833
+        },
+        "seconds": 0.008367209025891498,
+        "support_mip": null,
+        "support_packing": 60,
+        "upper": 60,
+        "upper_method": "role"
+      },
+      "2006-W44": {
+        "candidates": 2008,
+        "frequency_mip": null,
+        "frequency_packing": 68,
+        "phases": {
+          "frequency_force_pack": 0.004221874987706542,
+          "join": 0.0013779580185655504,
+          "support_force_pack": 0.0017740420007612556,
+          "upper_role_three_cuts": 0.007420999987516552
+        },
+        "seconds": 0.014911291975295171,
+        "support_mip": null,
+        "support_packing": 68,
+        "upper": 68,
+        "upper_method": "role"
+      },
+      "2006-W48": {
+        "candidates": 1432,
+        "frequency_mip": null,
+        "frequency_packing": 74,
+        "phases": {
+          "frequency_force_pack": 0.002996082999743521,
+          "join": 0.0009423750161658973,
+          "support_force_pack": 0.0012992919946555048,
+          "upper_role_three_cuts": 0.00728575000539422
+        },
+        "seconds": 0.012620374996913597,
+        "support_mip": null,
+        "support_packing": 74,
+        "upper": 74,
+        "upper_method": "pivot"
+      },
+      "2006-W52": {
+        "candidates": 1244,
+        "frequency_mip": null,
+        "frequency_packing": 83,
+        "phases": {
+          "frequency_force_pack": 0.0027369589952286333,
+          "join": 0.0008066250011324883,
+          "support_force_pack": 0.001127124996855855,
+          "upper_role_three_cuts": 0.0072539579996373504
+        },
+        "seconds": 0.012021916976664215,
+        "support_mip": null,
+        "support_packing": 83,
+        "upper": 83,
+        "upper_method": "pivot"
+      },
+      "2007-W05": {
+        "candidates": 1210,
+        "frequency_mip": null,
+        "frequency_packing": 69,
+        "phases": {
+          "frequency_force_pack": 0.002569625008618459,
+          "join": 0.0008056670194491744,
+          "support_force_pack": 0.001069249992724508,
+          "upper_role_three_cuts": 0.0061818750109523535
+        },
+        "seconds": 0.010708333022193983,
+        "support_mip": null,
+        "support_packing": 69,
+        "upper": 69,
+        "upper_method": "pivot"
+      },
+      "2007-W09": {
+        "candidates": 1321,
+        "frequency_mip": null,
+        "frequency_packing": 90,
+        "phases": {
+          "frequency_force_pack": 0.0030241250060498714,
+          "join": 0.000909624999621883,
+          "support_force_pack": 0.0012692919990513474,
+          "upper_role_three_cuts": 0.00644404100603424
+        },
+        "seconds": 0.011738708999473602,
+        "support_mip": null,
+        "support_packing": 90,
+        "upper": 90,
+        "upper_method": "role"
+      },
+      "2007-W13": {
+        "candidates": 1258,
+        "frequency_mip": null,
+        "frequency_packing": 79,
+        "phases": {
+          "frequency_force_pack": 0.002665417006937787,
+          "join": 0.000799166999058798,
+          "support_force_pack": 0.0011191670200787485,
+          "upper_role_three_cuts": 0.006340332998661324
+        },
+        "seconds": 0.011007833003532141,
+        "support_mip": null,
+        "support_packing": 79,
+        "upper": 79,
+        "upper_method": "role"
+      },
+      "2007-W18": {
+        "candidates": 885,
+        "frequency_mip": null,
+        "frequency_packing": 96,
+        "phases": {
+          "frequency_force_pack": 0.002020165993599221,
+          "join": 0.0006210830179043114,
+          "support_force_pack": 0.0008846669807098806,
+          "upper_role_three_cuts": 0.0069184169988147914
+        },
+        "seconds": 0.010523208999074996,
+        "support_mip": null,
+        "support_packing": 96,
+        "upper": 96,
+        "upper_method": "pivot"
+      },
+      "2007-W22": {
+        "candidates": 1478,
+        "frequency_mip": null,
+        "frequency_packing": 94,
+        "phases": {
+          "frequency_force_pack": 0.0033421670086681843,
+          "join": 0.001061999995727092,
+          "support_force_pack": 0.0013381660101003945,
+          "upper_role_three_cuts": 0.00786375001189299
+        },
+        "seconds": 0.013737583009060472,
+        "support_mip": null,
+        "support_packing": 94,
+        "upper": 94,
+        "upper_method": "pivot"
+      },
+      "2007-W26": {
+        "candidates": 2229,
+        "frequency_mip": null,
+        "frequency_packing": 107,
+        "phases": {
+          "frequency_force_pack": 0.0053453750151675195,
+          "join": 0.0015411660133395344,
+          "support_force_pack": 0.0022157079947646707,
+          "upper_role_three_cuts": 0.011891583009855822
+        },
+        "seconds": 0.021194958011619747,
+        "support_mip": null,
+        "support_packing": 107,
+        "upper": 107,
+        "upper_method": "pivot"
+      },
+      "2007-W31": {
+        "candidates": 1723,
+        "frequency_mip": {
+          "dual": 107.0,
+          "status": "Optimal",
+          "value": 107.0
+        },
+        "frequency_packing": 107,
+        "phases": {
+          "frequency_force_pack": 0.03501987500931136,
+          "join": 0.0013344160106498748,
+          "support_force_pack": 0.03162433297256939,
+          "upper_role_three_cuts": 0.011716874985722825
+        },
+        "seconds": 0.07988237499375828,
+        "support_mip": {
+          "dual": 107.0,
+          "status": "Optimal",
+          "value": 107.0
+        },
+        "support_packing": 107,
+        "upper": 107,
+        "upper_method": "pivot"
+      },
+      "2007-W35": {
+        "candidates": 1705,
+        "frequency_mip": null,
+        "frequency_packing": 97,
+        "phases": {
+          "frequency_force_pack": 0.004329792020143941,
+          "join": 0.001474250020692125,
+          "support_force_pack": 0.0018348339945077896,
+          "upper_role_three_cuts": 0.009274832991650328
+        },
+        "seconds": 0.017092207999667153,
+        "support_mip": null,
+        "support_packing": 97,
+        "upper": 97,
+        "upper_method": "pivot"
+      },
+      "2007-W39": {
+        "candidates": 2515,
+        "frequency_mip": {
+          "dual": 108.0,
+          "status": "Optimal",
+          "value": 108.0
+        },
+        "frequency_packing": 108,
+        "phases": {
+          "frequency_force_pack": 0.05947083400678821,
+          "join": 0.001936749991727993,
+          "support_force_pack": 0.041461416985839605,
+          "upper_role_three_cuts": 0.015413083019666374
+        },
+        "seconds": 0.11853212499408983,
+        "support_mip": {
+          "dual": 108.0,
+          "status": "Optimal",
+          "value": 108.0
+        },
+        "support_packing": 108,
+        "upper": 108,
+        "upper_method": "pivot"
+      },
+      "2007-W44": {
+        "candidates": 3040,
+        "frequency_mip": null,
+        "frequency_packing": 123,
+        "phases": {
+          "frequency_force_pack": 0.0073726669943425804,
+          "join": 0.00226266699610278,
+          "support_force_pack": 0.0027227079845033586,
+          "upper_role_three_cuts": 0.017818416003137827
+        },
+        "seconds": 0.030427958990912884,
+        "support_mip": null,
+        "support_packing": 123,
+        "upper": 123,
+        "upper_method": "pivot"
+      },
+      "2007-W48": {
+        "candidates": 2723,
+        "frequency_mip": null,
+        "frequency_packing": 133,
+        "phases": {
+          "frequency_force_pack": 0.0065094580058939755,
+          "join": 0.00203687502653338,
+          "support_force_pack": 0.002799374982714653,
+          "upper_role_three_cuts": 0.016556916991248727
+        },
+        "seconds": 0.028153417020803317,
+        "support_mip": null,
+        "support_packing": 133,
+        "upper": 133,
+        "upper_method": "pivot"
+      },
+      "2008-W01": {
+        "candidates": 2478,
+        "frequency_mip": null,
+        "frequency_packing": 142,
+        "phases": {
+          "frequency_force_pack": 0.0061619579792022705,
+          "join": 0.0017412499873898923,
+          "support_force_pack": 0.002619334001792595,
+          "upper_role_three_cuts": 0.014550249994499609
+        },
+        "seconds": 0.025299874978372827,
+        "support_mip": null,
+        "support_packing": 142,
+        "upper": 142,
+        "upper_method": "pivot"
+      },
+      "2008-W05": {
+        "candidates": 2227,
+        "frequency_mip": {
+          "dual": 155.0,
+          "status": "Optimal",
+          "value": 155.0
+        },
+        "frequency_packing": 155,
+        "phases": {
+          "frequency_force_pack": 0.047067708015674725,
+          "join": 0.0017787080141715705,
+          "support_force_pack": 0.04265566699905321,
+          "upper_role_three_cuts": 0.014958915999159217
+        },
+        "seconds": 0.10666445799870417,
+        "support_mip": {
+          "dual": 155.0,
+          "status": "Optimal",
+          "value": 155.0
+        },
+        "support_packing": 155,
+        "upper": 155,
+        "upper_method": "pivot"
+      },
+      "2008-W09": {
+        "candidates": 3692,
+        "frequency_mip": null,
+        "frequency_packing": 180,
+        "phases": {
+          "frequency_force_pack": 0.009814207995077595,
+          "join": 0.002926165994722396,
+          "support_force_pack": 0.00380641600349918,
+          "upper_role_three_cuts": 0.024777207989245653
+        },
+        "seconds": 0.04161291700438596,
+        "support_mip": null,
+        "support_packing": 180,
+        "upper": 180,
+        "upper_method": "pivot"
+      },
+      "2008-W14": {
+        "candidates": 3104,
+        "frequency_mip": {
+          "dual": 173.0,
+          "status": "Optimal",
+          "value": 173.0
+        },
+        "frequency_packing": 173,
+        "phases": {
+          "frequency_force_pack": 0.058984292001696303,
+          "join": 0.002673999988473952,
+          "support_force_pack": 0.0639239999873098,
+          "support_residual": 0.10282162498333491,
+          "upper_closure_lp": 0.01181162500870414,
+          "upper_role_three_cuts": 0.022884917008923367
+        },
+        "seconds": 0.26337429200066254,
+        "support_mip": {
+          "dual": 172.0,
+          "status": "Optimal",
+          "value": 172.0
+        },
+        "support_packing": 172,
+        "upper": 173,
+        "upper_method": "pivot"
+      },
+      "2008-W18": {
+        "candidates": 3897,
+        "frequency_mip": null,
+        "frequency_packing": 199,
+        "phases": {
+          "frequency_force_pack": 0.031654292019084096,
+          "join": 0.0027515830006450415,
+          "support_force_pack": 0.024387167009990662,
+          "upper_role_three_cuts": 0.022842667007353157
+        },
+        "seconds": 0.08204924999154173,
+        "support_mip": null,
+        "support_packing": 199,
+        "upper": 199,
+        "upper_method": "pivot"
+      },
+      "2008-W22": {
+        "candidates": 4032,
+        "frequency_mip": null,
+        "frequency_packing": 209,
+        "phases": {
+          "frequency_force_pack": 0.018834207992767915,
+          "join": 0.0032327090157195926,
+          "support_force_pack": 0.11013766698306426,
+          "upper_closure_lp": 0.023468125000363216,
+          "upper_role_three_cuts": 0.02830545901088044
+        },
+        "seconds": 0.18444066698430106,
+        "support_mip": {
+          "dual": 209.0,
+          "status": "Optimal",
+          "value": 209.0
+        },
+        "support_packing": 209,
+        "upper": 209,
+        "upper_method": "support_prices"
+      },
+      "2008-W27": {
+        "candidates": 4404,
+        "frequency_mip": {
+          "dual": 209.0,
+          "status": "Optimal",
+          "value": 209.0
+        },
+        "frequency_packing": 209,
+        "phases": {
+          "frequency_force_pack": 0.09562716700020246,
+          "join": 0.004643541993573308,
+          "support_force_pack": 0.07942512500449084,
+          "upper_role_three_cuts": 0.08842145901871845
+        },
+        "seconds": 0.2686074999801349,
+        "support_mip": {
+          "dual": 209.0,
+          "status": "Optimal",
+          "value": 209.0
+        },
+        "support_packing": 209,
+        "upper": 209,
+        "upper_method": "pivot"
+      },
+      "2008-W31": {
+        "candidates": 4203,
+        "frequency_mip": null,
+        "frequency_packing": 199,
+        "phases": {
+          "frequency_force_pack": 0.036665249994257465,
+          "join": 0.0031535419984720647,
+          "support_force_pack": 0.09124862498720177,
+          "upper_closure_lp": 0.016748499998357147,
+          "upper_role_three_cuts": 0.029967292008223012
+        },
+        "seconds": 0.17821295800968073,
+        "support_mip": {
+          "dual": 199.0,
+          "status": "Optimal",
+          "value": 199.0
+        },
+        "support_packing": 199,
+        "upper": 199,
+        "upper_method": "support_prices"
+      },
+      "2008-W35": {
+        "candidates": 3151,
+        "frequency_mip": {
+          "dual": 220.0,
+          "status": "Optimal",
+          "value": 220.0
+        },
+        "frequency_packing": 220,
+        "phases": {
+          "frequency_force_pack": 0.07472783399862237,
+          "join": 0.0025851670070551336,
+          "support_force_pack": 0.0629629580071196,
+          "upper_role_three_cuts": 0.02839179101283662
+        },
+        "seconds": 0.16898366701207124,
+        "support_mip": {
+          "dual": 220.0,
+          "status": "Optimal",
+          "value": 220.0
+        },
+        "support_packing": 220,
+        "upper": 220,
+        "upper_method": "pivot"
+      },
+      "2008-W40": {
+        "candidates": 4281,
+        "frequency_mip": {
+          "dual": 232.0,
+          "status": "Optimal",
+          "value": 232.0
+        },
+        "frequency_packing": 232,
+        "phases": {
+          "frequency_force_pack": 0.09679970899014734,
+          "join": 0.0034096659801434726,
+          "support_force_pack": 0.08814400000846945,
+          "support_residual": 0.23001095798099414,
+          "upper_closure_lp": 0.01636599999619648,
+          "upper_role_three_cuts": 0.031538833980448544
+        },
+        "seconds": 0.4667453339789063,
+        "support_mip": {
+          "dual": 230.0,
+          "status": "Optimal",
+          "value": 230.0
+        },
+        "support_packing": 230,
+        "upper": 232,
+        "upper_method": "support_prices"
+      },
+      "2008-W44": {
+        "candidates": 3110,
+        "frequency_mip": null,
+        "frequency_packing": 229,
+        "phases": {
+          "frequency_force_pack": 0.008508916973369196,
+          "join": 0.0027929999923799187,
+          "support_force_pack": 0.003114791994448751,
+          "upper_role_three_cuts": 0.02814762498019263
+        },
+        "seconds": 0.04288345799432136,
+        "support_mip": null,
+        "support_packing": 229,
+        "upper": 229,
+        "upper_method": "pivot"
+      },
+      "2008-W48": {
+        "candidates": 3848,
+        "frequency_mip": null,
+        "frequency_packing": 213,
+        "phases": {
+          "frequency_force_pack": 0.010659499996108934,
+          "join": 0.002819041983457282,
+          "support_force_pack": 0.08542912499979138,
+          "upper_closure_lp": 0.01567020799848251,
+          "upper_role_three_cuts": 0.031148291018325835
+        },
+        "seconds": 0.14617616700707003,
+        "support_mip": {
+          "dual": 213.0,
+          "status": "Optimal",
+          "value": 213.0
+        },
+        "support_packing": 213,
+        "upper": 213,
+        "upper_method": "support_prices"
+      },
+      "2009-W01": {
+        "candidates": 4422,
+        "frequency_mip": {
+          "dual": 240.0,
+          "status": "Optimal",
+          "value": 240.0
+        },
+        "frequency_packing": 240,
+        "phases": {
+          "frequency_force_pack": 0.11198720801621675,
+          "join": 0.0038128340092953295,
+          "support_force_pack": 0.0043377080000936985,
+          "upper_role_three_cuts": 0.08076795801753178
+        },
+        "seconds": 0.201280790992314,
+        "support_mip": null,
+        "support_packing": 240,
+        "upper": 240,
+        "upper_method": "pivot"
+      },
+      "2009-W05": {
+        "candidates": 3755,
+        "frequency_mip": null,
+        "frequency_packing": 229,
+        "phases": {
+          "frequency_force_pack": 0.009739208995597437,
+          "join": 0.0031854590051807463,
+          "support_force_pack": 0.0036534160026349127,
+          "upper_role_three_cuts": 0.030078125011641532
+        },
+        "seconds": 0.04703800001880154,
+        "support_mip": null,
+        "support_packing": 229,
+        "upper": 229,
+        "upper_method": "pivot"
+      },
+      "2009-W09": {
+        "candidates": 3795,
+        "frequency_mip": null,
+        "frequency_packing": 233,
+        "phases": {
+          "frequency_force_pack": 0.03399295802228153,
+          "join": 0.003317750000860542,
+          "support_force_pack": 0.0699407079955563,
+          "upper_role_three_cuts": 0.030656666989671066
+        },
+        "seconds": 0.13828091698815115,
+        "support_mip": {
+          "dual": 233.0,
+          "status": "Optimal",
+          "value": 233.0
+        },
+        "support_packing": 233,
+        "upper": 233,
+        "upper_method": "pivot"
+      },
+      "2009-W14": {
+        "candidates": 3412,
+        "frequency_mip": null,
+        "frequency_packing": 221,
+        "phases": {
+          "frequency_force_pack": 0.009531292016617954,
+          "join": 0.002489667007466778,
+          "support_force_pack": 0.08272012497764081,
+          "upper_closure_lp": 0.014182584010995924,
+          "upper_role_three_cuts": 0.023910499992780387
+        },
+        "seconds": 0.13317116699181497,
+        "support_mip": {
+          "dual": 221.0,
+          "status": "Optimal",
+          "value": 221.0
+        },
+        "support_packing": 221,
+        "upper": 221,
+        "upper_method": "support_prices"
+      },
+      "2009-W18": {
+        "candidates": 4560,
+        "frequency_mip": null,
+        "frequency_packing": 222,
+        "phases": {
+          "frequency_force_pack": 0.039229959016665816,
+          "join": 0.0033551660017110407,
+          "support_force_pack": 0.08829208399401978,
+          "upper_closure_lp": 0.01807087499764748,
+          "upper_role_three_cuts": 0.03491929199662991
+        },
+        "seconds": 0.18436645800829865,
+        "support_mip": {
+          "dual": 222.0,
+          "status": "Optimal",
+          "value": 222.0
+        },
+        "support_packing": 222,
+        "upper": 222,
+        "upper_method": "support_prices"
+      },
+      "2009-W22": {
+        "candidates": 3235,
+        "frequency_mip": null,
+        "frequency_packing": 230,
+        "phases": {
+          "frequency_force_pack": 0.028986374993110076,
+          "join": 0.002415667026070878,
+          "support_force_pack": 0.020868166990112513,
+          "upper_role_three_cuts": 0.022116834006737918
+        },
+        "seconds": 0.07475429199985228,
+        "support_mip": null,
+        "support_packing": 230,
+        "upper": 230,
+        "upper_method": "pivot"
+      },
+      "2009-W27": {
+        "candidates": 3462,
+        "frequency_mip": null,
+        "frequency_packing": 233,
+        "phases": {
+          "frequency_force_pack": 0.03464324999367818,
+          "join": 0.0026100830000359565,
+          "support_force_pack": 0.08929058400099166,
+          "upper_closure_lp": 0.015463999996427447,
+          "upper_role_three_cuts": 0.027203582983929664
+        },
+        "seconds": 0.16970166601822712,
+        "support_mip": {
+          "dual": 233.0,
+          "status": "Optimal",
+          "value": 233.0
+        },
+        "support_packing": 233,
+        "upper": 233,
+        "upper_method": "support_prices"
+      },
+      "2009-W31": {
+        "candidates": 3745,
+        "frequency_mip": null,
+        "frequency_packing": 207,
+        "phases": {
+          "frequency_force_pack": 0.011461832997156307,
+          "join": 0.003450625023106113,
+          "support_force_pack": 0.10469979100162163,
+          "upper_closure_lp": 0.016847542021423578,
+          "upper_role_three_cuts": 0.04059370799222961
+        },
+        "seconds": 0.1774930000246968,
+        "support_mip": {
+          "dual": 207.0,
+          "status": "Optimal",
+          "value": 207.0
+        },
+        "support_packing": 207,
+        "upper": 207,
+        "upper_method": "support_prices"
+      },
+      "2009-W36": {
+        "candidates": 3357,
+        "frequency_mip": null,
+        "frequency_packing": 215,
+        "phases": {
+          "frequency_force_pack": 0.010377041005995125,
+          "join": 0.0028346250182949007,
+          "support_force_pack": 0.014764166000531986,
+          "upper_role_three_cuts": 0.031210457993438467
+        },
+        "seconds": 0.0596605839964468,
+        "support_mip": null,
+        "support_packing": 215,
+        "upper": 215,
+        "upper_method": "pivot"
+      },
+      "2009-W40": {
+        "candidates": 4915,
+        "frequency_mip": null,
+        "frequency_packing": 215,
+        "phases": {
+          "frequency_force_pack": 0.04676304099848494,
+          "join": 0.0037823340098839253,
+          "support_force_pack": 0.08641583300777711,
+          "upper_role_three_cuts": 0.04188679202343337
+        },
+        "seconds": 0.17933645800803788,
+        "support_mip": null,
+        "support_packing": 215,
+        "upper": 215,
+        "upper_method": "pivot"
+      },
+      "2009-W44": {
+        "candidates": 4526,
+        "frequency_mip": {
+          "dual": 224.0,
+          "status": "Optimal",
+          "value": 224.0
+        },
+        "frequency_packing": 224,
+        "phases": {
+          "frequency_force_pack": 0.09474558298825286,
+          "join": 0.003941166010918096,
+          "support_force_pack": 0.09672495801351033,
+          "upper_closure_lp": 0.016678124986356124,
+          "upper_role_three_cuts": 0.03250745899276808
+        },
+        "seconds": 0.24510070800897665,
+        "support_mip": {
+          "dual": 224.0,
+          "status": "Optimal",
+          "value": 224.0
+        },
+        "support_packing": 224,
+        "upper": 224,
+        "upper_method": "support_prices"
+      },
+      "2009-W49": {
+        "candidates": 3048,
+        "frequency_mip": {
+          "dual": 232.0,
+          "status": "Optimal",
+          "value": 232.0
+        },
+        "frequency_packing": 232,
+        "phases": {
+          "frequency_force_pack": 0.07757683299132623,
+          "join": 0.002569417003542185,
+          "support_force_pack": 0.05941254200297408,
+          "upper_role_three_cuts": 0.023820333008188754
+        },
+        "seconds": 0.16372049998608418,
+        "support_mip": {
+          "dual": 232.0,
+          "status": "Optimal",
+          "value": 232.0
+        },
+        "support_packing": 232,
+        "upper": 232,
+        "upper_method": "pivot"
+      },
+      "2009-W53": {
+        "candidates": 3846,
+        "frequency_mip": null,
+        "frequency_packing": 223,
+        "phases": {
+          "frequency_force_pack": 0.03737954198732041,
+          "join": 0.003181249980116263,
+          "support_force_pack": 0.08938991601462476,
+          "upper_closure_lp": 0.016395417012972757,
+          "upper_role_three_cuts": 0.031607542012352496
+        },
+        "seconds": 0.17838370898971334,
+        "support_mip": {
+          "dual": 223.0,
+          "status": "Optimal",
+          "value": 223.0
+        },
+        "support_packing": 223,
+        "upper": 223,
+        "upper_method": "support_prices"
+      },
+      "2010-W04": {
+        "candidates": 4155,
+        "frequency_mip": {
+          "dual": 236.0,
+          "status": "Optimal",
+          "value": 236.0
+        },
+        "frequency_packing": 236,
+        "phases": {
+          "frequency_force_pack": 0.13379945798078552,
+          "join": 0.0029696670244447887,
+          "support_force_pack": 0.0740262919862289,
+          "support_residual": 0.5786884590052068,
+          "upper_closure_lp": 0.01618958401377313,
+          "upper_role_three_cuts": 0.02916758300852962
+        },
+        "seconds": 0.8352299580001272,
+        "support_mip": {
+          "dual": 233.0,
+          "status": "Optimal",
+          "value": 233.0
+        },
+        "support_packing": 233,
+        "upper": 236,
+        "upper_method": "pivot"
+      },
+      "2010-W08": {
+        "candidates": 5491,
+        "frequency_mip": {
+          "dual": 228.0,
+          "status": "Optimal",
+          "value": 228.0
+        },
+        "frequency_packing": 228,
+        "phases": {
+          "frequency_force_pack": 0.12430933301220648,
+          "join": 0.004166917002294213,
+          "support_force_pack": 0.029685791989322752,
+          "upper_role_three_cuts": 0.029676125006517395
+        },
+        "seconds": 0.1882782079919707,
+        "support_mip": null,
+        "support_packing": 228,
+        "upper": 228,
+        "upper_method": "pivot"
+      },
+      "2010-W13": {
+        "candidates": 5592,
+        "frequency_mip": null,
+        "frequency_packing": 264,
+        "phases": {
+          "frequency_force_pack": 0.053579957981128246,
+          "join": 0.004166332975728437,
+          "support_force_pack": 0.11137525000958703,
+          "upper_closure_lp": 0.022520375001477078,
+          "upper_role_three_cuts": 0.0344873329740949
+        },
+        "seconds": 0.2267905410262756,
+        "support_mip": {
+          "dual": 264.0,
+          "status": "Optimal",
+          "value": 264.0
+        },
+        "support_packing": 264,
+        "upper": 264,
+        "upper_method": "support_prices"
+      },
+      "2010-W17": {
+        "candidates": 5554,
+        "frequency_mip": {
+          "dual": 272.0,
+          "status": "Optimal",
+          "value": 272.0
+        },
+        "frequency_packing": 272,
+        "phases": {
+          "frequency_force_pack": 0.11829054201371036,
+          "join": 0.004718625015811995,
+          "support_force_pack": 0.11775291699450463,
+          "support_residual": 0.15319254199857824,
+          "upper_closure_lp": 0.021718625008361414,
+          "upper_role_three_cuts": 0.038315834011882544
+        },
+        "seconds": 0.45452629201463424,
+        "support_mip": {
+          "dual": 271.0,
+          "status": "Optimal",
+          "value": 271.0
+        },
+        "support_packing": 271,
+        "upper": 272,
+        "upper_method": "support_prices"
+      },
+      "2010-W22": {
+        "candidates": 4211,
+        "frequency_mip": {
+          "dual": 258.0,
+          "status": "Optimal",
+          "value": 258.0
+        },
+        "frequency_packing": 258,
+        "phases": {
+          "frequency_force_pack": 0.09893104099319316,
+          "join": 0.0030858750105835497,
+          "support_force_pack": 0.09324808302335441,
+          "upper_closure_lp": 0.018046500015771016,
+          "upper_role_three_cuts": 0.03378995801904239
+        },
+        "seconds": 0.24751195797580294,
+        "support_mip": {
+          "dual": 258.0,
+          "status": "Optimal",
+          "value": 258.0
+        },
+        "support_packing": 258,
+        "upper": 258,
+        "upper_method": "support_prices"
+      },
+      "2010-W26": {
+        "candidates": 5678,
+        "frequency_mip": {
+          "dual": 277.0,
+          "status": "Optimal",
+          "value": 277.0
+        },
+        "frequency_packing": 277,
+        "phases": {
+          "frequency_force_pack": 0.11587058400618844,
+          "join": 0.004372458002762869,
+          "support_force_pack": 0.09467074999702163,
+          "upper_role_three_cuts": 0.07933483298984356
+        },
+        "seconds": 0.2947470000071917,
+        "support_mip": {
+          "dual": 277.0,
+          "status": "Optimal",
+          "value": 277.0
+        },
+        "support_packing": 277,
+        "upper": 277,
+        "upper_method": "pivot"
+      },
+      "2010-W30": {
+        "candidates": 5383,
+        "frequency_mip": {
+          "dual": 270.0,
+          "status": "Optimal",
+          "value": 270.0
+        },
+        "frequency_packing": 270,
+        "phases": {
+          "frequency_force_pack": 0.12264541702461429,
+          "join": 0.003919834009138867,
+          "support_force_pack": 0.11077504200511612,
+          "upper_closure_lp": 0.020082208997337148,
+          "upper_role_three_cuts": 0.036049542017281055
+        },
+        "seconds": 0.2940302500210237,
+        "support_mip": {
+          "dual": 270.0,
+          "status": "Optimal",
+          "value": 270.0
+        },
+        "support_packing": 270,
+        "upper": 270,
+        "upper_method": "support_prices"
+      },
+      "2010-W35": {
+        "candidates": 5483,
+        "frequency_mip": {
+          "dual": 263.0,
+          "status": "Optimal",
+          "value": 263.0
+        },
+        "frequency_packing": 263,
+        "phases": {
+          "frequency_force_pack": 0.12655741701018997,
+          "join": 0.004043875000206754,
+          "support_force_pack": 0.1141336250002496,
+          "upper_closure_lp": 0.021426042017992586,
+          "upper_role_three_cuts": 0.03613241700804792
+        },
+        "seconds": 0.30279770799097605,
+        "support_mip": {
+          "dual": 263.0,
+          "status": "Optimal",
+          "value": 263.0
+        },
+        "support_packing": 263,
+        "upper": 263,
+        "upper_method": "support_prices"
+      },
+      "2010-W39": {
+        "candidates": 4675,
+        "frequency_mip": {
+          "dual": 261.0,
+          "status": "Optimal",
+          "value": 261.0
+        },
+        "frequency_packing": 261,
+        "phases": {
+          "frequency_force_pack": 0.09498745799646713,
+          "join": 0.0035767080262303352,
+          "support_force_pack": 0.09522575000301003,
+          "support_residual": 0.2688317080028355,
+          "upper_closure_lp": 0.017731125000864267,
+          "upper_role_three_cuts": 0.03494112502085045
+        },
+        "seconds": 0.515787416981766,
+        "support_mip": {
+          "dual": 260.0,
+          "status": "Optimal",
+          "value": 260.0
+        },
+        "support_packing": 260,
+        "upper": 261,
+        "upper_method": "support_prices"
+      },
+      "2010-W43": {
+        "candidates": 4847,
+        "frequency_mip": {
+          "dual": 265.0,
+          "status": "Optimal",
+          "value": 265.0
+        },
+        "frequency_packing": 265,
+        "phases": {
+          "frequency_force_pack": 0.09804941699258052,
+          "join": 0.0033718750055413693,
+          "support_force_pack": 0.08161341701634228,
+          "support_residual": 0.11934649999602698,
+          "upper_closure_lp": 0.017814499995438382,
+          "upper_role_three_cuts": 0.03215325000928715
+        },
+        "seconds": 0.3527680419792887,
+        "support_mip": {
+          "dual": 264.0,
+          "status": "Optimal",
+          "value": 264.0
+        },
+        "support_packing": 264,
+        "upper": 265,
+        "upper_method": "pivot"
+      },
+      "2010-W48": {
+        "candidates": 5060,
+        "frequency_mip": {
+          "dual": 258.0,
+          "status": "Optimal",
+          "value": 258.0
+        },
+        "frequency_packing": 258,
+        "phases": {
+          "frequency_force_pack": 0.09787508301087655,
+          "join": 0.0035402500070631504,
+          "support_force_pack": 0.07855500001460314,
+          "upper_role_three_cuts": 0.03117579099489376
+        },
+        "seconds": 0.21154833299806342,
+        "support_mip": {
+          "dual": 258.0,
+          "status": "Optimal",
+          "value": 258.0
+        },
+        "support_packing": 258,
+        "upper": 258,
+        "upper_method": "pivot"
+      },
+      "2010-W52": {
+        "candidates": 4853,
+        "frequency_mip": {
+          "dual": 277.0,
+          "status": "Optimal",
+          "value": 277.0
+        },
+        "frequency_packing": 277,
+        "phases": {
+          "frequency_force_pack": 0.10515791599755175,
+          "join": 0.0033602500043343753,
+          "support_force_pack": 0.09417687499080785,
+          "upper_closure_lp": 0.0171752090100199,
+          "upper_role_three_cuts": 0.0343511670071166
+        },
+        "seconds": 0.25478445799672045,
+        "support_mip": {
+          "dual": 277.0,
+          "status": "Optimal",
+          "value": 277.0
+        },
+        "support_packing": 277,
+        "upper": 277,
+        "upper_method": "support_prices"
+      },
+      "2011-W05": {
+        "candidates": 3758,
+        "frequency_mip": {
+          "dual": 207.0,
+          "status": "Optimal",
+          "value": 207.0
+        },
+        "frequency_packing": 207,
+        "phases": {
+          "frequency_force_pack": 0.12509166600648314,
+          "join": 0.0027185000071767718,
+          "support_force_pack": 0.07369758302229457,
+          "upper_closure_lp": 0.01410650002071634,
+          "upper_role_three_cuts": 0.025237833004212007
+        },
+        "seconds": 0.24122862500371411,
+        "support_mip": {
+          "dual": 207.0,
+          "status": "Optimal",
+          "value": 207.0
+        },
+        "support_packing": 207,
+        "upper": 207,
+        "upper_method": "support_prices"
+      },
+      "2011-W09": {
+        "candidates": 3961,
+        "frequency_mip": {
+          "dual": 202.0,
+          "status": "Optimal",
+          "value": 202.0
+        },
+        "frequency_packing": 202,
+        "phases": {
+          "frequency_force_pack": 0.08261724998010322,
+          "join": 0.0030428330064751208,
+          "support_force_pack": 0.0036992920213378966,
+          "upper_role_three_cuts": 0.026047666993690655
+        },
+        "seconds": 0.1157537919934839,
+        "support_mip": null,
+        "support_packing": 202,
+        "upper": 202,
+        "upper_method": "pivot"
+      },
+      "2011-W18": {
+        "candidates": 3103,
+        "frequency_mip": null,
+        "frequency_packing": 245,
+        "phases": {
+          "frequency_force_pack": 0.020339749986305833,
+          "join": 0.0022868330124765635,
+          "support_force_pack": 0.0715184590080753,
+          "upper_closure_lp": 0.011746707983547822,
+          "upper_role_three_cuts": 0.024153584003215656
+        },
+        "seconds": 0.13040266701136716,
+        "support_mip": {
+          "dual": 245.0,
+          "status": "Optimal",
+          "value": 245.0
+        },
+        "support_packing": 245,
+        "upper": 245,
+        "upper_method": "support_prices"
+      },
+      "2011-W19": {
+        "candidates": 559,
+        "frequency_mip": null,
+        "frequency_packing": 42,
+        "phases": {
+          "frequency_force_pack": 0.0011857080098707229,
+          "join": 0.0004548330034594983,
+          "support_force_pack": 0.0005504160071723163,
+          "upper_role_three_cuts": 0.0032882079831324518
+        },
+        "seconds": 0.005540000012842938,
+        "support_mip": null,
+        "support_packing": 42,
+        "upper": 42,
+        "upper_method": "pivot"
+      }
+    }
+  },
+  "highs": "1.11.0",
+  "input_files_sha256": {
+    "delicious": "6eb8f8fd477333651a474bfcfc288c86b1a17f9d85a87ffee02d9e6bb42ce622",
+    "lastfm": "d8f86a60b5ceed69f9761be3fb01eea9f4f0c0c29bb94ff827aa184c5c754517"
+  },
+  "numpy": "2.5.5",
+  "pair_sha256": "a42929937ce0a143ce306f0e9110291a021d8ca0380e61b03559fb8e01b91a2d",
+  "phases": {
+    "generation": 16.384447958000237,
+    "input_read_project_hash": 0.3546770839893725,
+    "proof_encode_compress_write_hash": 0.03088770800968632,
+    "solver_import": 0.07191058300668374
+  },
+  "platform": "macOS-27.3-arm64-arm-64bit",
+  "proof_bytes": 195267,
+  "proof_json_bytes": 938034,
+  "proof_sha256": "c2d76d8b3bdf13bb8afe3348e25c42e776d7d1756d5f69cbb353288035f774ac",
+  "python": "3.12.2"
+}

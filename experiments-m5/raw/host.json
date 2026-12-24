@@ -1,0 +1,20 @@
+{
+  "utc": "2026-12-24T07:15:45.273603+00:00",
+  "zip_sha256": "b73c3ee2f4b60d9b08292b4eed09dc54ed6c1dbe7d94019a796623eea5d7423f",
+  "system": "macOS-27.3-arm64-arm-64bit",
+  "cpu": "Apple M5 Pro",
+  "ram_bytes": 68719476736,
+  "python": "3.12.2",
+  "numpy": "2.5.5",
+  "pysat": "1.9.dev27",
+  "highs": "1.11.0",
+  "duckdb": "2.0.1",
+  "compiler": "Apple clang version 21.0.0 (clang-2100.4.1.1)",
+  "threads": 1,
+  "hashseed": "0",
+  "load_start": [
+    7.57666015625,
+    5.8017578125,
+    5.685546875
+  ]
+}

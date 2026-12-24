@@ -1,0 +1,15 @@
+# Local M5 rerun
+
+Use the supplied input archive in memory, a single benchmark process at a time, one solver/SQL thread and seed 0. Store full-precision wall times and warm-ups. Never mix exploratory or legacy measurements with this run.
+
+For each Leipzig baseline, MovieLens joint MIP and synthetic compact LP, start with a 60 s build-plus-solve screening trial. A limit or failed trial is recorded explicitly. For a completed screening trial run five timed repetitions, excluding screening. No median on any incomplete set. Pre-decoding, reading input files and independent checks are outside the timer. Record time spent on model creation and solver separately when available. Wall limits are soft for native code and cleanup. Flag any overrun. Treat timeout bounds as solver diagnostics.
+
+For SQL/C++ and Python flow, time five runs after a warm-up including completion of all blocks. Report checking separately. Keep the nine-run instrumented phase timing separate. The SQL clock starts with relations resident, excluding import and registration. Include packing, cut, row recovery, and repair in the timer. Use three fresh processes to generate and replay the 351 weekly proofs. For joint search, run each of the 20 fixed instances once per method including seed construction, then retry failures under the enlarged node budget. For dense LP use 15 s solver budget for simplex, 30 s for IPM, retain timeouts, and separately check dual bounds. Use five measured runs after successful warm-up. At 128 use only projected cuts. No pooling of setup, solve or verification phases across methods.
+
+## Separate cutoff diagnostics
+
+Several native solvers returned late or had to be stopped without reporting any bounds. Before any diagnostic reruns, set the cohort to every Leipzig method that missed the screening deadline. Repeat once per such method in a fresh process, with a 60 s external deadline from the start of model construction. Retain solver progress snapshots available within the budget. This diagnostic series has logging overhead, is separate from the primary timing series, and never replaces any measured trial. Bounds from progress logs are solver diagnostics only. Compact synthetic LPs are assessed on completion under the budget and are outside this diagnostic cohort.
+
+## Dense LP follow-up
+
+The initial direct-maximization IPM screen on Latin 16 returned Unknown with crossover disabled. The first implementation used only positive-sign role prices and the checker gave the trivial 4,096 bound. Retain this stopped attempt under attempts/dense-01. Use one uniform additional formulation for all five dense workloads, minimizing the negative objective with unchanged constraints, tolerances, crossover setting, thread count and time budget. Also retain the original maximization IPM screen for every size through 64. Log both signed dual interpretations as diagnostics, including the integer bounds. No Unknown status counts as Optimal. Keep the primary criterion of an Optimal screen with a matching integer bound before measuring five repetitions. Report each formulation separately. Simplex keeps the maximization objective.
